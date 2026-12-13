@@ -5,7 +5,8 @@
     "title_zh": "ADC性能分析",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/adc-analyzer/SKILL.md",
-    "sha256": "fbd74945b6112a09c4feb322b76abc8ddad1e5f032d3d0ad9c60b353f9dd8915"
+    "sha256": "fbd74945b6112a09c4feb322b76abc8ddad1e5f032d3d0ad9c60b353f9dd8915",
+    "title": "ADC performance analysis"
   },
   {
     "category": "analog",
@@ -13,7 +14,8 @@
     "title_zh": "混合信号集成",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/ams-integration/skills/ams-integration/SKILL.md",
-    "sha256": "8425cd979ef062db46d9934395775e90f1ffdf7994c4be6511066963cb4caa64"
+    "sha256": "8425cd979ef062db46d9934395775e90f1ffdf7994c4be6511066963cb4caa64",
+    "title": "Mixed-signal integration"
   },
   {
     "category": "analog",
@@ -21,7 +23,8 @@
     "title_zh": "混合信号仿真",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ams-sim/SKILL.md",
-    "sha256": "efeaf3023298f1a1a8ca6ee3e907daadf73d939d078003d985e70972c8d1a113"
+    "sha256": "efeaf3023298f1a1a8ca6ee3e907daadf73d939d078003d985e70972c8d1a113",
+    "title": "Mixed-signal simulation"
   },
   {
     "category": "analog",
@@ -29,7 +32,8 @@
     "title_zh": "混合信号验证",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/ams-verification/skills/ams-verification/SKILL.md",
-    "sha256": "f9b51e9674df5bc1693b50b4a5d0a8d0d2afebebda6f3d8dbd4bf1c089898ef5"
+    "sha256": "f9b51e9674df5bc1693b50b4a5d0a8d0d2afebebda6f3d8dbd4bf1c089898ef5",
+    "title": "Mixed-signal verification"
   },
   {
     "category": "analog",
@@ -37,7 +41,8 @@
     "title_zh": "模拟架构",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/architecture/skills/analog-architecture/SKILL.md",
-    "sha256": "265d4e7fa40dc46ca6acc7f125685dfac9c543ecd13fb958075b86312bcf1536"
+    "sha256": "265d4e7fa40dc46ca6acc7f125685dfac9c543ecd13fb958075b86312bcf1536",
+    "title": "Analog architecture"
   },
   {
     "category": "analog",
@@ -45,7 +50,8 @@
     "title_zh": "模拟设计审计",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-audit/SKILL.md",
-    "sha256": "a5245e609a60cd7551c2cff529b183791155552e60949fbe4440fdf4102da7ec"
+    "sha256": "a5245e609a60cd7551c2cff529b183791155552e60949fbe4440fdf4102da7ec",
+    "title": "Analog design audit"
   },
   {
     "category": "analog",
@@ -53,7 +59,8 @@
     "title_zh": "行为建模",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-behavioral/SKILL.md",
-    "sha256": "e0f864b81e68d1c53a550fc597d468c206c6189ecf4b41b8c911cc9867798ebe"
+    "sha256": "e0f864b81e68d1c53a550fc597d468c206c6189ecf4b41b8c911cc9867798ebe",
+    "title": "Behavioral modeling"
   },
   {
     "category": "analog",
@@ -61,7 +68,8 @@
     "title_zh": "模块拆分",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-decompose/SKILL.md",
-    "sha256": "375ea4466377c783a92d8a749b74f6497be45c863948484f42b66deeafc48f2b"
+    "sha256": "375ea4466377c783a92d8a749b74f6497be45c863948484f42b66deeafc48f2b",
+    "title": "Block decomposition"
   },
   {
     "category": "analog",
@@ -69,7 +77,8 @@
     "title_zh": "模拟电路设计",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-design/SKILL.md",
-    "sha256": "7f2288cbe30e431ef38249a2e5a25a0bf373e6f157d052771592bd4ab2122b4c"
+    "sha256": "7f2288cbe30e431ef38249a2e5a25a0bf373e6f157d052771592bd4ab2122b4c",
+    "title": "Analog circuit design"
   },
   {
     "category": "analog",
@@ -77,7 +86,8 @@
     "title_zh": "拓扑探索",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-explore/SKILL.md",
-    "sha256": "041782a7b06b5cd7aa45615ea9a0e03ab785d8c29327853e252f68b462293ffe"
+    "sha256": "041782a7b06b5cd7aa45615ea9a0e03ab785d8c29327853e252f68b462293ffe",
+    "title": "Topology exploration"
   },
   {
     "category": "analog",
@@ -85,7 +95,8 @@
     "title_zh": "提取后重仿",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-extraction-resim/SKILL.md",
-    "sha256": "846d4fc144ebad8b5654fc5c1c5ff9f31939ab3bd612f9437e1778475cd38630"
+    "sha256": "846d4fc144ebad8b5654fc5c1c5ff9f31939ab3bd612f9437e1778475cd38630",
+    "title": "Post-extraction simulation"
   },
   {
     "category": "analog",
@@ -93,7 +104,8 @@
     "title_zh": "模拟流程编排",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-flow-orchestrate/SKILL.md",
-    "sha256": "31158aa28befda7de8e9c8b32a534cbb999ef68d1da7609974142cee1693741b"
+    "sha256": "31158aa28befda7de8e9c8b32a534cbb999ef68d1da7609974142cee1693741b",
+    "title": "Analog flow orchestration"
   },
   {
     "category": "analog",
@@ -101,7 +113,8 @@
     "title_zh": "硬宏生成",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-hardmacro-gen/SKILL.md",
-    "sha256": "01e2e76822cb1793b41d989985c8ae02268930fafa897f009270878c705ce86c"
+    "sha256": "01e2e76822cb1793b41d989985c8ae02268930fafa897f009270878c705ce86c",
+    "title": "Hard macro generation"
   },
   {
     "category": "analog",
@@ -109,7 +122,8 @@
     "title_zh": "模拟实测",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-hw-measure/SKILL.md",
-    "sha256": "a3612eff362914250fe6228c23255f894ec55661f8777f9e0c2a4eb0bb192d7b"
+    "sha256": "a3612eff362914250fe6228c23255f894ec55661f8777f9e0c2a4eb0bb192d7b",
+    "title": "Analog bench measurements"
   },
   {
     "category": "analog",
@@ -117,7 +131,8 @@
     "title_zh": "模拟测试平台",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-hw-testbench-gen/SKILL.md",
-    "sha256": "4ba566f3dd4b7dee8e2b3af25f51f1d76a9216e068af05b1b47b303b429e8cd8"
+    "sha256": "4ba566f3dd4b7dee8e2b3af25f51f1d76a9216e068af05b1b47b303b429e8cd8",
+    "title": "Analog testbench generation"
   },
   {
     "category": "analog",
@@ -125,7 +140,8 @@
     "title_zh": "硬件调参",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-hw-tuning-loop/SKILL.md",
-    "sha256": "1655799a8354c2432c6af1e766e02fc9410264174857dff03b0cd840a5cabf34"
+    "sha256": "1655799a8354c2432c6af1e766e02fc9410264174857dff03b0cd840a5cabf34",
+    "title": "Hardware tuning"
   },
   {
     "category": "analog",
@@ -133,7 +149,8 @@
     "title_zh": "子模块集成",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-integrate/SKILL.md",
-    "sha256": "84f3f8f66b31c8583ac81c7144d0b2a63bf7e8880b56581bcb256af6229c5680"
+    "sha256": "84f3f8f66b31c8583ac81c7144d0b2a63bf7e8880b56581bcb256af6229c5680",
+    "title": "Subcircuit integration"
   },
   {
     "category": "analog",
@@ -141,7 +158,8 @@
     "title_zh": "网表层次追踪",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-netlist-crawl/SKILL.md",
-    "sha256": "9ff0b75613fdded4b2b27367b36b81256e23eadd20ac0213baca9a46cc12670d"
+    "sha256": "9ff0b75613fdded4b2b27367b36b81256e23eadd20ac0213baca9a46cc12670d",
+    "title": "Netlist hierarchy tracing"
   },
   {
     "category": "analog",
@@ -149,7 +167,8 @@
     "title_zh": "模拟网表生成",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-netlist-gen/SKILL.md",
-    "sha256": "5799bd889666ef2eae074eb74066de08a7c5ca831024117552ef71f8822c86f2"
+    "sha256": "5799bd889666ef2eae074eb74066de08a7c5ca831024117552ef71f8822c86f2",
+    "title": "Analog netlist generation"
   },
   {
     "category": "analog",
@@ -157,7 +176,8 @@
     "title_zh": "模拟结果验证",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-output-verify/SKILL.md",
-    "sha256": "9047bafe2e4852998d19cf7cb6602abb256563874a23bda10913a46c61ceda4f"
+    "sha256": "9047bafe2e4852998d19cf7cb6602abb256563874a23bda10913a46c61ceda4f",
+    "title": "Analog output checks"
   },
   {
     "category": "analog",
@@ -165,7 +185,8 @@
     "title_zh": "设计审查",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-review/SKILL.md",
-    "sha256": "fccc4b4f1d51dca39546d75645af95fbde67d0c176ff8ead2e4694a5dde15a2a"
+    "sha256": "fccc4b4f1d51dca39546d75645af95fbde67d0c176ff8ead2e4694a5dde15a2a",
+    "title": "Analog design review"
   },
   {
     "category": "analog",
@@ -173,7 +194,8 @@
     "title_zh": "器件尺寸设计",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-sizing/SKILL.md",
-    "sha256": "6ec7f9fb90f919a8904286a599d2df159cf9626c3b0928d5c274ad10a2b22747"
+    "sha256": "6ec7f9fb90f919a8904286a599d2df159cf9626c3b0928d5c274ad10a2b22747",
+    "title": "Device sizing"
   },
   {
     "category": "analog",
@@ -181,7 +203,8 @@
     "title_zh": "器件尺寸迭代",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-sizing-loop/SKILL.md",
-    "sha256": "d99d418c06551164363360d963d500ae5787088e133a6ea53d6190125764f981"
+    "sha256": "d99d418c06551164363360d963d500ae5787088e133a6ea53d6190125764f981",
+    "title": "Iterative device sizing"
   },
   {
     "category": "analog",
@@ -189,7 +212,8 @@
     "title_zh": "模拟指标提取",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-spec-extract/SKILL.md",
-    "sha256": "050736873d9580533cd268ce6e84ce122ddac6ac3bb8fe8430951df22056abdb"
+    "sha256": "050736873d9580533cd268ce6e84ce122ddac6ac3bb8fe8430951df22056abdb",
+    "title": "Analog specification extraction"
   },
   {
     "category": "analog",
@@ -197,7 +221,8 @@
     "title_zh": "模拟拓扑选择",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-topology-select/SKILL.md",
-    "sha256": "f3111d0ca4e1e09a17cdfbc1c80d0a93574545cd98605d6e168f4a2956d775f9"
+    "sha256": "f3111d0ca4e1e09a17cdfbc1c80d0a93574545cd98605d6e168f4a2956d775f9",
+    "title": "Analog topology selection"
   },
   {
     "category": "analog",
@@ -205,7 +230,8 @@
     "title_zh": "模拟验证",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/analog-verify/SKILL.md",
-    "sha256": "da17116d4d0fedd2d389752857a5d0a599c3d13773de4dd8f2389b4dd45dcce1"
+    "sha256": "da17116d4d0fedd2d389752857a5d0a599c3d13773de4dd8f2389b4dd45dcce1",
+    "title": "Analog verification"
   },
   {
     "category": "analog",
@@ -213,7 +239,8 @@
     "title_zh": "负反馈稳定性",
     "repo": "simra-tech/OpenADA",
     "path": "skills/analyze-feedback-stability/SKILL.md",
-    "sha256": "85eb1553f1ad737f0a95f9f9e00496f12ab0a78f3987017381d244fecd6ffd0d"
+    "sha256": "85eb1553f1ad737f0a95f9f9e00496f12ab0a78f3987017381d244fecd6ffd0d",
+    "title": "Feedback stability"
   },
   {
     "category": "analog",
@@ -221,7 +248,8 @@
     "title_zh": "频谱线性度",
     "repo": "simra-tech/OpenADA",
     "path": "skills/analyze-spectral-linearity/SKILL.md",
-    "sha256": "7bb8276a378f3797302c2c7ca5fef488186241f7a5c0ba219a882d5e3a8f59da"
+    "sha256": "7bb8276a378f3797302c2c7ca5fef488186241f7a5c0ba219a882d5e3a8f59da",
+    "title": "Spectral linearity"
   },
   {
     "category": "analog",
@@ -229,7 +257,8 @@
     "title_zh": "带隙基准",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/bandgap/SKILL.md",
-    "sha256": "95765684f1b9683e19290ac72be9b55bd5ba9c4138106ef3015b319460e64277"
+    "sha256": "95765684f1b9683e19290ac72be9b55bd5ba9c4138106ef3015b319460e64277",
+    "title": "Bandgap reference"
   },
   {
     "category": "analog",
@@ -237,7 +266,8 @@
     "title_zh": "行为级模型",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/modeling/skills/behavioral-modeling/SKILL.md",
-    "sha256": "d6c60756026ecff11b119bce702feb32ddcc4da95e13f4674ca14b1356b7021f"
+    "sha256": "d6c60756026ecff11b119bce702feb32ddcc4da95e13f4674ca14b1356b7021f",
+    "title": "Behavioral models"
   },
   {
     "category": "analog",
@@ -245,7 +275,8 @@
     "title_zh": "电路特性表征",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/characterization/skills/characterization/SKILL.md",
-    "sha256": "a03faeb5456f2a300f8f6aff2ff476097f6aff1c8c780f2834f950dde03c6102"
+    "sha256": "a03faeb5456f2a300f8f6aff2ff476097f6aff1c8c780f2834f950dde03c6102",
+    "title": "Circuit characterization"
   },
   {
     "category": "analog",
@@ -253,7 +284,8 @@
     "title_zh": "模拟电路表征",
     "repo": "simra-tech/OpenADA",
     "path": "skills/characterize-analog-block/SKILL.md",
-    "sha256": "72f9f486b93db58a9dfe48b57602a4c0bdc879dfbef7bacaf318ee1e4e24e7fa"
+    "sha256": "72f9f486b93db58a9dfe48b57602a4c0bdc879dfbef7bacaf318ee1e4e24e7fa",
+    "title": "Analog block characterization"
   },
   {
     "category": "analog",
@@ -261,7 +293,8 @@
     "title_zh": "电路设计",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/circuit/skills/circuit-design/SKILL.md",
-    "sha256": "896d121daf995c3a07407a247292bd194c1165111acf9d987fedb1f664b0ede5"
+    "sha256": "896d121daf995c3a07407a247292bd194c1165111acf9d987fedb1f664b0ede5",
+    "title": "Circuit design"
   },
   {
     "category": "analog",
@@ -269,7 +302,8 @@
     "title_zh": "电路仿真",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/simulation/skills/circuit-simulation/SKILL.md",
-    "sha256": "e98ab88e92d73393a95583f885e687878172f47396f7777256562a95ec163dec"
+    "sha256": "e98ab88e92d73393a95583f885e687878172f47396f7777256562a95ec163dec",
+    "title": "Circuit simulation"
   },
   {
     "category": "analog",
@@ -277,7 +311,8 @@
     "title_zh": "DAC数模转换",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/dac/SKILL.md",
-    "sha256": "dca2bb9bb16310710bbbe9ade58b85e91b216c39846f75d126428304b3fc74d8"
+    "sha256": "dca2bb9bb16310710bbbe9ade58b85e91b216c39846f75d126428304b3fc74d8",
+    "title": "Digital-to-analog conversion"
   },
   {
     "category": "analog",
@@ -285,7 +320,8 @@
     "title_zh": "Buck降压转换器",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/dcdc-buck/SKILL.md",
-    "sha256": "b582b49ff5621724b64cbe0291ec50c03215165bc35619a144f5fa0b263af8c4"
+    "sha256": "b582b49ff5621724b64cbe0291ec50c03215165bc35619a144f5fa0b263af8c4",
+    "title": "Buck converter"
   },
   {
     "category": "analog",
@@ -293,7 +329,8 @@
     "title_zh": "电磁建模",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/em/skills/em-modeling/SKILL.md",
-    "sha256": "8af8bb3c6d170dde2593231f47ec9a3d7d1771f8a9b2b2c07b23e65ccbeb71e4"
+    "sha256": "8af8bb3c6d170dde2593231f47ec9a3d7d1771f8a9b2b2c07b23e65ccbeb71e4",
+    "title": "Electromagnetic modeling"
   },
   {
     "category": "analog",
@@ -301,7 +338,8 @@
     "title_zh": "gm/ID尺寸设计",
     "repo": "Arcadia-1/gmoverid-skill",
     "path": "gmoverid/SKILL.md",
-    "sha256": "c118c12635f7c309de0cb5cb30c229c870377de8296f4f83a397414fd91d6dce"
+    "sha256": "c118c12635f7c309de0cb5cb30c229c870377de8296f4f83a397414fd91d6dce",
+    "title": "gm/ID sizing"
   },
   {
     "category": "analog",
@@ -309,7 +347,8 @@
     "title_zh": "LDO稳压器",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/ldo/SKILL.md",
-    "sha256": "86f8eb3dacabb0b1d2b1cff6ec7fb218d2e293dac1ea161935c3a2d6ce9dacf3"
+    "sha256": "86f8eb3dacabb0b1d2b1cff6ec7fb218d2e293dac1ea161935c3a2d6ce9dacf3",
+    "title": "LDO regulator"
   },
   {
     "category": "analog",
@@ -317,7 +356,8 @@
     "title_zh": "混合信号协同仿真",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/mixed-signal-cosim/SKILL.md",
-    "sha256": "0ed83d0d531d49d618156b6e9509fc2e0b95d2487bdb874ec97297214750b926"
+    "sha256": "0ed83d0d531d49d618156b6e9509fc2e0b95d2487bdb874ec97297214750b926",
+    "title": "Mixed-signal co-simulation"
   },
   {
     "category": "analog",
@@ -325,7 +365,8 @@
     "title_zh": "ngspice仿真",
     "repo": "Arcadia-1/gmoverid-skill",
     "path": "ngspice/SKILL.md",
-    "sha256": "35deb727944a0762066bcbbc01fe365b1c6d7b67e82aebcd07042bce5358c432"
+    "sha256": "35deb727944a0762066bcbbc01fe365b1c6d7b67e82aebcd07042bce5358c432",
+    "title": "ngspice simulation"
   },
   {
     "category": "analog",
@@ -333,7 +374,8 @@
     "title_zh": "运放与OTA",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/opamp-ota/SKILL.md",
-    "sha256": "7ffce46993330108f8e284f932a1d3d97fae642be59753f4cb45b8c4e6e85544"
+    "sha256": "7ffce46993330108f8e284f932a1d3d97fae642be59753f4cb45b8c4e6e85544",
+    "title": "Op-amps and OTAs"
   },
   {
     "category": "analog",
@@ -341,7 +383,8 @@
     "title_zh": "振荡器",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/oscillator/SKILL.md",
-    "sha256": "bc8e5e4c4b6d90b6277b5914c4677b1738040b2f0e36ffa7faae7315ec045e82"
+    "sha256": "bc8e5e4c4b6d90b6277b5914c4677b1738040b2f0e36ffa7faae7315ec045e82",
+    "title": "Oscillators"
   },
   {
     "category": "analog",
@@ -349,7 +392,8 @@
     "title_zh": "PLL锁相环",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/pll/SKILL.md",
-    "sha256": "c060d1cd1cff3b5b3459d678935206da2b5d224ebbac5f2010027ecc209a058e"
+    "sha256": "c060d1cd1cff3b5b3459d678935206da2b5d224ebbac5f2010027ecc209a058e",
+    "title": "Phase-locked loops"
   },
   {
     "category": "analog",
@@ -357,7 +401,8 @@
     "title_zh": "仿真审查",
     "repo": "simra-tech/OpenADA",
     "path": "skills/review-circuit-simulation/SKILL.md",
-    "sha256": "229d6f8f8ab9e98dd60a53526c930dd05e28c506f1796407abd4ca59010cb2f5"
+    "sha256": "229d6f8f8ab9e98dd60a53526c930dd05e28c506f1796407abd4ca59010cb2f5",
+    "title": "Simulation review"
   },
   {
     "category": "analog",
@@ -365,7 +410,8 @@
     "title_zh": "射频电路设计",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/rf/skills/rf-design/SKILL.md",
-    "sha256": "7af5d297f2ce5f89f3364e6ec506dbb2db40b65b3c11e23b6b0f4ffbadb6adb3"
+    "sha256": "7af5d297f2ce5f89f3364e6ec506dbb2db40b65b3c11e23b6b0f4ffbadb6adb3",
+    "title": "RF circuit design"
   },
   {
     "category": "analog",
@@ -373,7 +419,8 @@
     "title_zh": "SAR逐次逼近ADC",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/sar-adc/SKILL.md",
-    "sha256": "5418d4ee90e16979646aeaa6e4e233a377742a105dffa8999980447c07710ec0"
+    "sha256": "5418d4ee90e16979646aeaa6e4e233a377742a105dffa8999980447c07710ec0",
+    "title": "SAR ADC design"
   },
   {
     "category": "analog",
@@ -381,7 +428,8 @@
     "title_zh": "SerDes串并转换",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/serdes/SKILL.md",
-    "sha256": "3f494ea463469b0e646711b7aa0e0c5e5df00520668ace91c44550cf7dde24b7"
+    "sha256": "3f494ea463469b0e646711b7aa0e0c5e5df00520668ace91c44550cf7dde24b7",
+    "title": "SerDes design"
   },
   {
     "category": "analog",
@@ -389,7 +437,8 @@
     "title_zh": "SKY130工艺模型",
     "repo": "Arcadia-1/gmoverid-skill",
     "path": "sky130-pdk/SKILL.md",
-    "sha256": "e6df86270865aeb2e52b09919cc08f4fd02015e4ec4b93a1a090aefca895ff03"
+    "sha256": "e6df86270865aeb2e52b09919cc08f4fd02015e4ec4b93a1a090aefca895ff03",
+    "title": "SKY130 process models"
   },
   {
     "category": "analog",
@@ -397,7 +446,8 @@
     "title_zh": "电源监控器",
     "repo": "Arcadia-1/ams-skills",
     "path": "skills/supervisor/SKILL.md",
-    "sha256": "f4cd5695f7ce8916ef24b258a75b75922773cce249686072007798afb376ea1f"
+    "sha256": "f4cd5695f7ce8916ef24b258a75b75922773cce249686072007798afb376ea1f",
+    "title": "Supply supervision"
   },
   {
     "category": "analog",
@@ -405,7 +455,8 @@
     "title_zh": "晶体管模型",
     "repo": "Arcadia-1/gmoverid-skill",
     "path": "transistor-models/SKILL.md",
-    "sha256": "288ad800043bfd85ffeef4183a22f86c09cc2502d91f4efc4a5d0f175583e81a"
+    "sha256": "288ad800043bfd85ffeef4183a22f86c09cc2502d91f4efc4a5d0f175583e81a",
+    "title": "Transistor models"
   },
   {
     "category": "analog",
@@ -413,7 +464,8 @@
     "title_zh": "Virtuoso库管理",
     "repo": "Arcadia-1/analog-agents",
     "path": "skills/virtuoso-librarian/SKILL.md",
-    "sha256": "5f5ea62c96738a48d87337c38af85bc9cae4aa80b768b758f529f0e02375fd9e"
+    "sha256": "5f5ea62c96738a48d87337c38af85bc9cae4aa80b768b758f529f0e02375fd9e",
+    "title": "Virtuoso library management"
   },
   {
     "category": "board",
@@ -421,7 +473,8 @@
     "title_zh": "Altium元件库",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/altium-library/SKILL.md",
-    "sha256": "2f72d114ce825b9167f1a5bb8dda0fafe9ffd910faf774eb26f77c0ea8f3d75a"
+    "sha256": "2f72d114ce825b9167f1a5bb8dda0fafe9ffd910faf774eb26f77c0ea8f3d75a",
+    "title": "Altium component libraries"
   },
   {
     "category": "board",
@@ -429,7 +482,8 @@
     "title_zh": "Altium版图审查",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/altium-pcb-review/SKILL.md",
-    "sha256": "4fb13dc92310bebe4a35632f85ae8c37365c7aad1f8fc15dbf53b231c9765192"
+    "sha256": "4fb13dc92310bebe4a35632f85ae8c37365c7aad1f8fc15dbf53b231c9765192",
+    "title": "Altium PCB review"
   },
   {
     "category": "board",
@@ -437,7 +491,8 @@
     "title_zh": "Altium原理图审查",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/altium-schematic-review/SKILL.md",
-    "sha256": "df4b7a85c60fb142f756bf318a0d0e44ab0f3a5d7aade560c2b9122f2b4d90d8"
+    "sha256": "df4b7a85c60fb142f756bf318a0d0e44ab0f3a5d7aade560c2b9122f2b4d90d8",
+    "title": "Altium schematic review"
   },
   {
     "category": "board",
@@ -445,7 +500,8 @@
     "title_zh": "BOM归档",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/bom-material-archive/SKILL.md",
-    "sha256": "749720343bbb5f7ba740d2f4d680d951c0e117875fa9958b736e9b61a7365e16"
+    "sha256": "749720343bbb5f7ba740d2f4d680d951c0e117875fa9958b736e9b61a7365e16",
+    "title": "BOM archiving"
   },
   {
     "category": "board",
@@ -453,7 +509,8 @@
     "title_zh": "CAN调试",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/can-debug/SKILL.md",
-    "sha256": "0057a649cb934ca14e019d99d935bac7cc786c32b369388cb65afa4333201c10"
+    "sha256": "0057a649cb934ca14e019d99d935bac7cc786c32b369388cb65afa4333201c10",
+    "title": "CAN debugging"
   },
   {
     "category": "board",
@@ -461,7 +518,8 @@
     "title_zh": "器件寻源",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/component-sourcing/SKILL.md",
-    "sha256": "0e1c90f2d8e2700cb746ee42e256e9e61f838b2ca860c33763a4b56c7ca77b56"
+    "sha256": "0e1c90f2d8e2700cb746ee42e256e9e61f838b2ca860c33763a4b56c7ca77b56",
+    "title": "Component sourcing"
   },
   {
     "category": "board",
@@ -469,7 +527,8 @@
     "title_zh": "器件手册检索",
     "repo": "Gary-Hobson/skills",
     "path": "datasheet/SKILL.md",
-    "sha256": "bd5deeb8ec8a297e76dd9e54943f0e7181e2440bc03712677f21d9330b01513c"
+    "sha256": "bd5deeb8ec8a297e76dd9e54943f0e7181e2440bc03712677f21d9330b01513c",
+    "title": "Datasheet lookup"
   },
   {
     "category": "board",
@@ -477,7 +536,8 @@
     "title_zh": "电路设计审查",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/design-and-review-circuit/SKILL.md",
-    "sha256": "5ae0a2f78456fcb1e64d204f8d088f7103309bccc49dfd76932cc9c1ecb4c554"
+    "sha256": "5ae0a2f78456fcb1e64d204f8d088f7103309bccc49dfd76932cc9c1ecb4c554",
+    "title": "Circuit design review"
   },
   {
     "category": "board",
@@ -485,7 +545,8 @@
     "title_zh": "立创EDA",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/easyeda-agent/SKILL.md",
-    "sha256": "d8565966356dcbd8effa9fb79070418851456a38c6a703d7784edcf374b75c24"
+    "sha256": "d8565966356dcbd8effa9fb79070418851456a38c6a703d7784edcf374b75c24",
+    "title": "EasyEDA design"
   },
   {
     "category": "board",
@@ -493,7 +554,8 @@
     "title_zh": "手册解读",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/ee-datasheet-master/SKILL.md",
-    "sha256": "aa023aa9efc033aee38267b46c47d5e4eb666d59f4e370a82335009584c37e50"
+    "sha256": "aa023aa9efc033aee38267b46c47d5e4eb666d59f4e370a82335009584c37e50",
+    "title": "Datasheet interpretation"
   },
   {
     "category": "board",
@@ -501,7 +563,8 @@
     "title_zh": "硬件设计复核",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/hardware-design-review/SKILL.md",
-    "sha256": "47938c7885cce48a2d9a511d868fd0166882ae2a50637c016fa6e17c49711fdd"
+    "sha256": "47938c7885cce48a2d9a511d868fd0166882ae2a50637c016fa6e17c49711fdd",
+    "title": "Hardware design review"
   },
   {
     "category": "board",
@@ -509,7 +572,8 @@
     "title_zh": "封装库设计",
     "repo": "seanrobertwright/lril-kicad-skills",
     "path": "skills/kicad-footprint/SKILL.md",
-    "sha256": "f328037421f50e4b8545e499b73e43d279859825a28dd50c8811b448c13ce0c8"
+    "sha256": "f328037421f50e4b8545e499b73e43d279859825a28dd50c8811b448c13ce0c8",
+    "title": "Footprint design"
   },
   {
     "category": "board",
@@ -517,7 +581,8 @@
     "title_zh": "器件库查找",
     "repo": "seanrobertwright/lril-kicad-skills",
     "path": "skills/kicad-parts/SKILL.md",
-    "sha256": "e576b8a47487704e2db318aa8963a39f9bb44150d6008f6850d43fe4d13d9d8a"
+    "sha256": "e576b8a47487704e2db318aa8963a39f9bb44150d6008f6850d43fe4d13d9d8a",
+    "title": "Component library search"
   },
   {
     "category": "board",
@@ -525,7 +590,8 @@
     "title_zh": "KiCad评审",
     "repo": "seanrobertwright/lril-kicad-skills",
     "path": "skills/kicad-review/SKILL.md",
-    "sha256": "789d211e5f55e5445e5bd6f18e6a095c612b62def208b7ce1c40760d0caed402"
+    "sha256": "789d211e5f55e5445e5bd6f18e6a095c612b62def208b7ce1c40760d0caed402",
+    "title": "KiCad review"
   },
   {
     "category": "board",
@@ -533,7 +599,8 @@
     "title_zh": "KiCad原理图",
     "repo": "seanrobertwright/lril-kicad-skills",
     "path": "skills/kicad-schematic/SKILL.md",
-    "sha256": "8d2ba864589d03ecc2608112eece806b05a77ac42ccc875cc85f643d42e763ef"
+    "sha256": "8d2ba864589d03ecc2608112eece806b05a77ac42ccc875cc85f643d42e763ef",
+    "title": "KiCad schematics"
   },
   {
     "category": "board",
@@ -541,7 +608,8 @@
     "title_zh": "符号设计",
     "repo": "seanrobertwright/lril-kicad-skills",
     "path": "skills/kicad-symbol/SKILL.md",
-    "sha256": "154be50027e4cbf27834a74110bc8bd96dd7e24f1870d56c67d1cf064983cac9"
+    "sha256": "154be50027e4cbf27834a74110bc8bd96dd7e24f1870d56c67d1cf064983cac9",
+    "title": "Symbol design"
   },
   {
     "category": "board",
@@ -549,7 +617,8 @@
     "title_zh": "立创手册查询",
     "repo": "Gary-Hobson/skills",
     "path": "lcsc-datasheet/SKILL.md",
-    "sha256": "fc27b4e1d0b8e1b8ed663e6add36def6f6a7e4bea628716c08e809bd1da8e785"
+    "sha256": "fc27b4e1d0b8e1b8ed663e6add36def6f6a7e4bea628716c08e809bd1da8e785",
+    "title": "LCSC datasheets"
   },
   {
     "category": "board",
@@ -557,7 +626,8 @@
     "title_zh": "逻辑分析仪",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/logic-analyzer/SKILL.md",
-    "sha256": "59260044e761dc5d35c628973a0221eb8ae4694c343c8fb9695caabb901aa066"
+    "sha256": "59260044e761dc5d35c628973a0221eb8ae4694c343c8fb9695caabb901aa066",
+    "title": "Logic analyzer measurements"
   },
   {
     "category": "board",
@@ -565,7 +635,8 @@
     "title_zh": "网表查询",
     "repo": "Gary-Hobson/skills",
     "path": "netlist-query/SKILL.md",
-    "sha256": "f3f7375f2682e985f36eb3e54f60ca828c8ba41b35a0293b035133149d4ae7ac"
+    "sha256": "f3f7375f2682e985f36eb3e54f60ca828c8ba41b35a0293b035133149d4ae7ac",
+    "title": "Netlist queries"
   },
   {
     "category": "board",
@@ -573,7 +644,8 @@
     "title_zh": "走线载流检查",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-current-check/SKILL.md",
-    "sha256": "573054cb4d3a4c34f354ac244bcc0e7168f5373d70d53de3bfb76b4cdbd5ec66"
+    "sha256": "573054cb4d3a4c34f354ac244bcc0e7168f5373d70d53de3bfb76b4cdbd5ec66",
+    "title": "Trace current capacity"
   },
   {
     "category": "board",
@@ -581,7 +653,8 @@
     "title_zh": "KiCad设计流程",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-design-workflow/SKILL.md",
-    "sha256": "afa0f48e293a1737d3b2250e33e23254e48ff0366f9ee712bac0cea6620a04e9"
+    "sha256": "afa0f48e293a1737d3b2250e33e23254e48ff0366f9ee712bac0cea6620a04e9",
+    "title": "KiCad design flow"
   },
   {
     "category": "board",
@@ -589,7 +662,8 @@
     "title_zh": "制板输出",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-fab-export/SKILL.md",
-    "sha256": "e880641b9ecb18bf46f64e7bc0066252f61ba6f633818064e9b7ef618755afae"
+    "sha256": "e880641b9ecb18bf46f64e7bc0066252f61ba6f633818064e9b7ef618755afae",
+    "title": "Fabrication exports"
   },
   {
     "category": "board",
@@ -597,7 +671,8 @@
     "title_zh": "PCB布局审查",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/pcb-layout-review/SKILL.md",
-    "sha256": "f16fc338c7f51225c0b9186b8a7c3245d9374d843f5c3c47433925b4e350fc08"
+    "sha256": "f16fc338c7f51225c0b9186b8a7c3245d9374d843f5c3c47433925b4e350fc08",
+    "title": "PCB layout review"
   },
   {
     "category": "board",
@@ -605,7 +680,8 @@
     "title_zh": "元件布局",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-placement/SKILL.md",
-    "sha256": "0e035d21ed4cbdd09772e6f1df9b43f77a480fb2eceb8e0b7709f13f33165a73"
+    "sha256": "0e035d21ed4cbdd09772e6f1df9b43f77a480fb2eceb8e0b7709f13f33165a73",
+    "title": "Component placement"
   },
   {
     "category": "board",
@@ -613,7 +689,8 @@
     "title_zh": "PCB布线",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-routing/SKILL.md",
-    "sha256": "bde375cb16a94f93371826c54cad9120c8d4da662689e29e6348bab83910b2c2"
+    "sha256": "bde375cb16a94f93371826c54cad9120c8d4da662689e29e6348bab83910b2c2",
+    "title": "PCB routing"
   },
   {
     "category": "board",
@@ -621,7 +698,8 @@
     "title_zh": "原理图设计",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-schematic/SKILL.md",
-    "sha256": "87ce14b442ab9ca02f692abac7a8d6c41c08b792661e4e1c29a4fcb3f5e97718"
+    "sha256": "87ce14b442ab9ca02f692abac7a8d6c41c08b792661e4e1c29a4fcb3f5e97718",
+    "title": "Schematic design"
   },
   {
     "category": "board",
@@ -629,7 +707,8 @@
     "title_zh": "PCB验证",
     "repo": "hminhphi/kicad-pcb-workflow",
     "path": "skills/pcb-verify/SKILL.md",
-    "sha256": "e9e8410d0dbf1bd6b400c70b531bb8c9be2a1b0b657ee7a4e727de6e605faca5"
+    "sha256": "e9e8410d0dbf1bd6b400c70b531bb8c9be2a1b0b657ee7a4e727de6e605faca5",
+    "title": "PCB verification"
   },
   {
     "category": "board",
@@ -637,7 +716,8 @@
     "title_zh": "PCBA采购审核",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/qualify-pcba-sourcing/SKILL.md",
-    "sha256": "6e2dd977497012931e0d2067adda81a4f72a0589d3991d3e6a34aa6bb5b7c923"
+    "sha256": "6e2dd977497012931e0d2067adda81a4f72a0589d3991d3e6a34aa6bb5b7c923",
+    "title": "PCBA sourcing review"
   },
   {
     "category": "board",
@@ -645,7 +725,8 @@
     "title_zh": "原理图分析",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/schematic-analyzer/SKILL.md",
-    "sha256": "5d52132262a3773ac9f40b778c8608f4b1eb9cc93a36355630ba6c4bee979979"
+    "sha256": "5d52132262a3773ac9f40b778c8608f4b1eb9cc93a36355630ba6c4bee979979",
+    "title": "Schematic analysis"
   },
   {
     "category": "board",
@@ -653,7 +734,8 @@
     "title_zh": "VISA仪器调试",
     "repo": "zhr1008/hardware-design-skills",
     "path": "skills/visa-debug/SKILL.md",
-    "sha256": "f48bddbd6234c511e3a869097cc27edefa9c005819c80777a10802c1e37ac82f"
+    "sha256": "f48bddbd6234c511e3a869097cc27edefa9c005819c80777a10802c1e37ac82f",
+    "title": "VISA instrument debugging"
   },
   {
     "category": "compute",
@@ -661,7 +743,8 @@
     "title_zh": "APU内存调优",
     "repo": "amd/skills",
     "path": "staging/apu-memory-tuner/SKILL.md",
-    "sha256": "7622962583e1a9be411a241b6415b3ce67374eeee569b17c53a90f715b53db5b"
+    "sha256": "7622962583e1a9be411a241b6415b3ce67374eeee569b17c53a90f715b53db5b",
+    "title": "APU memory tuning"
   },
   {
     "category": "compute",
@@ -669,7 +752,8 @@
     "title_zh": "模型迁移",
     "repo": "Ascend/agent-skills",
     "path": "skills/drivingsdk-ascend-model-migration/SKILL.md",
-    "sha256": "e5f603fa7da7c51764fffca31ce9fa7bf56736f6702785ebfa7154fd032bb36b"
+    "sha256": "e5f603fa7da7c51764fffca31ce9fa7bf56736f6702785ebfa7154fd032bb36b",
+    "title": "Model migration"
   },
   {
     "category": "compute",
@@ -677,7 +761,8 @@
     "title_zh": "昇腾性能异常",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascend-profiling-anomaly/SKILL.md",
-    "sha256": "24440a3e66f0a8cf7de3fc9875aafa37c45c55170f859e50ad0fc192479d4d58"
+    "sha256": "24440a3e66f0a8cf7de3fc9875aafa37c45c55170f859e50ad0fc192479d4d58",
+    "title": "Ascend profiling anomalies"
   },
   {
     "category": "compute",
@@ -685,7 +770,8 @@
     "title_zh": "AscendC代码审查",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-code-review/SKILL.md",
-    "sha256": "44916e2c25a5cfa1bb50c474988b79f8b4a5905f7771e83870409bf852ddd2ad"
+    "sha256": "44916e2c25a5cfa1bb50c474988b79f8b4a5905f7771e83870409bf852ddd2ad",
+    "title": "Ascend C code review"
   },
   {
     "category": "compute",
@@ -693,7 +779,8 @@
     "title_zh": "AscendC算子设计",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-design/SKILL.md",
-    "sha256": "236847e9c4947753f3542f6003f0a179d70577eae9c941870d60cdb29ca7c51d"
+    "sha256": "236847e9c4947753f3542f6003f0a179d70577eae9c941870d60cdb29ca7c51d",
+    "title": "Ascend C operator design"
   },
   {
     "category": "compute",
@@ -701,7 +788,8 @@
     "title_zh": "AscendC算子开发",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-dev/SKILL.md",
-    "sha256": "78e046f093b670d548a3bc1db6f8344bf169ff971deeff18d2e50394758f34c9"
+    "sha256": "78e046f093b670d548a3bc1db6f8344bf169ff971deeff18d2e50394758f34c9",
+    "title": "Ascend C operator development"
   },
   {
     "category": "compute",
@@ -709,7 +797,8 @@
     "title_zh": "AscendC性能评估",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-performance-eval/SKILL.md",
-    "sha256": "a064fec3ec258e8b4d0d5466a1d83ce717855375b8f7093b65600e0e53017637"
+    "sha256": "a064fec3ec258e8b4d0d5466a1d83ce717855375b8f7093b65600e0e53017637",
+    "title": "Ascend C performance evaluation"
   },
   {
     "category": "compute",
@@ -717,7 +806,8 @@
     "title_zh": "AscendC性能优化",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-performance-optim/SKILL.md",
-    "sha256": "39d9ad72bc30af3334f4d233560f45ac6bf56d016a4e7487f0b9b3d3edccc650"
+    "sha256": "39d9ad72bc30af3334f4d233560f45ac6bf56d016a4e7487f0b9b3d3edccc650",
+    "title": "Ascend C performance tuning"
   },
   {
     "category": "compute",
@@ -725,7 +815,8 @@
     "title_zh": "AscendC精度定位",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-precision-debug/SKILL.md",
-    "sha256": "10a9bc17b7b44743ef2bf7df3472341f35510cdc64fd083d7868a8ce2299c79b"
+    "sha256": "10a9bc17b7b44743ef2bf7df3472341f35510cdc64fd083d7868a8ce2299c79b",
+    "title": "Ascend C precision debugging"
   },
   {
     "category": "compute",
@@ -733,7 +824,8 @@
     "title_zh": "AscendC精度评估",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-precision-eval/SKILL.md",
-    "sha256": "94e80d676c3635d06f664106d28a2bc2928f1a876b1c7756fb7e6ebdfa7dd212"
+    "sha256": "94e80d676c3635d06f664106d28a2bc2928f1a876b1c7756fb7e6ebdfa7dd212",
+    "title": "Ascend C precision evaluation"
   },
   {
     "category": "compute",
@@ -741,7 +833,8 @@
     "title_zh": "AscendC测试生成",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascendc-operator-testcase-gen/SKILL.md",
-    "sha256": "73cf4e4ff0afbf57c72eb08f0fe5df25f4a65a00382b7d28aeb752d232ea7554"
+    "sha256": "73cf4e4ff0afbf57c72eb08f0fe5df25f4a65a00382b7d28aeb752d232ea7554",
+    "title": "Ascend C test generation"
   },
   {
     "category": "compute",
@@ -749,7 +842,8 @@
     "title_zh": "ATB算子迁移",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascend-transformer-boost/skills/atb-aclnn-operator-migration/SKILL.md",
-    "sha256": "cd10901e8d2034dd2e20aed1b8175285c57aed2ccaf72552275384ba230f8877"
+    "sha256": "cd10901e8d2034dd2e20aed1b8175285c57aed2ccaf72552275384ba230f8877",
+    "title": "ATB operator migration"
   },
   {
     "category": "compute",
@@ -757,7 +851,8 @@
     "title_zh": "ATB用例生成",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascend-transformer-boost/skills/atb-csv-testcase-generator/SKILL.md",
-    "sha256": "7593be2ecb6feedcd445b1a08a9e9067d4cd16473095a4801e4287c6ecf5194c"
+    "sha256": "7593be2ecb6feedcd445b1a08a9e9067d4cd16473095a4801e4287c6ecf5194c",
+    "title": "ATB test generation"
   },
   {
     "category": "compute",
@@ -765,7 +860,8 @@
     "title_zh": "ATB用例测试",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascend-transformer-boost/skills/atb-csv-tester/SKILL.md",
-    "sha256": "8debe81fb968c94febe565924e0b795fcd43e36037f97f0008200df7c597aaf7"
+    "sha256": "8debe81fb968c94febe565924e0b795fcd43e36037f97f0008200df7c597aaf7",
+    "title": "ATB test execution"
   },
   {
     "category": "compute",
@@ -773,7 +869,8 @@
     "title_zh": "ATB调试",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascend-transformer-boost/skills/atb-debug-guide/SKILL.md",
-    "sha256": "1811bcff7e307c10a089853434a3232f22bc82ac8cc10907283028c4546ee8d2"
+    "sha256": "1811bcff7e307c10a089853434a3232f22bc82ac8cc10907283028c4546ee8d2",
+    "title": "ATB debugging"
   },
   {
     "category": "compute",
@@ -781,7 +878,8 @@
     "title_zh": "ACLNN迁移流程",
     "repo": "Ascend/agent-skills",
     "path": "skills/ascend-transformer-boost/skills/atb-ops-to-aclnn-migration-workflow/SKILL.md",
-    "sha256": "757ec2fddb9b3561f63fbe108fe4d38620700b8591bee50fd0715c2a5365021f"
+    "sha256": "757ec2fddb9b3561f63fbe108fe4d38620700b8591bee50fd0715c2a5365021f",
+    "title": "Migration to ACLNN"
   },
   {
     "category": "compute",
@@ -789,7 +887,8 @@
     "title_zh": "ATC模型转换",
     "repo": "Ascend/agent-skills",
     "path": "skills/atc-model-converter/SKILL.md",
-    "sha256": "0a1aeef4b6ffbf1afc748bc230e2db2afac39a389dcded0534ec5528aa531d37"
+    "sha256": "0a1aeef4b6ffbf1afc748bc230e2db2afac39a389dcded0534ec5528aa531d37",
+    "title": "ATC model conversion"
   },
   {
     "category": "compute",
@@ -797,7 +896,8 @@
     "title_zh": "CATLASS生成",
     "repo": "Ascend/agent-skills",
     "path": "skills/catlass-operator-code-gen/SKILL.md",
-    "sha256": "5b9ab231cee89433970a0ff2bf130f9d3e6b429f1bb215a8fd1557d73e7c2c91"
+    "sha256": "5b9ab231cee89433970a0ff2bf130f9d3e6b429f1bb215a8fd1557d73e7c2c91",
+    "title": "CATLASS code generation"
   },
   {
     "category": "compute",
@@ -805,7 +905,8 @@
     "title_zh": "CATLASS设计",
     "repo": "Ascend/agent-skills",
     "path": "skills/catlass-operator-design/SKILL.md",
-    "sha256": "382229f1f815bc5042236a639b9e898955bbd0f9b903a1a35559ce3aeadf0467"
+    "sha256": "382229f1f815bc5042236a639b9e898955bbd0f9b903a1a35559ce3aeadf0467",
+    "title": "CATLASS design"
   },
   {
     "category": "compute",
@@ -813,7 +914,8 @@
     "title_zh": "CATLASS开发",
     "repo": "Ascend/agent-skills",
     "path": "skills/catlass-operator-dev/SKILL.md",
-    "sha256": "110d07fe5913f3de1342348302df4a65ef76d798add590519045fc9bd9df2aa6"
+    "sha256": "110d07fe5913f3de1342348302df4a65ef76d798add590519045fc9bd9df2aa6",
+    "title": "CATLASS development"
   },
   {
     "category": "compute",
@@ -821,7 +923,8 @@
     "title_zh": "CATLASS调优",
     "repo": "Ascend/agent-skills",
     "path": "skills/catlass-operator-performance-optim/SKILL.md",
-    "sha256": "21115ae769a8bf51449b79c7f779bf78bcc5bcbdf060bab63f362fcdb633a4b0"
+    "sha256": "21115ae769a8bf51449b79c7f779bf78bcc5bcbdf060bab63f362fcdb633a4b0",
+    "title": "CATLASS tuning"
   },
   {
     "category": "compute",
@@ -829,7 +932,8 @@
     "title_zh": "CUDA错误诊断",
     "repo": "NVIDIA/skills",
     "path": "skills/compute-sanitizer-diagnose-cuda-bugs/SKILL.md",
-    "sha256": "0253adc748efd1154a2337f87f44a4b236426dfed5b777ac5cea3f1a4bcba491"
+    "sha256": "0253adc748efd1154a2337f87f44a4b236426dfed5b777ac5cea3f1a4bcba491",
+    "title": "CUDA error diagnosis"
   },
   {
     "category": "compute",
@@ -837,7 +941,8 @@
     "title_zh": "CUDA-Python",
     "repo": "NVIDIA/skills",
     "path": "skills/cuda-python/SKILL.md",
-    "sha256": "49e6e80337d6da868c47aa40ecd512e072e9c481684c31c8614b159cd30dfd9e"
+    "sha256": "49e6e80337d6da868c47aa40ecd512e072e9c481684c31c8614b159cd30dfd9e",
+    "title": "CUDA Python"
   },
   {
     "category": "compute",
@@ -845,7 +950,8 @@
     "title_zh": "FlyDSL内核编写",
     "repo": "amd/skills",
     "path": "skills/flydsl-kernel-authoring/SKILL.md",
-    "sha256": "fa12ff68f1fab893544b138353625bf68baf6e49df1ac6629cb8c17276ee0be2"
+    "sha256": "fa12ff68f1fab893544b138353625bf68baf6e49df1ac6629cb8c17276ee0be2",
+    "title": "FlyDSL kernel authoring"
   },
   {
     "category": "compute",
@@ -853,7 +959,8 @@
     "title_zh": "FlyDSL轨迹分析",
     "repo": "amd/skills",
     "path": "skills/flydsl-kernel-trace-analysis/SKILL.md",
-    "sha256": "1025119e1214e25ba7288be7d119a06f00f4b87ef869c0cb3c73baf935c0951b"
+    "sha256": "1025119e1214e25ba7288be7d119a06f00f4b87ef869c0cb3c73baf935c0951b",
+    "title": "FlyDSL trace analysis"
   },
   {
     "category": "compute",
@@ -861,7 +968,8 @@
     "title_zh": "HCCL通信测试",
     "repo": "Ascend/agent-skills",
     "path": "skills/hccl-test/SKILL.md",
-    "sha256": "da3a701a31233dc12245b37994c4063ac7683968cfecc4e17b438c17487a1901"
+    "sha256": "da3a701a31233dc12245b37994c4063ac7683968cfecc4e17b438c17487a1901",
+    "title": "HCCL communication tests"
   },
   {
     "category": "compute",
@@ -869,7 +977,8 @@
     "title_zh": "Accordo校验",
     "repo": "amd/skills",
     "path": "skills/intellikit-accordo-validation/SKILL.md",
-    "sha256": "ff6003408ce8f890a342cf259ebef66f73a1b73ac8179182923c6a5dcc3af841"
+    "sha256": "ff6003408ce8f890a342cf259ebef66f73a1b73ac8179182923c6a5dcc3af841",
+    "title": "Accordo validation"
   },
   {
     "category": "compute",
@@ -877,7 +986,8 @@
     "title_zh": "Kerncap隔离",
     "repo": "amd/skills",
     "path": "skills/intellikit-kerncap-isolate/SKILL.md",
-    "sha256": "f871a61928a312474662e45d6b98d7c3c69e28a7126a5c8a5cf8fa188a393adc"
+    "sha256": "f871a61928a312474662e45d6b98d7c3c69e28a7126a5c8a5cf8fa188a393adc",
+    "title": "Kerncap isolation"
   },
   {
     "category": "compute",
@@ -885,7 +995,8 @@
     "title_zh": "Linex性能分析",
     "repo": "amd/skills",
     "path": "skills/intellikit-linex-profiling/SKILL.md",
-    "sha256": "55921c990b1dfc05ac86bf4956b35fd4c9a5fd471934493645e936d1f2bde1e4"
+    "sha256": "55921c990b1dfc05ac86bf4956b35fd4c9a5fd471934493645e936d1f2bde1e4",
+    "title": "Linex profiling"
   },
   {
     "category": "compute",
@@ -893,7 +1004,8 @@
     "title_zh": "Metrix性能分析",
     "repo": "amd/skills",
     "path": "skills/intellikit-metrix-profiling/SKILL.md",
-    "sha256": "a2301ee2337430b755749f8aab21c635c8983912e1cd8f2f0bd66f3353095a1c"
+    "sha256": "a2301ee2337430b755749f8aab21c635c8983912e1cd8f2f0bd66f3353095a1c",
+    "title": "Metrix profiling"
   },
   {
     "category": "compute",
@@ -901,7 +1013,8 @@
     "title_zh": "Nexus轨迹",
     "repo": "amd/skills",
     "path": "skills/intellikit-nexus-trace/SKILL.md",
-    "sha256": "15a1f94bab5786a8cc3d66935b8247da5f8e6e30713fe49ba5dcbbb86a508970"
+    "sha256": "15a1f94bab5786a8cc3d66935b8247da5f8e6e30713fe49ba5dcbbb86a508970",
+    "title": "Nexus tracing"
   },
   {
     "category": "compute",
@@ -909,7 +1022,8 @@
     "title_zh": "Jetson推理内存",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-inference-mem-tune/SKILL.md",
-    "sha256": "329a322031d2971ad46e2d88bd4744219eeb788e03cbd33001aa4a4fe35c19ab"
+    "sha256": "329a322031d2971ad46e2d88bd4744219eeb788e03cbd33001aa4a4fe35c19ab",
+    "title": "Jetson inference memory"
   },
   {
     "category": "compute",
@@ -917,7 +1031,8 @@
     "title_zh": "Jetson大模型基准",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-llm-benchmark/SKILL.md",
-    "sha256": "53432dfa4d208879424bce6be9e728d7af63935115ab6f27cc42506911413c71"
+    "sha256": "53432dfa4d208879424bce6be9e728d7af63935115ab6f27cc42506911413c71",
+    "title": "Jetson LLM benchmarks"
   },
   {
     "category": "compute",
@@ -925,7 +1040,8 @@
     "title_zh": "Jetson内存审计",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-memory-audit/SKILL.md",
-    "sha256": "c751cb62c4a6b4ac4286528dff868d3266184ee7bd91ec6de818d456bb538cdd"
+    "sha256": "c751cb62c4a6b4ac4286528dff868d3266184ee7bd91ec6de818d456bb538cdd",
+    "title": "Jetson memory audit"
   },
   {
     "category": "compute",
@@ -933,7 +1049,8 @@
     "title_zh": "Jetson内存优化",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-optimize-memory/SKILL.md",
-    "sha256": "94401c223ed5ba0a7cf6af35af66deb140f75ce42dee47d7f388e5d8a2348be6"
+    "sha256": "94401c223ed5ba0a7cf6af35af66deb140f75ce42dee47d7f388e5d8a2348be6",
+    "title": "Jetson memory optimization"
   },
   {
     "category": "compute",
@@ -941,7 +1058,8 @@
     "title_zh": "Jetson视频测评",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-video-benchmark/SKILL.md",
-    "sha256": "4e90b11572d477009a9b3641b45e041f8eca92bba0bdfd85126eaba4590fc5be"
+    "sha256": "4e90b11572d477009a9b3641b45e041f8eca92bba0bdfd85126eaba4590fc5be",
+    "title": "Jetson video benchmarks"
   },
   {
     "category": "compute",
@@ -949,7 +1067,8 @@
     "title_zh": "内核Roofline分析",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/kernel-roofline-explainer/SKILL.md",
-    "sha256": "e1d25e630a22b0000ad973539179ac98b2bc49200eff991abc407f361a480c41"
+    "sha256": "e1d25e630a22b0000ad973539179ac98b2bc49200eff991abc407f361a480c41",
+    "title": "Kernel Roofline analysis"
   },
   {
     "category": "compute",
@@ -957,7 +1076,8 @@
     "title_zh": "Magpie内核评测",
     "repo": "amd/skills",
     "path": "skills/magpie-kernel-evaluator/SKILL.md",
-    "sha256": "b10e48bb8f4f93ecbce94ae90e4da98a191da24285e96a67102365071c73364e"
+    "sha256": "b10e48bb8f4f93ecbce94ae90e4da98a191da24285e96a67102365071c73364e",
+    "title": "Magpie kernel evaluation"
   },
   {
     "category": "compute",
@@ -965,7 +1085,8 @@
     "title_zh": "CUDA转ROCm",
     "repo": "amd/skills",
     "path": "skills/moat-cuda-to-rocm/SKILL.md",
-    "sha256": "f08244533c8fdf60cf3c874f41802e8ef4b6e4b0604ecf6e12522a17f969994e"
+    "sha256": "f08244533c8fdf60cf3c874f41802e8ef4b6e4b0604ecf6e12522a17f969994e",
+    "title": "CUDA to ROCm migration"
   },
   {
     "category": "compute",
@@ -973,7 +1094,8 @@
     "title_zh": "NPU适配审查",
     "repo": "Ascend/agent-skills",
     "path": "skills/npu-adapter-reviewer/SKILL.md",
-    "sha256": "919793f57f3520566cbcc4345faac9f0bbbe09d8850f679f63141dea8556c61d"
+    "sha256": "919793f57f3520566cbcc4345faac9f0bbbe09d8850f679f63141dea8556c61d",
+    "title": "NPU adapter review"
   },
   {
     "category": "compute",
@@ -981,7 +1103,8 @@
     "title_zh": "NPU状态检查",
     "repo": "Ascend/agent-skills",
     "path": "skills/npu-smi/SKILL.md",
-    "sha256": "d639ab8edc91cad5b1ed626eea8093a7f5038a494eee12590db94cb59ef91b1d"
+    "sha256": "d639ab8edc91cad5b1ed626eea8093a7f5038a494eee12590db94cb59ef91b1d",
+    "title": "NPU status checks"
   },
   {
     "category": "compute",
@@ -989,7 +1112,8 @@
     "title_zh": "CPU移植GPU",
     "repo": "NVIDIA/skills",
     "path": "skills/nsight-port-cpu-to-gpu/SKILL.md",
-    "sha256": "4bc49ad0b9f3b25abf1fafc137dad2f1c3dc906d202122cf9ee4fd1c463f7d6c"
+    "sha256": "4bc49ad0b9f3b25abf1fafc137dad2f1c3dc906d202122cf9ee4fd1c463f7d6c",
+    "title": "CPU to GPU porting"
   },
   {
     "category": "compute",
@@ -997,7 +1121,8 @@
     "title_zh": "Quark训练后量化",
     "repo": "amd/skills",
     "path": "skills/quark-torch-llm-ptq/SKILL.md",
-    "sha256": "d0397eb2895953ca092f8018d47054d84c3ef10833c9d20d59bc65bffb975528"
+    "sha256": "d0397eb2895953ca092f8018d47054d84c3ef10833c9d20d59bc65bffb975528",
+    "title": "Quark post-training quantization"
   },
   {
     "category": "compute",
@@ -1005,7 +1130,8 @@
     "title_zh": "ROCm内核瓶颈",
     "repo": "amd/skills",
     "path": "skills/rocprof-compute-kernel-bottleneck/SKILL.md",
-    "sha256": "59f1ff5058e07998f82ad76e16dd8ec5e96b5077d1a86dfa902f8609d2db930e"
+    "sha256": "59f1ff5058e07998f82ad76e16dd8ec5e96b5077d1a86dfa902f8609d2db930e",
+    "title": "ROCm kernel bottlenecks"
   },
   {
     "category": "compute",
@@ -1013,7 +1139,8 @@
     "title_zh": "ROCm内存分析",
     "repo": "amd/skills",
     "path": "skills/rocprof-compute-memory/SKILL.md",
-    "sha256": "db3134566c7f1fa43a2e564e428a105acb9a024b7fb328d8cf5910610f29c9c4"
+    "sha256": "db3134566c7f1fa43a2e564e428a105acb9a024b7fb328d8cf5910610f29c9c4",
+    "title": "ROCm memory analysis"
   },
   {
     "category": "compute",
@@ -1021,7 +1148,8 @@
     "title_zh": "ROCm指令采样",
     "repo": "amd/skills",
     "path": "skills/rocprof-compute-pc-sampling/SKILL.md",
-    "sha256": "3bcf0df61761a85f794265f0fcc7f71b953d8f42581bc294db305be2b83e53ed"
+    "sha256": "3bcf0df61761a85f794265f0fcc7f71b953d8f42581bc294db305be2b83e53ed",
+    "title": "ROCm instruction sampling"
   },
   {
     "category": "compute",
@@ -1029,7 +1157,8 @@
     "title_zh": "ROCm屋顶线",
     "repo": "amd/skills",
     "path": "skills/rocprof-compute-roofline/SKILL.md",
-    "sha256": "1880f653ec52aeb37f1df2ee5dbb5bceeb7430a60533e4e9c6a88d2445a48b13"
+    "sha256": "1880f653ec52aeb37f1df2ee5dbb5bceeb7430a60533e4e9c6a88d2445a48b13",
+    "title": "ROCm Roofline analysis"
   },
   {
     "category": "compute",
@@ -1037,7 +1166,8 @@
     "title_zh": "ROCm峰值利用率",
     "repo": "amd/skills",
     "path": "skills/rocprof-compute-speed-of-light/SKILL.md",
-    "sha256": "46b2c9b2ddee45f262e17757a721f6a82dbaf72148e084711d14e4efa6da53cd"
+    "sha256": "46b2c9b2ddee45f262e17757a721f6a82dbaf72148e084711d14e4efa6da53cd",
+    "title": "ROCm peak utilization"
   },
   {
     "category": "compute",
@@ -1045,7 +1175,8 @@
     "title_zh": "Torch轨迹",
     "repo": "amd/skills",
     "path": "skills/rocprof-compute-torch-trace/SKILL.md",
-    "sha256": "96b042a098545ac530981519b483f7bb5edffe1bd148c6d06ce2edcd92271ebc"
+    "sha256": "96b042a098545ac530981519b483f7bb5edffe1bd148c6d06ce2edcd92271ebc",
+    "title": "Torch traces"
   },
   {
     "category": "compute",
@@ -1053,7 +1184,8 @@
     "title_zh": "性能计数采样",
     "repo": "amd/skills",
     "path": "skills/rocprofiler-pc-sampling/SKILL.md",
-    "sha256": "3d484774d3349832f47def853e6a619db9fa30eb4edef222ac3a98c3e67cf131"
+    "sha256": "3d484774d3349832f47def853e6a619db9fa30eb4edef222ac3a98c3e67cf131",
+    "title": "Performance counter sampling"
   },
   {
     "category": "compute",
@@ -1061,7 +1193,8 @@
     "title_zh": "Instinct推理",
     "repo": "amd/skills",
     "path": "skills/serving-llms-on-instinct/SKILL.md",
-    "sha256": "54a1aadee60eceaa605a922ea9d825d03eb44c20876fbfd16d68e8415565fdfe"
+    "sha256": "54a1aadee60eceaa605a922ea9d825d03eb44c20876fbfd16d68e8415565fdfe",
+    "title": "Instinct inference"
   },
   {
     "category": "compute",
@@ -1069,7 +1202,8 @@
     "title_zh": "GPU向NPU迁移",
     "repo": "Ascend/agent-skills",
     "path": "skills/simple-vector-triton-gpu-to-npu/SKILL.md",
-    "sha256": "d0623c86ddd8ffc91b5c7fc67b96b6d9ba13d106b33da5c57431972e126f8a9c"
+    "sha256": "d0623c86ddd8ffc91b5c7fc67b96b6d9ba13d106b33da5c57431972e126f8a9c",
+    "title": "GPU to NPU migration"
   },
   {
     "category": "compute",
@@ -1077,7 +1211,8 @@
     "title_zh": "cuTile内核添加",
     "repo": "NVIDIA/skills",
     "path": "skills/tilegym-adding-cutile-kernel/SKILL.md",
-    "sha256": "27068b4e36a8dd2ea782c3c9661452b157cafc36a5e245bda6729e2fe18b6d84"
+    "sha256": "27068b4e36a8dd2ea782c3c9661452b157cafc36a5e245bda6729e2fe18b6d84",
+    "title": "Adding cuTile kernels"
   },
   {
     "category": "compute",
@@ -1085,7 +1220,8 @@
     "title_zh": "cuTile转Julia",
     "repo": "NVIDIA/skills",
     "path": "skills/tilegym-converting-cutile-to-julia/SKILL.md",
-    "sha256": "2f8d0329cfe899ae85fd33d333c48dda44ed3a9d52ceea91cae2005634a70716"
+    "sha256": "2f8d0329cfe899ae85fd33d333c48dda44ed3a9d52ceea91cae2005634a70716",
+    "title": "cuTile to Julia"
   },
   {
     "category": "compute",
@@ -1093,7 +1229,8 @@
     "title_zh": "cuTile转Triton",
     "repo": "NVIDIA/skills",
     "path": "skills/tilegym-converting-cutile-to-triton/SKILL.md",
-    "sha256": "3a857b76afb3b734380505847d89e2d47b997cb118b1c3226ab0a183df4d9606"
+    "sha256": "3a857b76afb3b734380505847d89e2d47b997cb118b1c3226ab0a183df4d9606",
+    "title": "cuTile to Triton"
   },
   {
     "category": "compute",
@@ -1101,7 +1238,8 @@
     "title_zh": "cuTile性能优化",
     "repo": "NVIDIA/skills",
     "path": "skills/tilegym-improve-cutile-kernel-perf/SKILL.md",
-    "sha256": "50031cc274b9039b70a4d59c62efc3c7b737a5c0c450c3779f68295129052ecb"
+    "sha256": "50031cc274b9039b70a4d59c62efc3c7b737a5c0c450c3779f68295129052ecb",
+    "title": "cuTile performance tuning"
   },
   {
     "category": "compute",
@@ -1109,7 +1247,8 @@
     "title_zh": "Triton代码生成",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-code-gen/SKILL.md",
-    "sha256": "b4b8a3f9e08c354bbd9a681e2643e1b70fc00a76b2f80ea92532f045e71623c4"
+    "sha256": "b4b8a3f9e08c354bbd9a681e2643e1b70fc00a76b2f80ea92532f045e71623c4",
+    "title": "Triton code generation"
   },
   {
     "category": "compute",
@@ -1117,7 +1256,8 @@
     "title_zh": "Triton代码审查",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-code-review/SKILL.md",
-    "sha256": "22683586b9fe8078b5869f6b6a75254c0d0116e25cfa9a32158ca90bc7e11c42"
+    "sha256": "22683586b9fe8078b5869f6b6a75254c0d0116e25cfa9a32158ca90bc7e11c42",
+    "title": "Triton code review"
   },
   {
     "category": "compute",
@@ -1125,7 +1265,8 @@
     "title_zh": "Triton设计",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-design/SKILL.md",
-    "sha256": "73de40419726a57cf9b4fafa67d8049fc6f5350803989fa2b953c0f0e8b3f5eb"
+    "sha256": "73de40419726a57cf9b4fafa67d8049fc6f5350803989fa2b953c0f0e8b3f5eb",
+    "title": "Triton operator design"
   },
   {
     "category": "compute",
@@ -1133,7 +1274,8 @@
     "title_zh": "Triton开发",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-dev/SKILL.md",
-    "sha256": "66c74d5cff1acad69155494255479f74fee90694539d0075cee3c1f5e874af67"
+    "sha256": "66c74d5cff1acad69155494255479f74fee90694539d0075cee3c1f5e874af67",
+    "title": "Triton development"
   },
   {
     "category": "compute",
@@ -1141,7 +1283,8 @@
     "title_zh": "Triton性能评估",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-performance-eval/SKILL.md",
-    "sha256": "f2a6cb7e319ee56cb7cfe5211a7d4c41aceb490203ab4abe11575dcec9585485"
+    "sha256": "f2a6cb7e319ee56cb7cfe5211a7d4c41aceb490203ab4abe11575dcec9585485",
+    "title": "Triton performance evaluation"
   },
   {
     "category": "compute",
@@ -1149,7 +1292,8 @@
     "title_zh": "Triton性能优化",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-performance-optim/SKILL.md",
-    "sha256": "a72676ec160f168693b92394525c2c03dbdaed2158031d13426d956505772d08"
+    "sha256": "a72676ec160f168693b92394525c2c03dbdaed2158031d13426d956505772d08",
+    "title": "Triton optimization"
   },
   {
     "category": "compute",
@@ -1157,7 +1301,8 @@
     "title_zh": "Triton精度评估",
     "repo": "Ascend/agent-skills",
     "path": "skills/triton-operator-precision-eval/SKILL.md",
-    "sha256": "3c1b7a73059ce1fe5d9144b05a9dfa6794ac41683333261fc0e734778e778f3f"
+    "sha256": "3c1b7a73059ce1fe5d9144b05a9dfa6794ac41683333261fc0e734778e778f3f",
+    "title": "Triton precision evaluation"
   },
   {
     "category": "compute",
@@ -1165,7 +1310,8 @@
     "title_zh": "AIE编译优化",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-aie-compiler-oriented-optimizations/SKILL.md",
-    "sha256": "8a86e4a52fbf8225bd9c3e801b6c7c25bccec997ec5c979f396ca7adffb49c5d"
+    "sha256": "8a86e4a52fbf8225bd9c3e801b6c7c25bccec997ec5c979f396ca7adffb49c5d",
+    "title": "AIE compiler optimization"
   },
   {
     "category": "compute",
@@ -1173,7 +1319,8 @@
     "title_zh": "AIE内核开发",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-aie-kernel-development/SKILL.md",
-    "sha256": "227041ee0e244d96a70201de33a072e75646934d0ba2e9f34ff141c18325391c"
+    "sha256": "227041ee0e244d96a70201de33a072e75646934d0ba2e9f34ff141c18325391c",
+    "title": "AIE kernel development"
   },
   {
     "category": "compute",
@@ -1181,7 +1328,8 @@
     "title_zh": "自定义算子流程",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-custom-op/SKILL.md",
-    "sha256": "1ff9917ee64633492c965046e0532277dc3024072acd3a600f538be9c030e16f"
+    "sha256": "1ff9917ee64633492c965046e0532277dc3024072acd3a600f538be9c030e16f",
+    "title": "Custom operator workflow"
   },
   {
     "category": "compute",
@@ -1189,7 +1337,8 @@
     "title_zh": "自定义算子筛选",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-custom-op-candidates/SKILL.md",
-    "sha256": "de5408346bc97ff7266d86391b51c25c8e754c7bde000d9f9db718d27fc6a934"
+    "sha256": "de5408346bc97ff7266d86391b51c25c8e754c7bde000d9f9db718d27fc6a934",
+    "title": "Custom operator selection"
   },
   {
     "category": "compute",
@@ -1197,7 +1346,8 @@
     "title_zh": "自定义算子实现",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-custom-op-implementation/SKILL.md",
-    "sha256": "2c22cf161d0d3d761f77114c80c0bc915718a158054d0dd39c9c5f1437c2df83"
+    "sha256": "2c22cf161d0d3d761f77114c80c0bc915718a158054d0dd39c9c5f1437c2df83",
+    "title": "Custom operator implementation"
   },
   {
     "category": "compute",
@@ -1205,7 +1355,8 @@
     "title_zh": "模型反量化",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-dequantize-model/SKILL.md",
-    "sha256": "570183ac1c989e227e1ebc236b844da65381914ec9ea30f16e8df8ece5d0adbb"
+    "sha256": "570183ac1c989e227e1ebc236b844da65381914ec9ea30f16e8df8ece5d0adbb",
+    "title": "Model dequantization"
   },
   {
     "category": "compute",
@@ -1213,7 +1364,8 @@
     "title_zh": "FFN量化",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-ffn-quantization/SKILL.md",
-    "sha256": "c00872f674365596e0cc798e027d4c04535d10cf878ead38d7dace0d7082967a"
+    "sha256": "c00872f674365596e0cc798e027d4c04535d10cf878ead38d7dace0d7082967a",
+    "title": "FFN quantization"
   },
   {
     "category": "compute",
@@ -1221,7 +1373,8 @@
     "title_zh": "计算图分区",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-partition-analysis/SKILL.md",
-    "sha256": "3ea00e9a2459d4be5e9611cf637838158be14cc3b90104ec2c19fb036e3abd72"
+    "sha256": "3ea00e9a2459d4be5e9611cf637838158be14cc3b90104ec2c19fb036e3abd72",
+    "title": "Graph partitioning"
   },
   {
     "category": "compute",
@@ -1229,7 +1382,8 @@
     "title_zh": "峰值带宽",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-peak-bandwidth-analysis/SKILL.md",
-    "sha256": "884994b92a4b9c097cd0856a4c664ed1dd2da5b62cf1c204b0c2160a3cfa329b"
+    "sha256": "884994b92a4b9c097cd0856a4c664ed1dd2da5b62cf1c204b0c2160a3cfa329b",
+    "title": "Peak bandwidth"
   },
   {
     "category": "compute",
@@ -1237,7 +1391,8 @@
     "title_zh": "性能诊断",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-perf-analysis/SKILL.md",
-    "sha256": "ea6ba6332bd423c565b092c5e308fc23567b7bd96b7a2f6fb0db231ae72598ce"
+    "sha256": "ea6ba6332bd423c565b092c5e308fc23567b7bd96b7a2f6fb0db231ae72598ce",
+    "title": "Performance diagnosis"
   },
   {
     "category": "compute",
@@ -1245,7 +1400,8 @@
     "title_zh": "Vitis量化",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vai-quantization-guide/SKILL.md",
-    "sha256": "2c8f019bbc3eb89d3533c6e61c4f0533eccb29ce607d4745dec3d6a396503af7"
+    "sha256": "2c8f019bbc3eb89d3533c6e61c4f0533eccb29ce607d4745dec3d6a396503af7",
+    "title": "Vitis quantization"
   },
   {
     "category": "compute",
@@ -1253,7 +1409,8 @@
     "title_zh": "Triton向量优化",
     "repo": "Ascend/agent-skills",
     "path": "skills/vector-triton-ascend-ops-optimizer/SKILL.md",
-    "sha256": "5dfd5710d9c49cd45ff8cf5f584529b2b3af5939d6dd13cd8ff24ca8c0b67226"
+    "sha256": "5dfd5710d9c49cd45ff8cf5f584529b2b3af5939d6dd13cd8ff24ca8c0b67226",
+    "title": "Triton vector optimization"
   },
   {
     "category": "digital",
@@ -1261,7 +1418,8 @@
     "title_zh": "架构审查",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/arch-review/SKILL.md",
-    "sha256": "7d9463adbe4d2b11847b47ad1435c2f18adaf99446aed9bb1bc4ace6f5a4ff10"
+    "sha256": "7d9463adbe4d2b11847b47ad1435c2f18adaf99446aed9bb1bc4ace6f5a4ff10",
+    "title": "Architecture review"
   },
   {
     "category": "digital",
@@ -1269,7 +1427,8 @@
     "title_zh": "芯片架构",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/architecture/skills/architecture/SKILL.md",
-    "sha256": "17043cf02d04578b8f228bc3db0d6d818f1505f7758a4ed58233a28cb6c2c56b"
+    "sha256": "17043cf02d04578b8f228bc3db0d6d818f1505f7758a4ed58233a28cb6c2c56b",
+    "title": "Chip architecture"
   },
   {
     "category": "digital",
@@ -1277,7 +1436,8 @@
     "title_zh": "架构探索",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/architecture-explore/SKILL.md",
-    "sha256": "4462da2a840606f01409abaa4b3143838d3b42b4be07de43076812072ad66d86"
+    "sha256": "4462da2a840606f01409abaa4b3143838d3b42b4be07de43076812072ad66d86",
+    "title": "Architecture exploration"
   },
   {
     "category": "digital",
@@ -1285,7 +1445,8 @@
     "title_zh": "Chipyard导出RTL",
     "repo": "xsw632/ChipAgent",
     "path": "skills/chipyard-rtl/SKILL.md",
-    "sha256": "d81571ad45741c0edc9486cc9328ed91bf8e9794984d045b91d7dd8ca88a4c65"
+    "sha256": "d81571ad45741c0edc9486cc9328ed91bf8e9794984d045b91d7dd8ca88a4c65",
+    "title": "Chipyard RTL export"
   },
   {
     "category": "digital",
@@ -1293,7 +1454,8 @@
     "title_zh": "Chisel编译",
     "repo": "xsw632/ChipAgent",
     "path": "skills/compile/SKILL.md",
-    "sha256": "e02fb863e1d0935899f4ed269e574aa22b6d249103253ecfc6ed9a5fbffef78f"
+    "sha256": "e02fb863e1d0935899f4ed269e574aa22b6d249103253ecfc6ed9a5fbffef78f",
+    "title": "Chisel compilation"
   },
   {
     "category": "digital",
@@ -1301,7 +1463,8 @@
     "title_zh": "编译工具链",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/compiler/skills/compiler-toolchain/SKILL.md",
-    "sha256": "127915fad88f2355d733dec4a1bee61a64eda669b473cacab9e5ab41d8f81cc4"
+    "sha256": "127915fad88f2355d733dec4a1bee61a64eda669b473cacab9e5ab41d8f81cc4",
+    "title": "Compiler toolchains"
   },
   {
     "category": "digital",
@@ -1309,7 +1472,8 @@
     "title_zh": "Chisel调试",
     "repo": "xsw632/ChipAgent",
     "path": "skills/debug/SKILL.md",
-    "sha256": "b73349444d141ceaaee5a76260f61b75fc90d87bff967eb375002728c7818716"
+    "sha256": "b73349444d141ceaaee5a76260f61b75fc90d87bff967eb375002728c7818716",
+    "title": "Chisel debugging"
   },
   {
     "category": "digital",
@@ -1317,7 +1481,8 @@
     "title_zh": "硬件生成",
     "repo": "xsw632/ChipAgent",
     "path": "skills/generate/SKILL.md",
-    "sha256": "383f34fb5be5941030dd5caa8102d5a3d44865d087012295bba2f88a8e2e854a"
+    "sha256": "383f34fb5be5941030dd5caa8102d5a3d44865d087012295bba2f88a8e2e854a",
+    "title": "Hardware generation"
   },
   {
     "category": "digital",
@@ -1325,7 +1490,8 @@
     "title_zh": "代码检查",
     "repo": "xsw632/ChipAgent",
     "path": "skills/lint/SKILL.md",
-    "sha256": "7d2daff35c49d1f9835ad811d303b0ef3c569d0029c7248df7967780da2d3c64"
+    "sha256": "7d2daff35c49d1f9835ad811d303b0ef3c569d0029c7248df7967780da2d3c64",
+    "title": "Hardware lint checks"
   },
   {
     "category": "digital",
@@ -1333,7 +1499,8 @@
     "title_zh": "存储器IP",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/memory-ip/skills/memory-ip-design/SKILL.md",
-    "sha256": "8f6d0fe1f89a8a053e511029ccbf9c619173bd1691b48474d2487faba77506b6"
+    "sha256": "8f6d0fe1f89a8a053e511029ccbf9c619173bd1691b48474d2487faba77506b6",
+    "title": "Memory IP"
   },
   {
     "category": "digital",
@@ -1341,7 +1508,8 @@
     "title_zh": "芯片架构设计",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/p2-arch-design/SKILL.md",
-    "sha256": "88c6db6d657a73f6d3ffa59f70611b2b48a7518a4066e587232e4dae38ddf41f"
+    "sha256": "88c6db6d657a73f6d3ffa59f70611b2b48a7518a4066e587232e4dae38ddf41f",
+    "title": "Chip architecture design"
   },
   {
     "category": "digital",
@@ -1349,7 +1517,8 @@
     "title_zh": "设计空间探索",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rat-dse/SKILL.md",
-    "sha256": "6486664088b7bf3f86ac6f08a42f1c2c8ebdfc19e122f2295e50ef575a1ddd1f"
+    "sha256": "6486664088b7bf3f86ac6f08a42f1c2c8ebdfc19e122f2295e50ef575a1ddd1f",
+    "title": "Design space exploration"
   },
   {
     "category": "digital",
@@ -1357,7 +1526,8 @@
     "title_zh": "规格解析",
     "repo": "xsw632/ChipAgent",
     "path": "skills/requirement-parser/SKILL.md",
-    "sha256": "e871c471e5a839887e7e3fdca9b7c68f951f4c8c4b18bdcf27631c749438a436"
+    "sha256": "e871c471e5a839887e7e3fdca9b7c68f951f4c8c4b18bdcf27631c749438a436",
+    "title": "Specification parsing"
   },
   {
     "category": "digital",
@@ -1365,7 +1535,8 @@
     "title_zh": "RTL架构评审",
     "repo": "simra-tech/OpenADA",
     "path": "skills/review-rtl-architecture/SKILL.md",
-    "sha256": "68bae96faab7cc79b584c6c4e8d18904400edc361eb47cb6f61107c52d077236"
+    "sha256": "68bae96faab7cc79b584c6c4e8d18904400edc361eb47cb6f61107c52d077236",
+    "title": "RTL architecture review"
   },
   {
     "category": "digital",
@@ -1373,7 +1544,8 @@
     "title_zh": "RTL设计",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/rtl-design/skills/rtl-design/SKILL.md",
-    "sha256": "812ae6dc62b7e4a586ac2cc1adcc7d4173ea90b8d244a819e75d61369519ba99"
+    "sha256": "812ae6dc62b7e4a586ac2cc1adcc7d4173ea90b8d244a819e75d61369519ba99",
+    "title": "RTL design"
   },
   {
     "category": "digital",
@@ -1381,7 +1553,8 @@
     "title_zh": "IP实例化",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-ip-instantiate/SKILL.md",
-    "sha256": "29278ff7f00b37ca092a8c1203b4a74bcb3eea86f3d4d18bb5d29f6756a041ec"
+    "sha256": "29278ff7f00b37ca092a8c1203b4a74bcb3eea86f3d4d18bb5d29f6756a041ec",
+    "title": "IP instantiation"
   },
   {
     "category": "digital",
@@ -1389,7 +1562,8 @@
     "title_zh": "IP-XACT生成",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-ipxact-gen/SKILL.md",
-    "sha256": "aa42d989a8e5ce36c5f3b658aa1176fa3d27a2b20a15cf29f466b86ba15ffdb0"
+    "sha256": "aa42d989a8e5ce36c5f3b658aa1176fa3d27a2b20a15cf29f466b86ba15ffdb0",
+    "title": "IP-XACT generation"
   },
   {
     "category": "digital",
@@ -1397,7 +1571,8 @@
     "title_zh": "微架构细化",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p3-uarch-design/SKILL.md",
-    "sha256": "6eb224f36fd11389f898519fa828d3a0f63382c3e7d4ecd6c67d7e4506e02fcc"
+    "sha256": "6eb224f36fd11389f898519fa828d3a0f63382c3e7d4ecd6c67d7e4506e02fcc",
+    "title": "Microarchitecture refinement"
   },
   {
     "category": "digital",
@@ -1405,7 +1580,8 @@
     "title_zh": "RTL模块实现",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p4-implement/SKILL.md",
-    "sha256": "b50bc1d810bb8893cdec5c6062faacdd3e26c3a3e0851ae080493546ed6bfb23"
+    "sha256": "b50bc1d810bb8893cdec5c6062faacdd3e26c3a3e0851ae080493546ed6bfb23",
+    "title": "RTL block implementation"
   },
   {
     "category": "digital",
@@ -1413,7 +1589,8 @@
     "title_zh": "RTL重构",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p4s-refactor/SKILL.md",
-    "sha256": "b8c88c9557be86bae734ab676859b165e5a90f7009ba3ce0cc160f3f162ebeb2"
+    "sha256": "b8c88c9557be86bae734ab676859b165e5a90f7009ba3ce0cc160f3f162ebeb2",
+    "title": "RTL refactoring"
   },
   {
     "category": "digital",
@@ -1421,7 +1598,8 @@
     "title_zh": "RTL修复",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/rtl-repair/SKILL.md",
-    "sha256": "1300f35f957d72f055bdd2184c0b7f4804f7c00a3134c448dd0e4f4053974ab3"
+    "sha256": "1300f35f957d72f055bdd2184c0b7f4804f7c00a3134c448dd0e4f4053974ab3",
+    "title": "RTL repair"
   },
   {
     "category": "digital",
@@ -1429,7 +1607,8 @@
     "title_zh": "SoC集成",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/soc/skills/soc-integration/SKILL.md",
-    "sha256": "ce9dce49a49878cfa45fb33d654528002d840e4dcd618e92fcdf65f38c14c2ac"
+    "sha256": "ce9dce49a49878cfa45fb33d654528002d840e4dcd618e92fcdf65f38c14c2ac",
+    "title": "SoC integration"
   },
   {
     "category": "digital",
@@ -1437,7 +1616,8 @@
     "title_zh": "规格审查",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/spec-review/SKILL.md",
-    "sha256": "1e088904b89b715a1d543e3cb2fd2ef329158231e59df98e7ab39c5d427096ad"
+    "sha256": "1e088904b89b715a1d543e3cb2fd2ef329158231e59df98e7ab39c5d427096ad",
+    "title": "Specification review"
   },
   {
     "category": "digital",
@@ -1445,7 +1625,8 @@
     "title_zh": "规格转RTL",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/spec-to-rtl/SKILL.md",
-    "sha256": "11baeb33926b922da8ac50b3fae53e90b00f3376de1f091b2690629e96ac2bd9"
+    "sha256": "11baeb33926b922da8ac50b3fae53e90b00f3376de1f091b2690629e96ac2bd9",
+    "title": "Specification to RTL"
   },
   {
     "category": "digital",
@@ -1453,7 +1634,8 @@
     "title_zh": "规格验证",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/spec-validator/SKILL.md",
-    "sha256": "d0cc3872664211385532e53b1f3781191e78be6db58c69ef383e2318f275abf6"
+    "sha256": "d0cc3872664211385532e53b1f3781191e78be6db58c69ef383e2318f275abf6",
+    "title": "Specification validation"
   },
   {
     "category": "digital",
@@ -1461,7 +1643,8 @@
     "title_zh": "SRAM映射",
     "repo": "xsw632/ChipAgent",
     "path": "skills/sram-mapping/SKILL.md",
-    "sha256": "cc7a0f64d4ae9c7aab7fd8180b5dd8c09c07e9337a2876d532428db76b426475"
+    "sha256": "cc7a0f64d4ae9c7aab7fd8180b5dd8c09c07e9337a2876d532428db76b426475",
+    "title": "SRAM mapping"
   },
   {
     "category": "digital",
@@ -1469,7 +1652,8 @@
     "title_zh": "SystemC建模",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/systemc/SKILL.md",
-    "sha256": "c9ee6ce01ccfa651fdc4096d90fd4ffc78066db32ef139a0ce64dd404de4f1d9"
+    "sha256": "c9ee6ce01ccfa651fdc4096d90fd4ffc78066db32ef139a0ce64dd404de4f1d9",
+    "title": "SystemC modeling"
   },
   {
     "category": "digital",
@@ -1477,7 +1661,8 @@
     "title_zh": "SystemVerilog编码",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/systemverilog/SKILL.md",
-    "sha256": "cdd4579114ae30730008f6d2a885885161a1441d76db625aa323b2dbb2aa14c0"
+    "sha256": "cdd4579114ae30730008f6d2a885885161a1441d76db625aa323b2dbb2aa14c0",
+    "title": "SystemVerilog coding"
   },
   {
     "category": "embedded",
@@ -1485,7 +1670,8 @@
     "title_zh": "ATmega328P-Nano",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/avr/atmega328p-nano/SKILL.md",
-    "sha256": "0c7a1156ef45c20d8eb325d64db3610db3b98d433a88e2ae7151e6e82528484d"
+    "sha256": "0c7a1156ef45c20d8eb325d64db3610db3b98d433a88e2ae7151e6e82528484d",
+    "title": "ATmega328P Nano"
   },
   {
     "category": "embedded",
@@ -1493,7 +1679,8 @@
     "title_zh": "ATmega32U4-Beetle",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/avr/atmega32u4-beetle/SKILL.md",
-    "sha256": "426c00b248e3c531c25aebae78b58e8e0f17d613f56aeb3b73013ef18a9a0b08"
+    "sha256": "426c00b248e3c531c25aebae78b58e8e0f17d613f56aeb3b73013ef18a9a0b08",
+    "title": "ATmega32U4 Beetle"
   },
   {
     "category": "embedded",
@@ -1501,7 +1688,8 @@
     "title_zh": "BEU1000-EVUBA",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/baikal/beu1000-evuba/SKILL.md",
-    "sha256": "f8ad1926bd69aa95bd58d53528854be6a105f23180ff48c969868e6fd2f5564e"
+    "sha256": "f8ad1926bd69aa95bd58d53528854be6a105f23180ff48c969868e6fd2f5564e",
+    "title": "BEU1000 EVUBA"
   },
   {
     "category": "embedded",
@@ -1509,7 +1697,8 @@
     "title_zh": "蓝牙NUS",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/ble-nus-template/SKILL.md",
-    "sha256": "d7f0a141ee6ba6c6dc6efd3c4bdbcffda02f2a2d0be755544e3a6b4fe7c4d5dd"
+    "sha256": "d7f0a141ee6ba6c6dc6efd3c4bdbcffda02f2a2d0be755544e3a6b4fe7c4d5dd",
+    "title": "Bluetooth Nordic UART Service"
   },
   {
     "category": "embedded",
@@ -1517,7 +1706,8 @@
     "title_zh": "Zephyr板级启动",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/board-bringup/SKILL.md",
-    "sha256": "81aa6bf1fc58522cef8b42bf1c8a78d1dc85bd802e56ddfab310bae1d61d4d8b"
+    "sha256": "81aa6bf1fc58522cef8b42bf1c8a78d1dc85bd802e56ddfab310bae1d61d4d8b",
+    "title": "Zephyr board bring-up"
   },
   {
     "category": "embedded",
@@ -1525,7 +1715,8 @@
     "title_zh": "板级配置",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/board-config/SKILL.md",
-    "sha256": "16383a8eb4dafbf51ab5a406d267e08e0243a0240ce6e4f21ecbc1f432fa998e"
+    "sha256": "16383a8eb4dafbf51ab5a406d267e08e0243a0240ce6e4f21ecbc1f432fa998e",
+    "title": "Board configuration"
   },
   {
     "category": "embedded",
@@ -1533,7 +1724,8 @@
     "title_zh": "上板检查",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/bring-up-checklist/SKILL.md",
-    "sha256": "1d39cc95886235a207e920e0587298a700f41021f12826cd3a32b3db73d266ff"
+    "sha256": "1d39cc95886235a207e920e0587298a700f41021f12826cd3a32b3db73d266ff",
+    "title": "Bring-up checks"
   },
   {
     "category": "embedded",
@@ -1541,7 +1733,8 @@
     "title_zh": "芯片约束",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/chip-rules/SKILL.md",
-    "sha256": "b3b3638585bded8e349d1eb157d5d7213af2ca452f3931210b5b132285a9cff7"
+    "sha256": "b3b3638585bded8e349d1eb157d5d7213af2ca452f3931210b5b132285a9cff7",
+    "title": "Device constraints"
   },
   {
     "category": "embedded",
@@ -1549,7 +1742,8 @@
     "title_zh": "蓝牙低功耗",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/connectivity-ble/SKILL.md",
-    "sha256": "c3c8daacf8cfab832c14acf380830e28535967738671d432351bd7c3fcf51792"
+    "sha256": "c3c8daacf8cfab832c14acf380830e28535967738671d432351bd7c3fcf51792",
+    "title": "Bluetooth Low Energy"
   },
   {
     "category": "embedded",
@@ -1557,7 +1751,8 @@
     "title_zh": "USB与CAN",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/connectivity-usb-can/SKILL.md",
-    "sha256": "7724c626aff10f72eabce4c0941bc807cba77fdc638e5b7b492ac4189648ff41"
+    "sha256": "7724c626aff10f72eabce4c0941bc807cba77fdc638e5b7b492ac4189648ff41",
+    "title": "USB and CAN"
   },
   {
     "category": "embedded",
@@ -1565,7 +1760,8 @@
     "title_zh": "设备树",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/devicetree/SKILL.md",
-    "sha256": "0a6b6d1d8e85b4dc68a0b3fd5748edc87ae7178ef54c23598a6f170ec183a777"
+    "sha256": "0a6b6d1d8e85b4dc68a0b3fd5748edc87ae7178ef54c23598a6f170ec183a777",
+    "title": "Device trees"
   },
   {
     "category": "embedded",
@@ -1573,7 +1769,8 @@
     "title_zh": "端侧AI",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/edge-ai-workflow/SKILL.md",
-    "sha256": "9802ba5c12c8ecaba77e9371f1a2b892ee8048abd4d3d32c39ebede1f65a445c"
+    "sha256": "9802ba5c12c8ecaba77e9371f1a2b892ee8048abd4d3d32c39ebede1f65a445c",
+    "title": "Edge AI"
   },
   {
     "category": "embedded",
@@ -1581,7 +1778,8 @@
     "title_zh": "固件架构",
     "repo": "rovinax/embedded-skills",
     "path": "skills/embedded-architecture/SKILL.md",
-    "sha256": "565a0a581171c73f41621357a023ad62f80b468700a661db04baa893a18acbea"
+    "sha256": "565a0a581171c73f41621357a023ad62f80b468700a661db04baa893a18acbea",
+    "title": "Firmware architecture"
   },
   {
     "category": "embedded",
@@ -1589,7 +1787,8 @@
     "title_zh": "外设驱动设计",
     "repo": "rovinax/embedded-skills",
     "path": "skills/embedded-driver-design/SKILL.md",
-    "sha256": "633748304296ccb8e772425a7b64fedbea07c9cc14b324cc39ad9bc997886db7"
+    "sha256": "633748304296ccb8e772425a7b64fedbea07c9cc14b324cc39ad9bc997886db7",
+    "title": "Peripheral driver design"
   },
   {
     "category": "embedded",
@@ -1597,7 +1796,8 @@
     "title_zh": "嵌入式固件",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/firmware/skills/embedded-firmware/SKILL.md",
-    "sha256": "f42115f06851ddfde9336d6c7f37558b76a3edef18eac5883194ee6b7b5053ca"
+    "sha256": "f42115f06851ddfde9336d6c7f37558b76a3edef18eac5883194ee6b7b5053ca",
+    "title": "Embedded firmware"
   },
   {
     "category": "embedded",
@@ -1605,7 +1805,8 @@
     "title_zh": "ISR设计",
     "repo": "rovinax/embedded-skills",
     "path": "skills/embedded-isr-design/SKILL.md",
-    "sha256": "047803f8bb610769786c76cf9c3c9e99eb6ab428431ad1d8a2967e39b0c90f23"
+    "sha256": "047803f8bb610769786c76cf9c3c9e99eb6ab428431ad1d8a2967e39b0c90f23",
+    "title": "Interrupt service routines"
   },
   {
     "category": "embedded",
@@ -1613,7 +1814,8 @@
     "title_zh": "RTOS架构",
     "repo": "rovinax/embedded-skills",
     "path": "skills/embedded-rtos-design/SKILL.md",
-    "sha256": "894e75a646c44e54447933cd67c494e9a6712529b82837da962893f19afdb0d6"
+    "sha256": "894e75a646c44e54447933cd67c494e9a6712529b82837da962893f19afdb0d6",
+    "title": "RTOS architecture"
   },
   {
     "category": "embedded",
@@ -1621,7 +1823,8 @@
     "title_zh": "ESP32异常",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/esp32-panic-diagnosis/SKILL.md",
-    "sha256": "cb471899b2c7054f6856e773e227bce35eb77c65742fab8a9257181b9df59a0e"
+    "sha256": "cb471899b2c7054f6856e773e227bce35eb77c65742fab8a9257181b9df59a0e",
+    "title": "ESP32 exception diagnosis"
   },
   {
     "category": "embedded",
@@ -1629,7 +1832,8 @@
     "title_zh": "ESP32-WROOM-30针",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32-wroom-30pin/SKILL.md",
-    "sha256": "af25560c4112b344a0892d8c3f683ddf15b7917cc6c727c6b8d97dc69748ee88"
+    "sha256": "af25560c4112b344a0892d8c3f683ddf15b7917cc6c727c6b8d97dc69748ee88",
+    "title": "ESP32-WROOM 30-pin"
   },
   {
     "category": "embedded",
@@ -1637,7 +1841,8 @@
     "title_zh": "ESP32-WROOM-36针",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32-wroom-36pin/SKILL.md",
-    "sha256": "b45b79f8f53b1faa7aafd18740b7cf591892919ee8a35be421f42c5cf0a89605"
+    "sha256": "b45b79f8f53b1faa7aafd18740b7cf591892919ee8a35be421f42c5cf0a89605",
+    "title": "ESP32-WROOM 36-pin"
   },
   {
     "category": "embedded",
@@ -1645,7 +1850,8 @@
     "title_zh": "ESP32-WROOM-38针",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32-wroom-38pin/SKILL.md",
-    "sha256": "e881f1741c0a467fcf1c23484d73fa75f36a406090bd6d11289356753989ad14"
+    "sha256": "e881f1741c0a467fcf1c23484d73fa75f36a406090bd6d11289356753989ad14",
+    "title": "ESP32-WROOM 38-pin"
   },
   {
     "category": "embedded",
@@ -1653,7 +1859,8 @@
     "title_zh": "ESP32C3-OLED",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32c3-oled042/SKILL.md",
-    "sha256": "174111e01be5b210f88a1debef274a9aaf336479a3305f387b44160048aa9996"
+    "sha256": "174111e01be5b210f88a1debef274a9aaf336479a3305f387b44160048aa9996",
+    "title": "ESP32-C3 OLED"
   },
   {
     "category": "embedded",
@@ -1661,7 +1868,8 @@
     "title_zh": "ESP32C6-LCD",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32c6-lcd147/SKILL.md",
-    "sha256": "b2a4c276b6ed76c70126cd9ac3a97555f3b69d645703d4cca4d6c4d3a03c441a"
+    "sha256": "b2a4c276b6ed76c70126cd9ac3a97555f3b69d645703d4cca4d6c4d3a03c441a",
+    "title": "ESP32-C6 LCD"
   },
   {
     "category": "embedded",
@@ -1669,7 +1877,8 @@
     "title_zh": "ESP32C6触控屏",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32c6-touch-lcd147/SKILL.md",
-    "sha256": "1aa60d7a61c6eee0917ad1308e7bc50a3e068f264775a015ecec1fdc6a622ae0"
+    "sha256": "1aa60d7a61c6eee0917ad1308e7bc50a3e068f264775a015ecec1fdc6a622ae0",
+    "title": "ESP32-C6 touch display"
   },
   {
     "category": "embedded",
@@ -1677,7 +1886,8 @@
     "title_zh": "ESP32P4-JC-M3",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32p4-jc-m3-dev/SKILL.md",
-    "sha256": "1c8d287c3fcb83e39afec8f3bdaf34402ebe90a092c2c576463f1f5cec44bb49"
+    "sha256": "1c8d287c3fcb83e39afec8f3bdaf34402ebe90a092c2c576463f1f5cec44bb49",
+    "title": "ESP32-P4 JC-M3"
   },
   {
     "category": "embedded",
@@ -1685,7 +1895,8 @@
     "title_zh": "ESP32P4-JC4880",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32p4-jc4880p443/SKILL.md",
-    "sha256": "20e942744bd3b07e29fafe74c5efc188615cf440fd568df481f85e87cca180e3"
+    "sha256": "20e942744bd3b07e29fafe74c5efc188615cf440fd568df481f85e87cca180e3",
+    "title": "ESP32-P4 JC4880"
   },
   {
     "category": "embedded",
@@ -1693,7 +1904,8 @@
     "title_zh": "ESP32S3-CAM",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32s3-cam-40pin/SKILL.md",
-    "sha256": "81b6fa50a1a17d3ee9ba2a16811a6137f39967ced53eb4a0e93c75f1442510d3"
+    "sha256": "81b6fa50a1a17d3ee9ba2a16811a6137f39967ced53eb4a0e93c75f1442510d3",
+    "title": "ESP32-S3 camera"
   },
   {
     "category": "embedded",
@@ -1701,7 +1913,8 @@
     "title_zh": "ESP32S3-RLCD",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp32/esp32s3-rlcd42/SKILL.md",
-    "sha256": "20fc3d559a7d08e62921244b479fe3f51bb43e45ffc5e541ff7c2398dcd497e8"
+    "sha256": "20fc3d559a7d08e62921244b479fe3f51bb43e45ffc5e541ff7c2398dcd497e8",
+    "title": "ESP32-S3 reflective LCD"
   },
   {
     "category": "embedded",
@@ -1709,7 +1922,8 @@
     "title_zh": "ESP8266-NodeMCU",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/esp8266/esp8266-nodemcu-30pin/SKILL.md",
-    "sha256": "05ce95ae2e3517146598bbe0c04893262441738f4495a2dd9291794df5b7d122"
+    "sha256": "05ce95ae2e3517146598bbe0c04893262441738f4495a2dd9291794df5b7d122",
+    "title": "ESP8266 NodeMCU"
   },
   {
     "category": "embedded",
@@ -1717,7 +1931,8 @@
     "title_zh": "FreeRTOS基础",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/freertos-basics/SKILL.md",
-    "sha256": "5d00af8b125a8d9822cfb84005c15dcd8daace59f6dd890fd88994c74f920dc5"
+    "sha256": "5d00af8b125a8d9822cfb84005c15dcd8daace59f6dd890fd88994c74f920dc5",
+    "title": "FreeRTOS fundamentals"
   },
   {
     "category": "embedded",
@@ -1725,7 +1940,8 @@
     "title_zh": "FreeRTOS驱动",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/freertos-driver-integration/SKILL.md",
-    "sha256": "c76d7fdff9e7f1c5148a1c6d15da1f42f511b9a8e5b99593a4f81a81583ed974"
+    "sha256": "c76d7fdff9e7f1c5148a1c6d15da1f42f511b9a8e5b99593a4f81a81583ed974",
+    "title": "FreeRTOS drivers"
   },
   {
     "category": "embedded",
@@ -1733,7 +1949,8 @@
     "title_zh": "多核任务",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/freertos-multicore/SKILL.md",
-    "sha256": "92add7bb835e614c63c327bd6fc135c2d09ecf3d8a19b275cf8ed0e70e3915a5"
+    "sha256": "92add7bb835e614c63c327bd6fc135c2d09ecf3d8a19b275cf8ed0e70e3915a5",
+    "title": "Multicore tasks"
   },
   {
     "category": "embedded",
@@ -1741,7 +1958,8 @@
     "title_zh": "HardFault定位",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/hardfault-diagnosis/SKILL.md",
-    "sha256": "e56710be327401c8114b73435ea7423252db92a778f6874a71d99f72c9884b5a"
+    "sha256": "e56710be327401c8114b73435ea7423252db92a778f6874a71d99f72c9884b5a",
+    "title": "HardFault diagnosis"
   },
   {
     "category": "embedded",
@@ -1749,7 +1967,8 @@
     "title_zh": "外设IO",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/hardware-io/SKILL.md",
-    "sha256": "4b71c161e4e3e18abcc80798bdc3e5a8f27ec1e42c2d96133fcf8765acd3fd19"
+    "sha256": "4b71c161e4e3e18abcc80798bdc3e5a8f27ec1e42c2d96133fcf8765acd3fd19",
+    "title": "Peripheral I/O"
   },
   {
     "category": "embedded",
@@ -1757,7 +1976,8 @@
     "title_zh": "Jetson相机",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-camera/SKILL.md",
-    "sha256": "6568b29b31be2c7d83a10eccb9f00e9fb3719014e4d354fca16a738d9ce43a6f"
+    "sha256": "6568b29b31be2c7d83a10eccb9f00e9fb3719014e4d354fca16a738d9ce43a6f",
+    "title": "Jetson camera integration"
   },
   {
     "category": "embedded",
@@ -1765,7 +1985,8 @@
     "title_zh": "Jetson时钟",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-clocks/SKILL.md",
-    "sha256": "9e1bc4ae8e9b50909b14f250eb9d9439c882ee33811bf2e52a6cf696886917b5"
+    "sha256": "9e1bc4ae8e9b50909b14f250eb9d9439c882ee33811bf2e52a6cf696886917b5",
+    "title": "Jetson clocks"
   },
   {
     "category": "embedded",
@@ -1773,7 +1994,8 @@
     "title_zh": "Jetson风扇",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-fan/SKILL.md",
-    "sha256": "120a4bc0e466bacba85cac4f294e90ff3be93ce721b54b1ec9a1662b36f18c18"
+    "sha256": "120a4bc0e466bacba85cac4f294e90ff3be93ce721b54b1ec9a1662b36f18c18",
+    "title": "Jetson fans"
   },
   {
     "category": "embedded",
@@ -1781,7 +2003,8 @@
     "title_zh": "Jetson以太网",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-mgbe/SKILL.md",
-    "sha256": "745ab5cab97e54fab80e20ef46f1987b00c472645065209628b5992979ebc71e"
+    "sha256": "745ab5cab97e54fab80e20ef46f1987b00c472645065209628b5992979ebc71e",
+    "title": "Jetson Ethernet"
   },
   {
     "category": "embedded",
@@ -1789,7 +2012,8 @@
     "title_zh": "Jetson功耗模式",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-nvpmodel/SKILL.md",
-    "sha256": "e7f45f72b2287337fa50d510448eb99a9cd75f5e11db9bb1b25d570bfe591ef4"
+    "sha256": "e7f45f72b2287337fa50d510448eb99a9cd75f5e11db9bb1b25d570bfe591ef4",
+    "title": "Jetson power modes"
   },
   {
     "category": "embedded",
@@ -1797,7 +2021,8 @@
     "title_zh": "Jetson-PCIe",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-pcie/SKILL.md",
-    "sha256": "38d55e9897a2725df6fea85cf9a90d7d64cb625e5ed21466de753ccb23285250"
+    "sha256": "38d55e9897a2725df6fea85cf9a90d7d64cb625e5ed21466de753ccb23285250",
+    "title": "Jetson PCIe"
   },
   {
     "category": "embedded",
@@ -1805,7 +2030,8 @@
     "title_zh": "Jetson引脚复用",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-pinmux/SKILL.md",
-    "sha256": "0af6f45689b4498a42f237d1901d08f02caac8128c287d3a5157d167acd33c8e"
+    "sha256": "0af6f45689b4498a42f237d1901d08f02caac8128c287d3a5157d167acd33c8e",
+    "title": "Jetson pin multiplexing"
   },
   {
     "category": "embedded",
@@ -1813,7 +2039,8 @@
     "title_zh": "Jetson高速物理层",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-uphy/SKILL.md",
-    "sha256": "c45e3101ce2df737a1fd618f12929bc1393711c6b3ffcf5d243d80a787390648"
+    "sha256": "c45e3101ce2df737a1fd618f12929bc1393711c6b3ffcf5d243d80a787390648",
+    "title": "Jetson high-speed PHY"
   },
   {
     "category": "embedded",
@@ -1821,7 +2048,8 @@
     "title_zh": "Jetson-USB",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-customize-usb/SKILL.md",
-    "sha256": "5c08383c04ad1f55ad452139e4e428616a42eaefe4559d6d7aa4e4f96f5e88c2"
+    "sha256": "5c08383c04ad1f55ad452139e4e428616a42eaefe4559d6d7aa4e4f96f5e88c2",
+    "title": "Jetson USB"
   },
   {
     "category": "embedded",
@@ -1829,7 +2057,8 @@
     "title_zh": "Jetson载板适配",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-derive-carrier/SKILL.md",
-    "sha256": "770df96468b5475fdfbdba5685de51a2e230641b54e9af6e8800cca5815e5733"
+    "sha256": "770df96468b5475fdfbdba5685de51a2e230641b54e9af6e8800cca5815e5733",
+    "title": "Jetson carrier boards"
   },
   {
     "category": "embedded",
@@ -1837,7 +2066,8 @@
     "title_zh": "Jetson诊断",
     "repo": "NVIDIA/skills",
     "path": "skills/jetson-diagnostic/SKILL.md",
-    "sha256": "5c2d3242b0d493090c3534c21cb9b087f85214956a216e7fae9525f3fc4cde5c"
+    "sha256": "5c2d3242b0d493090c3534c21cb9b087f85214956a216e7fae9525f3fc4cde5c",
+    "title": "Jetson diagnostics"
   },
   {
     "category": "embedded",
@@ -1845,7 +2075,8 @@
     "title_zh": "内核基础",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/kernel-basics/SKILL.md",
-    "sha256": "fbc303407ab5beb1d1ab8396e04bd6582bfbd4cb664e109110e763904d46daad"
+    "sha256": "fbc303407ab5beb1d1ab8396e04bd6582bfbd4cb664e109110e763904d46daad",
+    "title": "Kernel fundamentals"
   },
   {
     "category": "embedded",
@@ -1853,7 +2084,8 @@
     "title_zh": "LGT8F328P-MiniEVB",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/avr/lgt8f328p-minievb/SKILL.md",
-    "sha256": "6ad71030f3be6d522b0aa88f9cdea942b58db4c6c943a2e641bf1fc8565f5090"
+    "sha256": "6ad71030f3be6d522b0aa88f9cdea942b58db4c6c943a2e641bf1fc8565f5090",
+    "title": "LGT8F328P MiniEVB"
   },
   {
     "category": "embedded",
@@ -1861,7 +2093,8 @@
     "title_zh": "量产流程",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/mass-production/SKILL.md",
-    "sha256": "d377c9198add14e256118d4741802916edd3ef74ce7e08f8705121ebd2fbcab2"
+    "sha256": "d377c9198add14e256118d4741802916edd3ef74ce7e08f8705121ebd2fbcab2",
+    "title": "Production workflow"
   },
   {
     "category": "embedded",
@@ -1869,7 +2102,8 @@
     "title_zh": "固件内存分析",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/memory-analysis/SKILL.md",
-    "sha256": "02bee00e8b6351b08f5ff7232fbcd5a7a1c79d3558284fa0d4cc305dcea141f7"
+    "sha256": "02bee00e8b6351b08f5ff7232fbcd5a7a1c79d3558284fa0d4cc305dcea141f7",
+    "title": "Firmware memory analysis"
   },
   {
     "category": "embedded",
@@ -1877,7 +2111,8 @@
     "title_zh": "多核通信",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/multicore/SKILL.md",
-    "sha256": "62a8bf92f3ceef76ed9ae11e216c98390ed0e00061cc0afde62f903786e71231"
+    "sha256": "62a8bf92f3ceef76ed9ae11e216c98390ed0e00061cc0afde62f903786e71231",
+    "title": "Inter-core communication"
   },
   {
     "category": "embedded",
@@ -1885,7 +2120,8 @@
     "title_zh": "原生仿真",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/native-sim/SKILL.md",
-    "sha256": "c599843e5a35949497bc4ee78f778be9a3b5b2c6f344e07a2ca60be278238b32"
+    "sha256": "c599843e5a35949497bc4ee78f778be9a3b5b2c6f344e07a2ca60be278238b32",
+    "title": "Native simulation"
   },
   {
     "category": "embedded",
@@ -1893,7 +2129,8 @@
     "title_zh": "nRF52840-ProMicro",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/nrf/nrf52840-promicro/SKILL.md",
-    "sha256": "4ff1f449714859055ca1a1ed25d813ce690f9260c9ce455f418a101dd07b4176"
+    "sha256": "4ff1f449714859055ca1a1ed25d813ce690f9260c9ce455f418a101dd07b4176",
+    "title": "nRF52840 Pro Micro"
   },
   {
     "category": "embedded",
@@ -1901,7 +2138,8 @@
     "title_zh": "外设驱动模板",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/peripheral-driver-template/SKILL.md",
-    "sha256": "2e4657ecceee21ca79a67e90c158c0c3be7a976e9a416636d1dcff7107af5098"
+    "sha256": "2e4657ecceee21ca79a67e90c158c0c3be7a976e9a416636d1dcff7107af5098",
+    "title": "Peripheral driver template"
   },
   {
     "category": "embedded",
@@ -1909,7 +2147,8 @@
     "title_zh": "外设测试模板",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/peripheral-test-template/SKILL.md",
-    "sha256": "c32281953285821f062ff6e6aefebb19fc3f64b19fc6636e681801ea4c70bcca"
+    "sha256": "c32281953285821f062ff6e6aefebb19fc3f64b19fc6636e681801ea4c70bcca",
+    "title": "Peripheral test template"
   },
   {
     "category": "embedded",
@@ -1917,7 +2156,8 @@
     "title_zh": "引脚检查",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/pin-check/SKILL.md",
-    "sha256": "847278c2b91a27d6a6c19ece6fbf3151c1986941a350b4c45329a4e2d415cea1"
+    "sha256": "847278c2b91a27d6a6c19ece6fbf3151c1986941a350b4c45329a4e2d415cea1",
+    "title": "Pin checks"
   },
   {
     "category": "embedded",
@@ -1925,7 +2165,8 @@
     "title_zh": "功耗分析",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/power-analysis/SKILL.md",
-    "sha256": "50502e27a27599f0be8183e096ba9b3162bddad54792c1e266353b52ac5fc96e"
+    "sha256": "50502e27a27599f0be8183e096ba9b3162bddad54792c1e266353b52ac5fc96e",
+    "title": "Power analysis"
   },
   {
     "category": "embedded",
@@ -1933,7 +2174,8 @@
     "title_zh": "低功耗优化",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/power-performance/SKILL.md",
-    "sha256": "da194d32825692aa2ef7a6760c02cafff8919d81a2c2356a53465f7faeb62615"
+    "sha256": "da194d32825692aa2ef7a6760c02cafff8919d81a2c2356a53465f7faeb62615",
+    "title": "Low-power optimization"
   },
   {
     "category": "embedded",
@@ -1941,7 +2183,8 @@
     "title_zh": "射频验证",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/rf-verification/SKILL.md",
-    "sha256": "8ecff9da6b4b666fca49b5ee926136f11e161d32065254ef0ac796d928aedef9"
+    "sha256": "8ecff9da6b4b666fca49b5ee926136f11e161d32065254ef0ac796d928aedef9",
+    "title": "RF verification"
   },
   {
     "category": "embedded",
@@ -1949,7 +2192,8 @@
     "title_zh": "RP2040-Pico",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/rp2/rp2040-pico/SKILL.md",
-    "sha256": "4d01d1d5befe1efb62b0e84f54fbeecfc772744ba0bc091e06546bc8fb2afa0f"
+    "sha256": "4d01d1d5befe1efb62b0e84f54fbeecfc772744ba0bc091e06546bc8fb2afa0f",
+    "title": "RP2040 Pico"
   },
   {
     "category": "embedded",
@@ -1957,7 +2201,8 @@
     "title_zh": "RP2350A-WeAct",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/rp2/rp2350a-weact/SKILL.md",
-    "sha256": "59f9ee7bd5f984b9403a98b22e9564e5ef5f85b27203cd9d2fdaf97fad89958e"
+    "sha256": "59f9ee7bd5f984b9403a98b22e9564e5ef5f85b27203cd9d2fdaf97fad89958e",
+    "title": "RP2350A WeAct"
   },
   {
     "category": "embedded",
@@ -1965,7 +2210,8 @@
     "title_zh": "原理图转固件文档",
     "repo": "HikerPan/embedded-development-skills",
     "path": "skills/software-development/schematic-to-embedded-doc/SKILL.md",
-    "sha256": "4ede8972584fb9baab2fc0e392e969b785fb2aaaa8d90d2598a2648d435c1a56"
+    "sha256": "4ede8972584fb9baab2fc0e392e969b785fb2aaaa8d90d2598a2648d435c1a56",
+    "title": "Firmware documentation from schematics"
   },
   {
     "category": "embedded",
@@ -1973,7 +2219,8 @@
     "title_zh": "串口调试",
     "repo": "wbw-11/embedded-workflow",
     "path": "skills/serial-debug/SKILL.md",
-    "sha256": "249f82239a9563f457e8869d734ba7007f70941ae70c392d0ffaec6d2a164f27"
+    "sha256": "249f82239a9563f457e8869d734ba7007f70941ae70c392d0ffaec6d2a164f27",
+    "title": "Serial debugging"
   },
   {
     "category": "embedded",
@@ -1981,7 +2228,8 @@
     "title_zh": "STM32F401RC",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/stm32/stm32f401rc-blackpill/SKILL.md",
-    "sha256": "0a0b1c6251bda0c291c687ff0a20af8b54b9b6877d3e6933e3129e94a42143a9"
+    "sha256": "0a0b1c6251bda0c291c687ff0a20af8b54b9b6877d3e6933e3129e94a42143a9",
+    "title": "STM32F401RC Black Pill"
   },
   {
     "category": "embedded",
@@ -1989,7 +2237,8 @@
     "title_zh": "STM32F411",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/stm32/stm32f411-blackpill/SKILL.md",
-    "sha256": "14d5da711d2c7c4afcb0052eba5fba0676be969ce71bbf9db5e6caf3624234dd"
+    "sha256": "14d5da711d2c7c4afcb0052eba5fba0676be969ce71bbf9db5e6caf3624234dd",
+    "title": "STM32F411 Black Pill"
   },
   {
     "category": "embedded",
@@ -1997,7 +2246,8 @@
     "title_zh": "STM32H750",
     "repo": "alexex1993/mcu-skills",
     "path": "skills/stm32/stm32h750-weact/SKILL.md",
-    "sha256": "4ffaceaff5aed7bb5d87d1707278afe61964537daa6d7bd89d89e0ca9bfe5b2d"
+    "sha256": "4ffaceaff5aed7bb5d87d1707278afe61964537daa6d7bd89d89e0ca9bfe5b2d",
+    "title": "STM32H750 WeAct"
   },
   {
     "category": "embedded",
@@ -2005,7 +2255,8 @@
     "title_zh": "存储驱动",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/storage/SKILL.md",
-    "sha256": "41ead8a145593c22555c3777a5564ae56976c22abcdbb36e7d6b8028b904a381"
+    "sha256": "41ead8a145593c22555c3777a5564ae56976c22abcdbb36e7d6b8028b904a381",
+    "title": "Storage drivers"
   },
   {
     "category": "embedded",
@@ -2013,7 +2264,8 @@
     "title_zh": "测试与调试",
     "repo": "beriberikix/zephyr-agent-skills",
     "path": "skills/testing-debugging/SKILL.md",
-    "sha256": "b3b03a37b4fe0ac04151512a8e2621842b33210d7560cc5ff1e595c4730ad134"
+    "sha256": "b3b03a37b4fe0ac04151512a8e2621842b33210d7560cc5ff1e595c4730ad134",
+    "title": "Testing and debugging"
   },
   {
     "category": "fpga",
@@ -2021,7 +2273,8 @@
     "title_zh": "FPGA原型验证",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/fpga/skills/fpga-emulation/SKILL.md",
-    "sha256": "359e806fc78772ca6b36c685a5e612a0a06b8ac782aa36df13bb523923c374f7"
+    "sha256": "359e806fc78772ca6b36c685a5e612a0a06b8ac782aa36df13bb523923c374f7",
+    "title": "FPGA prototyping"
   },
   {
     "category": "fpga",
@@ -2029,7 +2282,8 @@
     "title_zh": "HPS桥接",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/fpga-hps-bridge/SKILL.md",
-    "sha256": "773fb70f146fd2c8cb3c725c39a3658f566dc055741c12e6715a3c3da7e4bb85"
+    "sha256": "773fb70f146fd2c8cb3c725c39a3658f566dc055741c12e6715a3c3da7e4bb85",
+    "title": "HPS bridge"
   },
   {
     "category": "fpga",
@@ -2037,7 +2291,8 @@
     "title_zh": "LED探针分配",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/fpga-led-probe-allocation/SKILL.md",
-    "sha256": "38029683e0f1e0110d1af7ba74fd6ed349bc34613acff2d7caa06c8722848895"
+    "sha256": "38029683e0f1e0110d1af7ba74fd6ed349bc34613acff2d7caa06c8722848895",
+    "title": "LED probe assignment"
   },
   {
     "category": "fpga",
@@ -2045,7 +2300,8 @@
     "title_zh": "SignalTap调试",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/fpga-signaltap/SKILL.md",
-    "sha256": "b750cd9a4445273071da99a128d837ac209347f284aadbc0e8bd80a537531ed3"
+    "sha256": "b750cd9a4445273071da99a128d837ac209347f284aadbc0e8bd80a537531ed3",
+    "title": "SignalTap debugging"
   },
   {
     "category": "fpga",
@@ -2053,7 +2309,8 @@
     "title_zh": "高层综合",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/hls/skills/hls/SKILL.md",
-    "sha256": "2fd0ac17808f1e98804db6c1f7219dfbc1a427819670de62a13537efa4ee1eb5"
+    "sha256": "2fd0ac17808f1e98804db6c1f7219dfbc1a427819670de62a13537efa4ee1eb5",
+    "title": "High-level synthesis"
   },
   {
     "category": "fpga",
@@ -2061,7 +2318,8 @@
     "title_zh": "HLS架构",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-architect/SKILL.md",
-    "sha256": "bdaaf5e7fe195c54437eb20329530575d4cfe6742f64b8cdc8466f32cc538906"
+    "sha256": "bdaaf5e7fe195c54437eb20329530575d4cfe6742f64b8cdc8466f32cc538906",
+    "title": "HLS architecture"
   },
   {
     "category": "fpga",
@@ -2069,7 +2327,8 @@
     "title_zh": "数组转流",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-array-to-stream/SKILL.md",
-    "sha256": "3100dccf7832504c35e7d5bb5ad142e402db485b26c6caaab691bc56995179bd"
+    "sha256": "3100dccf7832504c35e7d5bb5ad142e402db485b26c6caaab691bc56995179bd",
+    "title": "Array to stream conversion"
   },
   {
     "category": "fpga",
@@ -2077,7 +2336,8 @@
     "title_zh": "突发传输推断",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-burst-inference/SKILL.md",
-    "sha256": "cbd138f2e387686c7eb0110a1ee45965389de15018c0de12bbbb0cd9a20d85ec"
+    "sha256": "cbd138f2e387686c7eb0110a1ee45965389de15018c0de12bbbb0cd9a20d85ec",
+    "title": "Burst inference"
   },
   {
     "category": "fpga",
@@ -2085,7 +2345,8 @@
     "title_zh": "C转RTL",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/hls-c2rtl/SKILL.md",
-    "sha256": "0d6e38c0d3a47cb5859f817938b2bea4da2cb1da35cabb6e6fa44cc85569231d"
+    "sha256": "0d6e38c0d3a47cb5859f817938b2bea4da2cb1da35cabb6e6fa44cc85569231d",
+    "title": "C to RTL"
   },
   {
     "category": "fpga",
@@ -2093,7 +2354,8 @@
     "title_zh": "协同仿真报告",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-cosim-report/SKILL.md",
-    "sha256": "03c11293de63d1734a45345340ed0999537b5099068482ac11af00fb7bba261a"
+    "sha256": "03c11293de63d1734a45345340ed0999537b5099068482ac11af00fb7bba261a",
+    "title": "Co-simulation reports"
   },
   {
     "category": "fpga",
@@ -2101,7 +2363,8 @@
     "title_zh": "DATAFLOW设计",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-dataflow/SKILL.md",
-    "sha256": "dd420083154a5807c2109c74bf5fa9acf2c2890df0498d99ddbc0676042f46e3"
+    "sha256": "dd420083154a5807c2109c74bf5fa9acf2c2890df0498d99ddbc0676042f46e3",
+    "title": "DATAFLOW design"
   },
   {
     "category": "fpga",
@@ -2109,7 +2372,8 @@
     "title_zh": "数据流分析",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-dataflow-infos/SKILL.md",
-    "sha256": "854d0c1d907d037587a2194c50f4e5de78973f5262cf9d8b89279cfa412946f1"
+    "sha256": "854d0c1d907d037587a2194c50f4e5de78973f5262cf9d8b89279cfa412946f1",
+    "title": "Dataflow analysis"
   },
   {
     "category": "fpga",
@@ -2117,7 +2381,8 @@
     "title_zh": "循环展平",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-flattenable/SKILL.md",
-    "sha256": "befbf6de94a27d668278925003cacbe0ca16bf1f7d5d4afb0834c3ea7bb2d282"
+    "sha256": "befbf6de94a27d668278925003cacbe0ca16bf1f7d5d4afb0834c3ea7bb2d282",
+    "title": "Loop flattening"
   },
   {
     "category": "fpga",
@@ -2125,7 +2390,8 @@
     "title_zh": "II瓶颈定位",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-ii-diagnose/SKILL.md",
-    "sha256": "b6cad7d43e43030e6d2b5c760debfb9e15b50e59f80c326e6eea5546ba21e210"
+    "sha256": "b6cad7d43e43030e6d2b5c760debfb9e15b50e59f80c326e6eea5546ba21e210",
+    "title": "Initiation interval bottlenecks"
   },
   {
     "category": "fpga",
@@ -2133,7 +2399,8 @@
     "title_zh": "实现报告",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-impl-report/SKILL.md",
-    "sha256": "776fb4ac5a5a684cda46c9a43b424523036fc073dcb7663111430050b36f76d8"
+    "sha256": "776fb4ac5a5a684cda46c9a43b424523036fc073dcb7663111430050b36f76d8",
+    "title": "Implementation reports"
   },
   {
     "category": "fpga",
@@ -2141,7 +2408,8 @@
     "title_zh": "行缓冲设计",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-line-buffer/SKILL.md",
-    "sha256": "0cccec8119f4c30c347711ca1c482a4c9d22302431f2708dbd52b01ea2c53cb5"
+    "sha256": "0cccec8119f4c30c347711ca1c482a4c9d22302431f2708dbd52b01ea2c53cb5",
+    "title": "Line buffers"
   },
   {
     "category": "fpga",
@@ -2149,7 +2417,8 @@
     "title_zh": "HLS优化",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-optimize/SKILL.md",
-    "sha256": "220ed1240cdd389a9d7ed65c89feb21aee2b9c2fb36c7ee2acbd5785ca15851c"
+    "sha256": "220ed1240cdd389a9d7ed65c89feb21aee2b9c2fb36c7ee2acbd5785ca15851c",
+    "title": "HLS optimization"
   },
   {
     "category": "fpga",
@@ -2157,7 +2426,8 @@
     "title_zh": "性能指令",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-perf-pragma/SKILL.md",
-    "sha256": "58fcd6a29db5086109e7609e2d371e4404aeca4d444e51e1b450dfaf35abd5be"
+    "sha256": "58fcd6a29db5086109e7609e2d371e4404aeca4d444e51e1b450dfaf35abd5be",
+    "title": "Performance directives"
   },
   {
     "category": "fpga",
@@ -2165,7 +2435,8 @@
     "title_zh": "流水线拆分",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-pipe-decomp/SKILL.md",
-    "sha256": "e8524b3c1721cb1f85b7a9d8b355a57f6464ddabf742529c0cea73811f69a62e"
+    "sha256": "e8524b3c1721cb1f85b7a9d8b355a57f6464ddabf742529c0cea73811f69a62e",
+    "title": "Pipeline decomposition"
   },
   {
     "category": "fpga",
@@ -2173,7 +2444,8 @@
     "title_zh": "循环流水线",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-pipeline/SKILL.md",
-    "sha256": "14d6c0eff0471d0327d5d8e1352d93fceee095863f15661ac630524024bc489e"
+    "sha256": "14d6c0eff0471d0327d5d8e1352d93fceee095863f15661ac630524024bc489e",
+    "title": "Loop pipelining"
   },
   {
     "category": "fpga",
@@ -2181,7 +2453,8 @@
     "title_zh": "pragma作用域",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-pragma-scope/SKILL.md",
-    "sha256": "a66491bb7e1fe5c1395578627d4e250ac82fd3480f400cbcafb5bc97a8f0e32b"
+    "sha256": "a66491bb7e1fe5c1395578627d4e250ac82fd3480f400cbcafb5bc97a8f0e32b",
+    "title": "Pragma scope"
   },
   {
     "category": "fpga",
@@ -2189,7 +2462,8 @@
     "title_zh": "HLS流程执行",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-run-flow/SKILL.md",
-    "sha256": "1116e912ccf808f1bc94413fc6aad3403e94539be3e196e2d76676b47430586d"
+    "sha256": "1116e912ccf808f1bc94413fc6aad3403e94539be3e196e2d76676b47430586d",
+    "title": "HLS flow execution"
   },
   {
     "category": "fpga",
@@ -2197,7 +2471,8 @@
     "title_zh": "模板计算",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-stencil-pattern/SKILL.md",
-    "sha256": "f34ed197ae286e3a72564d004510d35a4137bea8ca3d81a45c5bf1d4c057ecc8"
+    "sha256": "f34ed197ae286e3a72564d004510d35a4137bea8ca3d81a45c5bf1d4c057ecc8",
+    "title": "Stencil computation"
   },
   {
     "category": "fpga",
@@ -2205,7 +2480,8 @@
     "title_zh": "综合报告",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-synth-report/SKILL.md",
-    "sha256": "da8d734a41ce501c78a8e4fe8274416cceb74a964b6f356abce95417c86de254"
+    "sha256": "da8d734a41ce501c78a8e4fe8274416cceb74a964b6f356abce95417c86de254",
+    "title": "Synthesis reports"
   },
   {
     "category": "fpga",
@@ -2213,7 +2489,8 @@
     "title_zh": "可综合性检查",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hls-synthesizable/SKILL.md",
-    "sha256": "1b7cd284aba3757eca466661fc03f02fa82061003c0dffc159c4c184f8ce9f15"
+    "sha256": "1b7cd284aba3757eca466661fc03f02fa82061003c0dffc159c4c184f8ce9f15",
+    "title": "Synthesizability checks"
   },
   {
     "category": "fpga",
@@ -2221,7 +2498,8 @@
     "title_zh": "DDR控制器调试",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-ddrmc-debug/SKILL.md",
-    "sha256": "7db0b05e1d65885270f4826238acd4cdb8785a906d0b585174f72b751ec336ba"
+    "sha256": "7db0b05e1d65885270f4826238acd4cdb8785a906d0b585174f72b751ec336ba",
+    "title": "DDR controller debugging"
   },
   {
     "category": "fpga",
@@ -2229,7 +2507,8 @@
     "title_zh": "IBERT收发器",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-ibert-gt-debug/SKILL.md",
-    "sha256": "fc9bb7dd7351ba18d06d02f5f5254b7751d6a2b06f3210c5565e9c54c3921d55"
+    "sha256": "fc9bb7dd7351ba18d06d02f5f5254b7751d6a2b06f3210c5565e9c54c3921d55",
+    "title": "IBERT transceiver debugging"
   },
   {
     "category": "fpga",
@@ -2237,7 +2516,8 @@
     "title_zh": "ILA逻辑分析",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-ila-debug/SKILL.md",
-    "sha256": "ad5c87cf5606669d33cef628b5c8e458834d8e22e7cf474f49d6aaa96472636e"
+    "sha256": "ad5c87cf5606669d33cef628b5c8e458834d8e22e7cf474f49d6aaa96472636e",
+    "title": "ILA logic analysis"
   },
   {
     "category": "fpga",
@@ -2245,7 +2525,8 @@
     "title_zh": "NoC调试",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-noc-debug/SKILL.md",
-    "sha256": "ffc96fdefbad7dcd6dab65d4575d19a7b6d18e4a60b7358cd342c592015776d9"
+    "sha256": "ffc96fdefbad7dcd6dab65d4575d19a7b6d18e4a60b7358cd342c592015776d9",
+    "title": "NoC debugging"
   },
   {
     "category": "fpga",
@@ -2253,7 +2534,8 @@
     "title_zh": "NoC性能监测",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-noc-perfmon/SKILL.md",
-    "sha256": "fb61d9fa04fb3b38186f308e9b138276b9b3f0ec47dbb398b6154ba0f08234b7"
+    "sha256": "fb61d9fa04fb3b38186f308e9b138276b9b3f0ec47dbb398b6154ba0f08234b7",
+    "title": "NoC monitoring"
   },
   {
     "category": "fpga",
@@ -2261,7 +2543,8 @@
     "title_zh": "PCIe链路",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-pcie-link-debug/SKILL.md",
-    "sha256": "70f9ba14abe3476b72c01c0adbcea70f6137a4880fe299fea5030ac6450d33d3"
+    "sha256": "70f9ba14abe3476b72c01c0adbcea70f6137a4880fe299fea5030ac6450d33d3",
+    "title": "PCIe links"
   },
   {
     "category": "fpga",
@@ -2269,7 +2552,8 @@
     "title_zh": "VIO调试",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/hw-vio-debug/SKILL.md",
-    "sha256": "e8807af41300e2d1303e811b599fb45f9f5eea3b1de1b7b186c89a4ba4158a4b"
+    "sha256": "e8807af41300e2d1303e811b599fb45f9f5eea3b1de1b7b186c89a4ba4158a4b",
+    "title": "VIO debugging"
   },
   {
     "category": "fpga",
@@ -2277,7 +2561,8 @@
     "title_zh": "Vivado实现",
     "repo": "ProtestTheHer0/claude-vivado-skills",
     "path": ".claude/skills/implementation-flow/SKILL.md",
-    "sha256": "9c7bd04956f5d1c72859ba44fb7fedac9a6c9360e2706abcc4b64a596dea6f07"
+    "sha256": "9c7bd04956f5d1c72859ba44fb7fedac9a6c9360e2706abcc4b64a596dea6f07",
+    "title": "Vivado implementation"
   },
   {
     "category": "fpga",
@@ -2285,7 +2570,8 @@
     "title_zh": "轻量RTL流程",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "lean-rtl-flow/SKILL.md",
-    "sha256": "5b966fb011ac846287f95b74b576c109541fef2fd054cb1d7bcc25917ceae20c"
+    "sha256": "5b966fb011ac846287f95b74b576c109541fef2fd054cb1d7bcc25917ceae20c",
+    "title": "Lightweight RTL flow"
   },
   {
     "category": "fpga",
@@ -2293,7 +2579,8 @@
     "title_zh": "可读HLS代码生成",
     "repo": "Eriemon/hls-generator",
     "path": "SKILL.md",
-    "sha256": "81dc64c793d6d5b0bf2d9124d5417fb2813c9d5106b71d4aab85c29d9e5c41d5"
+    "sha256": "81dc64c793d6d5b0bf2d9124d5417fb2813c9d5106b71d4aab85c29d9e5c41d5",
+    "title": "Readable HLS code generation"
   },
   {
     "category": "fpga",
@@ -2301,7 +2588,8 @@
     "title_zh": "FPGA设计空间探索",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "DSE-agent/SKILL.md",
-    "sha256": "da5eed306cbb9418a4ddacc4acbbc6083f0518fdfa7895cb8ec20511e3bab4dc"
+    "sha256": "da5eed306cbb9418a4ddacc4acbbc6083f0518fdfa7895cb8ec20511e3bab4dc",
+    "title": "FPGA design space exploration"
   },
   {
     "category": "fpga",
@@ -2309,7 +2597,8 @@
     "title_zh": "DFX分区",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/segcfg-dfx/SKILL.md",
-    "sha256": "60b26ebc408e0ed7203cedcb9d8cd5fba5db7145838bfdb4b21d781d5176fd0b"
+    "sha256": "60b26ebc408e0ed7203cedcb9d8cd5fba5db7145838bfdb4b21d781d5176fd0b",
+    "title": "DFX partitioning"
   },
   {
     "category": "fpga",
@@ -2317,7 +2606,8 @@
     "title_zh": "PL重加载",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/segcfg-pl-reload/SKILL.md",
-    "sha256": "363e501adce42ef88319f9ac0ed9719eeae21358678c2e8003231c3c249394a9"
+    "sha256": "363e501adce42ef88319f9ac0ed9719eeae21358678c2e8003231c3c249394a9",
+    "title": "Programmable logic reload"
   },
   {
     "category": "fpga",
@@ -2325,7 +2615,8 @@
     "title_zh": "Vivado综合",
     "repo": "ProtestTheHer0/claude-vivado-skills",
     "path": ".claude/skills/synthesis-flow/SKILL.md",
-    "sha256": "5058c4b877e822ffab424702b0ae697b13db4dcd2b37873c94e3b27109f18787"
+    "sha256": "5058c4b877e822ffab424702b0ae697b13db4dcd2b37873c94e3b27109f18787",
+    "title": "Vivado synthesis"
   },
   {
     "category": "fpga",
@@ -2333,7 +2624,8 @@
     "title_zh": "时序收敛",
     "repo": "ProtestTheHer0/claude-vivado-skills",
     "path": ".claude/skills/timing-closure-workflow/SKILL.md",
-    "sha256": "efad5dbd6d1904d62974a8e7636c45e07df361fa437fcdcdeba0adbf6dc2a85b"
+    "sha256": "efad5dbd6d1904d62974a8e7636c45e07df361fa437fcdcdeba0adbf6dc2a85b",
+    "title": "Timing closure"
   },
   {
     "category": "fpga",
@@ -2341,7 +2633,8 @@
     "title_zh": "利用率与功耗",
     "repo": "ProtestTheHer0/claude-vivado-skills",
     "path": ".claude/skills/utilization-and-power/SKILL.md",
-    "sha256": "871ea51e412fc2e8269d084f2ab5b9418b6f7581d1106b66e3d53429436a0c11"
+    "sha256": "871ea51e412fc2e8269d084f2ab5b9418b6f7581d1106b66e3d53429436a0c11",
+    "title": "Utilization and power"
   },
   {
     "category": "fpga",
@@ -2349,7 +2642,8 @@
     "title_zh": "AI引擎",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-aie/SKILL.md",
-    "sha256": "e6d7cbed74d502c8c9dfc58268a1952863934dd76979c2adf01719fbad61a69d"
+    "sha256": "e6d7cbed74d502c8c9dfc58268a1952863934dd76979c2adf01719fbad61a69d",
+    "title": "AI Engines"
   },
   {
     "category": "fpga",
@@ -2357,7 +2651,8 @@
     "title_zh": "AIE整数乘加",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-aie-int8-mac/SKILL.md",
-    "sha256": "ab94b2d5527ea8bda725a97419d6d65530889e9990f0966acb65cd3ade88d8a0"
+    "sha256": "ab94b2d5527ea8bda725a97419d6d65530889e9990f0966acb65cd3ade88d8a0",
+    "title": "AIE integer MACs"
   },
   {
     "category": "fpga",
@@ -2365,7 +2660,8 @@
     "title_zh": "AIE性能",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-aie-profile/SKILL.md",
-    "sha256": "fa317fdf3ff8093be0103c35dda659fcc3ab1ac465d2781c85fc4b70c8f0bcd8"
+    "sha256": "fa317fdf3ff8093be0103c35dda659fcc3ab1ac465d2781c85fc4b70c8f0bcd8",
+    "title": "AIE profiling"
   },
   {
     "category": "fpga",
@@ -2373,7 +2669,8 @@
     "title_zh": "AIE仿真",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-aie-simulation/SKILL.md",
-    "sha256": "0ee41f363eae2e68c4e333fab278fc5d8541fea20847b92a1bdb473d76544987"
+    "sha256": "0ee41f363eae2e68c4e333fab278fc5d8541fea20847b92a1bdb473d76544987",
+    "title": "AIE simulation"
   },
   {
     "category": "fpga",
@@ -2381,7 +2678,8 @@
     "title_zh": "AIE内核创建",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-create-aie-kernel/SKILL.md",
-    "sha256": "5a6d8ecb0b385cdc7e2160ecfd60886771dce339202f63fbc324512978bbb1c7"
+    "sha256": "5a6d8ecb0b385cdc7e2160ecfd60886771dce339202f63fbc324512978bbb1c7",
+    "title": "AIE kernel creation"
   },
   {
     "category": "fpga",
@@ -2389,7 +2687,8 @@
     "title_zh": "功能仿真",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-functional-sim/SKILL.md",
-    "sha256": "598aedac88ba128fbee71fc44d2250c84d8141ed487ec55ea5f6dfc3894e9e71"
+    "sha256": "598aedac88ba128fbee71fc44d2250c84d8141ed487ec55ea5f6dfc3894e9e71",
+    "title": "Functional simulation"
   },
   {
     "category": "fpga",
@@ -2397,7 +2696,8 @@
     "title_zh": "硬件仿真",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-hardware-emulation/SKILL.md",
-    "sha256": "6b092b38fad1b1334bf1bd2075bf06b62ebe7142cdd8ec5c7f7ab89125382b8b"
+    "sha256": "6b092b38fad1b1334bf1bd2075bf06b62ebe7142cdd8ec5c7f7ab89125382b8b",
+    "title": "Hardware emulation"
   },
   {
     "category": "fpga",
@@ -2405,7 +2705,8 @@
     "title_zh": "Vitis高层综合",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vitis-hls-synthesis/SKILL.md",
-    "sha256": "5da357e21e9849ae47792e5e812423157403b82d04cd33ce90b17485955e771d"
+    "sha256": "5da357e21e9849ae47792e5e812423157403b82d04cd33ce90b17485955e771d",
+    "title": "Vitis HLS"
   },
   {
     "category": "fpga",
@@ -2413,7 +2714,8 @@
     "title_zh": "主机性能",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-host-profile/SKILL.md",
-    "sha256": "acab961dabc64f4f315e2c830493a5de0e981b2955ae9084eb10588526196252"
+    "sha256": "acab961dabc64f4f315e2c830493a5de0e981b2955ae9084eb10588526196252",
+    "title": "Host profiling"
   },
   {
     "category": "fpga",
@@ -2421,7 +2723,8 @@
     "title_zh": "PL性能",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vitis-pl-profile/SKILL.md",
-    "sha256": "9f2c8e36c00fee2131aad864020cf76296648ca09bb85aa1b5d74bf0644d4559"
+    "sha256": "9f2c8e36c00fee2131aad864020cf76296648ca09bb85aa1b5d74bf0644d4559",
+    "title": "Programmable logic profiling"
   },
   {
     "category": "fpga",
@@ -2429,7 +2732,8 @@
     "title_zh": "Vivado分析",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-analysis/SKILL.md",
-    "sha256": "ab1dde031ca2b20ca62c9fd45bfd1c1c2cbfe9ede99d11ec815e06f354a75801"
+    "sha256": "ab1dde031ca2b20ca62c9fd45bfd1c1c2cbfe9ede99d11ec815e06f354a75801",
+    "title": "Vivado analysis"
   },
   {
     "category": "fpga",
@@ -2437,7 +2741,8 @@
     "title_zh": "Vivado约束",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-constraints/SKILL.md",
-    "sha256": "7c8d60eccab8eae7eb938497e191f0ce4ef21e21977c9034b8c6614241b97ff2"
+    "sha256": "7c8d60eccab8eae7eb938497e191f0ce4ef21e21977c9034b8c6614241b97ff2",
+    "title": "Vivado constraints"
   },
   {
     "category": "fpga",
@@ -2445,7 +2750,8 @@
     "title_zh": "动态重配置",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-convert-flat-to-dfx/SKILL.md",
-    "sha256": "bdd0bac0092cdc76cdc1f8408b47cf5b5303de863a2b48c4ad5711f0462c4d29"
+    "sha256": "bdd0bac0092cdc76cdc1f8408b47cf5b5303de863a2b48c4ad5711f0462c4d29",
+    "title": "Dynamic reconfiguration"
   },
   {
     "category": "fpga",
@@ -2453,7 +2759,8 @@
     "title_zh": "Vivado硬件调试",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-debug/SKILL.md",
-    "sha256": "3168c0d74161edfabc44fd2a9e94c2f0f1e0a8d59dffe3eedade02764077f429"
+    "sha256": "3168c0d74161edfabc44fd2a9e94c2f0f1e0a8d59dffe3eedade02764077f429",
+    "title": "Vivado hardware debugging"
   },
   {
     "category": "fpga",
@@ -2461,7 +2768,8 @@
     "title_zh": "Vivado实现",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-impl/SKILL.md",
-    "sha256": "bf376935a0a2df5fec769db7183044d1be9b0f0074e147d72b9cd00614ffa69a"
+    "sha256": "bf376935a0a2df5fec769db7183044d1be9b0f0074e147d72b9cd00614ffa69a",
+    "title": "Vivado implementation"
   },
   {
     "category": "fpga",
@@ -2469,7 +2777,8 @@
     "title_zh": "IP配置",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-ip-configurator/SKILL.md",
-    "sha256": "f30aca272597deb4ef687a6a9e9d8343238017070b1f58e259c9883531f22b59"
+    "sha256": "f30aca272597deb4ef687a6a9e9d8343238017070b1f58e259c9883531f22b59",
+    "title": "IP configuration"
   },
   {
     "category": "fpga",
@@ -2477,7 +2786,8 @@
     "title_zh": "IP集成",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-ipi-assembler/SKILL.md",
-    "sha256": "ce5d952293e811ab293c5c61a070e6746b5015e120f237a71d1b5b2a320e2433"
+    "sha256": "ce5d952293e811ab293c5c61a070e6746b5015e120f237a71d1b5b2a320e2433",
+    "title": "IP integration"
   },
   {
     "category": "fpga",
@@ -2485,7 +2795,8 @@
     "title_zh": "网表调试插入",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-netlist-debug-insert/SKILL.md",
-    "sha256": "d42244c24ac41f6883ecf83005c577ab5b3470e70f364c17c633fb193d1b71f7"
+    "sha256": "d42244c24ac41f6883ecf83005c577ab5b3470e70f364c17c633fb193d1b71f7",
+    "title": "Netlist debug insertion"
   },
   {
     "category": "fpga",
@@ -2493,7 +2804,8 @@
     "title_zh": "RTL展开",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-rtl-elaboration-analysis/SKILL.md",
-    "sha256": "a4fe55e801af7f0874e781c6cf69e36bed2ede41422240542146d2a9dc68906d"
+    "sha256": "a4fe55e801af7f0874e781c6cf69e36bed2ede41422240542146d2a9dc68906d",
+    "title": "RTL elaboration"
   },
   {
     "category": "fpga",
@@ -2501,7 +2813,8 @@
     "title_zh": "RTL静态检查",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-rtl-lint/SKILL.md",
-    "sha256": "a36db4d8822db768106a2a1ddc006c5ba1bd574a734291ac7ad6c34e14b9bead"
+    "sha256": "a36db4d8822db768106a2a1ddc006c5ba1bd574a734291ac7ad6c34e14b9bead",
+    "title": "RTL lint"
   },
   {
     "category": "fpga",
@@ -2509,7 +2822,8 @@
     "title_zh": "Vivado仿真",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-sim/SKILL.md",
-    "sha256": "6ab6ca723b54c586466055d282067b4ea0a53337d4a14b68294c614dcf47bcb9"
+    "sha256": "6ab6ca723b54c586466055d282067b4ea0a53337d4a14b68294c614dcf47bcb9",
+    "title": "Vivado simulation"
   },
   {
     "category": "fpga",
@@ -2517,7 +2831,8 @@
     "title_zh": "RTL仿真",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-simulate-rtl/SKILL.md",
-    "sha256": "33580b9459a894f5a8bf469e6e806ce73b11e0aa5a651f68a5ea11cdb8b57ea8"
+    "sha256": "33580b9459a894f5a8bf469e6e806ce73b11e0aa5a651f68a5ea11cdb8b57ea8",
+    "title": "RTL simulation"
   },
   {
     "category": "fpga",
@@ -2525,7 +2840,8 @@
     "title_zh": "Vivado综合",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-synth/SKILL.md",
-    "sha256": "fc1f24c1136a5ceea38fd014fdcd77dddec55ef66c8a06434e487653ac93b6a4"
+    "sha256": "fc1f24c1136a5ceea38fd014fdcd77dddec55ef66c8a06434e487653ac93b6a4",
+    "title": "Vivado synthesis"
   },
   {
     "category": "fpga",
@@ -2533,7 +2849,8 @@
     "title_zh": "Vivado脚本",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-tcl/SKILL.md",
-    "sha256": "10b561de680f2e4470e75be0595db241281789873a48e97e56bfc10755c30517"
+    "sha256": "10b561de680f2e4470e75be0595db241281789873a48e97e56bfc10755c30517",
+    "title": "Vivado scripting"
   },
   {
     "category": "fpga",
@@ -2541,7 +2858,8 @@
     "title_zh": "Vivado时序收敛",
     "repo": "Shinei-Nouzen-Arch/FPGA-Agent",
     "path": "vivado-timing-closure/SKILL.md",
-    "sha256": "b9f2a84c561cf8ba43d4aa3ad49e3a63580590833a4d80fc863192bf8e42fc42"
+    "sha256": "b9f2a84c561cf8ba43d4aa3ad49e3a63580590833a4d80fc863192bf8e42fc42",
+    "title": "Vivado timing closure"
   },
   {
     "category": "fpga",
@@ -2549,7 +2867,8 @@
     "title_zh": "时序方法检查",
     "repo": "Xilinx/ross-ai-assistant",
     "path": "skills/vivado-timing-methodology-checks/SKILL.md",
-    "sha256": "370e96f63bfcb8f19c3d08fd444a4f1754516550d27f7b19136d22bc632a069f"
+    "sha256": "370e96f63bfcb8f19c3d08fd444a4f1754516550d27f7b19136d22bc632a069f",
+    "title": "Timing methodology checks"
   },
   {
     "category": "fpga",
@@ -2557,7 +2876,8 @@
     "title_zh": "XDC约束编写",
     "repo": "ProtestTheHer0/claude-vivado-skills",
     "path": ".claude/skills/xdc-authoring/SKILL.md",
-    "sha256": "76799c46ac15e20a14b5ec50acdd4d9cf37ba966a0ec6cff9a5f124ee210dc7c"
+    "sha256": "76799c46ac15e20a14b5ec50acdd4d9cf37ba966a0ec6cff9a5f124ee210dc7c",
+    "title": "XDC authoring"
   },
   {
     "category": "physical",
@@ -2565,7 +2885,8 @@
     "title_zh": "模拟版图",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/analog-layout/SKILL.md",
-    "sha256": "aff2816b1a7708c19bf0cc75b25b79cbece4018969938171db6e6ad514c03b20"
+    "sha256": "aff2816b1a7708c19bf0cc75b25b79cbece4018969938171db6e6ad514c03b20",
+    "title": "Analog layout"
   },
   {
     "category": "physical",
@@ -2573,7 +2894,8 @@
     "title_zh": "ASIC实现",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/asic-flow-operator/SKILL.md",
-    "sha256": "239b8b7cf01ce4bd44f017fdee3069db1840cee29290b7bff0ac26081ff1c084"
+    "sha256": "239b8b7cf01ce4bd44f017fdee3069db1840cee29290b7bff0ac26081ff1c084",
+    "title": "ASIC implementation"
   },
   {
     "category": "physical",
@@ -2581,7 +2903,8 @@
     "title_zh": "ASIC时序评估",
     "repo": "simra-tech/OpenADA",
     "path": "skills/assess-asic-timing/SKILL.md",
-    "sha256": "97aabd9b46f92c86175fc1c046fd34bf7479a5fe43d422a9b22086c559f6fbea"
+    "sha256": "97aabd9b46f92c86175fc1c046fd34bf7479a5fe43d422a9b22086c559f6fbea",
+    "title": "ASIC timing assessment"
   },
   {
     "category": "physical",
@@ -2589,7 +2912,8 @@
     "title_zh": "PVT与良率",
     "repo": "simra-tech/OpenADA",
     "path": "skills/assess-pvt-and-yield/SKILL.md",
-    "sha256": "e3144baf7d50d9ede2b2c6d0f80cc54440103916ab250d21ac100e41082581a5"
+    "sha256": "e3144baf7d50d9ede2b2c6d0f80cc54440103916ab250d21ac100e41082581a5",
+    "title": "PVT and yield"
   },
   {
     "category": "physical",
@@ -2597,7 +2921,8 @@
     "title_zh": "综合推断评估",
     "repo": "simra-tech/OpenADA",
     "path": "skills/assess-synthesis-and-inference/SKILL.md",
-    "sha256": "d37bdb88728e9c88fe8a1ce34f4c2b68b994ac487148f8928c7d97f0a71ff0be"
+    "sha256": "d37bdb88728e9c88fe8a1ce34f4c2b68b994ac487148f8928c7d97f0a71ff0be",
+    "title": "Synthesis inference checks"
   },
   {
     "category": "physical",
@@ -2605,7 +2930,8 @@
     "title_zh": "Chipyard布局布线",
     "repo": "xsw632/ChipAgent",
     "path": "skills/chipyard-pnr/SKILL.md",
-    "sha256": "0123a13134d11b30dfecf71332dcd39595dbe1c52f908502dac1236b7482603a"
+    "sha256": "0123a13134d11b30dfecf71332dcd39595dbe1c52f908502dac1236b7482603a",
+    "title": "Chipyard placement and routing"
   },
   {
     "category": "physical",
@@ -2613,7 +2939,8 @@
     "title_zh": "增量版图收敛",
     "repo": "simra-tech/OpenADA",
     "path": "skills/close-layout-incrementally/SKILL.md",
-    "sha256": "37c62cbc425ddef2b6a504e7b6fe96fed859bd5b199273b060ce11f948d74caf"
+    "sha256": "37c62cbc425ddef2b6a504e7b6fe96fed859bd5b199273b060ce11f948d74caf",
+    "title": "Incremental layout closure"
   },
   {
     "category": "physical",
@@ -2621,7 +2948,8 @@
     "title_zh": "定制版图",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/layout/skills/custom-layout/SKILL.md",
-    "sha256": "ddca92e84a4e99136accd826cfd64dc514f4b5835393fa5fa135b23f13bb150e"
+    "sha256": "ddca92e84a4e99136accd826cfd64dc514f4b5835393fa5fa135b23f13bb150e",
+    "title": "Custom layout"
   },
   {
     "category": "physical",
@@ -2629,7 +2957,8 @@
     "title_zh": "面向ECO设计",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/design-for-eco/SKILL.md",
-    "sha256": "0ed72d621834f0b5c0be2a753c8ed593e1d87b0222dc3054e7ebc11bdd660285"
+    "sha256": "0ed72d621834f0b5c0be2a753c8ed593e1d87b0222dc3054e7ebc11bdd660285",
+    "title": "Design for ECO"
   },
   {
     "category": "physical",
@@ -2637,7 +2966,8 @@
     "title_zh": "DRC修复",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/drc-fix/SKILL.md",
-    "sha256": "1c072db6ec22f9b0ef04f71d4a4183023ede09e51cae290b5c0bede0de7ccbff"
+    "sha256": "1c072db6ec22f9b0ef04f71d4a4183023ede09e51cae290b5c0bede0de7ccbff",
+    "title": "DRC repair"
   },
   {
     "category": "physical",
@@ -2645,7 +2975,8 @@
     "title_zh": "ECO方案",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/eco-plan/SKILL.md",
-    "sha256": "08c61ac6f659ce5ce8e48d59f6bb3ef74a79b82ccca54b174fe3489c2a6cf8ae"
+    "sha256": "08c61ac6f659ce5ce8e48d59f6bb3ef74a79b82ccca54b174fe3489c2a6cf8ae",
+    "title": "ECO planning"
   },
   {
     "category": "physical",
@@ -2653,7 +2984,8 @@
     "title_zh": "保持时间修复",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/hold-fix/SKILL.md",
-    "sha256": "cd692863af94145b3fa62a954d3e492335c33cbf0b7b388d009df798ea0fdf63"
+    "sha256": "cd692863af94145b3fa62a954d3e492335c33cbf0b7b388d009df798ea0fdf63",
+    "title": "Hold timing repair"
   },
   {
     "category": "physical",
@@ -2661,7 +2993,8 @@
     "title_zh": "IR压降排查",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ir-drop-triage/SKILL.md",
-    "sha256": "9f3b2337de297f0a8ce9aeb0fa08a973bcc513a2605b2f48bc6d8c4af4588eeb"
+    "sha256": "9f3b2337de297f0a8ce9aeb0fa08a973bcc513a2605b2f48bc6d8c4af4588eeb",
+    "title": "IR drop triage"
   },
   {
     "category": "physical",
@@ -2669,7 +3002,8 @@
     "title_zh": "逻辑综合",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/synthesis/skills/logic-synthesis/SKILL.md",
-    "sha256": "32a865231faa6a712efde191b2c4f42c0a801cc02132b06cc2ee7fb98149fa9f"
+    "sha256": "32a865231faa6a712efde191b2c4f42c0a801cc02132b06cc2ee7fb98149fa9f",
+    "title": "Logic synthesis"
   },
   {
     "category": "physical",
@@ -2677,7 +3011,8 @@
     "title_zh": "LVS定位",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/lvs-triage/SKILL.md",
-    "sha256": "959db7e033041edc543aa76cd86d50f197901ac04dca4866d06b96ac913477ff"
+    "sha256": "959db7e033041edc543aa76cd86d50f197901ac04dca4866d06b96ac913477ff",
+    "title": "LVS debugging"
   },
   {
     "category": "physical",
@@ -2685,7 +3020,8 @@
     "title_zh": "寄生参数提取",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/extraction/skills/parasitic-extraction/SKILL.md",
-    "sha256": "afb31d95f7624e532430dd7eac65498c2c60172e2afeb9b479276abde24d1e20"
+    "sha256": "afb31d95f7624e532430dd7eac65498c2c60172e2afeb9b479276abde24d1e20",
+    "title": "Parasitic extraction"
   },
   {
     "category": "physical",
@@ -2693,7 +3029,8 @@
     "title_zh": "物理设计",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/pd/skills/physical-design/SKILL.md",
-    "sha256": "5c9311a1d60a8ea1e4097d60871cd73653673141a120ea448a717d88376f407c"
+    "sha256": "5c9311a1d60a8ea1e4097d60871cd73653673141a120ea448a717d88376f407c",
+    "title": "Physical design"
   },
   {
     "category": "physical",
@@ -2701,7 +3038,8 @@
     "title_zh": "物理验证",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/physical-verification/skills/physical-verification/SKILL.md",
-    "sha256": "8cc2ea630b1fcfa1033657026f4a108f31652bdf508d98d1ae59756e5addc5ba"
+    "sha256": "8cc2ea630b1fcfa1033657026f4a108f31652bdf508d98d1ae59756e5addc5ba",
+    "title": "Physical verification"
   },
   {
     "category": "physical",
@@ -2709,7 +3047,8 @@
     "title_zh": "Chisel后端流程",
     "repo": "xsw632/ChipAgent",
     "path": "skills/pnr/SKILL.md",
-    "sha256": "3fcef62ec407059c5d27e39612204582a83872b6799141d01cc59e4c1cfa5f09"
+    "sha256": "3fcef62ec407059c5d27e39612204582a83872b6799141d01cc59e4c1cfa5f09",
+    "title": "Chisel backend flow"
   },
   {
     "category": "physical",
@@ -2717,7 +3056,8 @@
     "title_zh": "版图后签核",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/post-layout/skills/post-layout-signoff/SKILL.md",
-    "sha256": "59c19f86a06a418728fb111070b5bc605050b1a12d5fb1ed68784f6fe7de8ecc"
+    "sha256": "59c19f86a06a418728fb111070b5bc605050b1a12d5fb1ed68784f6fe7de8ecc",
+    "title": "Post-layout signoff"
   },
   {
     "category": "physical",
@@ -2725,7 +3065,8 @@
     "title_zh": "PPA基准",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ppa-benchmark/SKILL.md",
-    "sha256": "221aadb2a96ad73e921a80c862335a011644b220dd46f32e5ca0fc0ea068c5a6"
+    "sha256": "221aadb2a96ad73e921a80c862335a011644b220dd46f32e5ca0fc0ea068c5a6",
+    "title": "PPA benchmarks"
   },
   {
     "category": "physical",
@@ -2733,7 +3074,8 @@
     "title_zh": "PPA诊断",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ppa-diagnose/SKILL.md",
-    "sha256": "4f279bc26a3176a7542114f63c9bfc3e89f165217613c0739c33559740676ab3"
+    "sha256": "4f279bc26a3176a7542114f63c9bfc3e89f165217613c0739c33559740676ab3",
+    "title": "PPA diagnosis"
   },
   {
     "category": "physical",
@@ -2741,7 +3083,8 @@
     "title_zh": "PPA测量",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ppa-measure/SKILL.md",
-    "sha256": "be1cec66139da83aac078ad69c98a4989ee6a4112f74d258158ddccee596a6a5"
+    "sha256": "be1cec66139da83aac078ad69c98a4989ee6a4112f74d258158ddccee596a6a5",
+    "title": "PPA measurement"
   },
   {
     "category": "physical",
@@ -2749,7 +3092,8 @@
     "title_zh": "PPA优化",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ppa-optimize/SKILL.md",
-    "sha256": "768d2645d6b4fd24ebc411b0bb386e0cc33fcb7cb3f1459c90731f49bca4541d"
+    "sha256": "768d2645d6b4fd24ebc411b0bb386e0cc33fcb7cb3f1459c90731f49bca4541d",
+    "title": "PPA optimization"
   },
   {
     "category": "physical",
@@ -2757,7 +3101,8 @@
     "title_zh": "PPA预测",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/ppa-predict/SKILL.md",
-    "sha256": "d065e96d95dec0324bdde28143798849a27bba4ca0b9fe7a75daeb2c174eb80c"
+    "sha256": "d065e96d95dec0324bdde28143798849a27bba4ca0b9fe7a75daeb2c174eb80c",
+    "title": "PPA prediction"
   },
   {
     "category": "physical",
@@ -2765,7 +3110,8 @@
     "title_zh": "PPA迭代优化",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rat-ultraloop-ppa/SKILL.md",
-    "sha256": "4a58920096718ca7c9ef035e9a214323b197321e37f9175b446ca0c053b53629"
+    "sha256": "4a58920096718ca7c9ef035e9a214323b197321e37f9175b446ca0c053b53629",
+    "title": "Iterative PPA optimization"
   },
   {
     "category": "physical",
@@ -2773,7 +3119,8 @@
     "title_zh": "可靠性分析",
     "repo": "hdl-tools/analog-chip-design-agents",
     "path": "plugins/reliability/skills/reliability/SKILL.md",
-    "sha256": "35d1eaad941097a3c661d2669867845cdf38eac9a4dad21d7f575e9bf582cfea"
+    "sha256": "35d1eaad941097a3c661d2669867845cdf38eac9a4dad21d7f575e9bf582cfea",
+    "title": "Reliability analysis"
   },
   {
     "category": "physical",
@@ -2781,7 +3128,8 @@
     "title_zh": "DC综合优化",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-ppa-optimize-dc/SKILL.md",
-    "sha256": "d756724fabf13bcf71f847f7989edd0da09623d81be35a9edb0745276c418e60"
+    "sha256": "d756724fabf13bcf71f847f7989edd0da09623d81be35a9edb0745276c418e60",
+    "title": "Design Compiler optimization"
   },
   {
     "category": "physical",
@@ -2789,7 +3137,8 @@
     "title_zh": "综合检查",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-synth-check/SKILL.md",
-    "sha256": "d09e7ca8e8d7922a3eeb981cba654675a96903c44a38d6555736d3148af530c3"
+    "sha256": "d09e7ca8e8d7922a3eeb981cba654675a96903c44a38d6555736d3148af530c3",
+    "title": "Synthesis checks"
   },
   {
     "category": "physical",
@@ -2797,7 +3146,8 @@
     "title_zh": "签核检查",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/signoff-operator/SKILL.md",
-    "sha256": "bccce01801558295fa4951ef95bf7b4d70e3cf2acc56e2c37f88478c87d2070b"
+    "sha256": "bccce01801558295fa4951ef95bf7b4d70e3cf2acc56e2c37f88478c87d2070b",
+    "title": "Signoff checks"
   },
   {
     "category": "physical",
@@ -2805,7 +3155,8 @@
     "title_zh": "静态时序",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/sta/skills/sta/SKILL.md",
-    "sha256": "83358c604ccde09f3850a33f9cc3260c114edbe7b328039019231d5ff0466059"
+    "sha256": "83358c604ccde09f3850a33f9cc3260c114edbe7b328039019231d5ff0466059",
+    "title": "Static timing analysis"
   },
   {
     "category": "physical",
@@ -2813,7 +3164,8 @@
     "title_zh": "STA复核",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/sta-review/SKILL.md",
-    "sha256": "4c43c6c6c728c01fe1328c45327b900743b986ebdb7bc647d11fbe0441a9115f"
+    "sha256": "4c43c6c6c728c01fe1328c45327b900743b986ebdb7bc647d11fbe0441a9115f",
+    "title": "Timing report review"
   },
   {
     "category": "physical",
@@ -2821,7 +3173,8 @@
     "title_zh": "综合诊断",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/synth-doctor/SKILL.md",
-    "sha256": "7b8a212258ca5055ec8826cdfc7c9a7a0f2484642cfc26e9d41200119241b114"
+    "sha256": "7b8a212258ca5055ec8826cdfc7c9a7a0f2484642cfc26e9d41200119241b114",
+    "title": "Synthesis diagnosis"
   },
   {
     "category": "physical",
@@ -2829,7 +3182,8 @@
     "title_zh": "综合异常定位",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/synthesis-triage/SKILL.md",
-    "sha256": "02334efac68be11d27db7aab335cdaf600fa91fcd13a69bee821eb022352d471"
+    "sha256": "02334efac68be11d27db7aab335cdaf600fa91fcd13a69bee821eb022352d471",
+    "title": "Synthesis triage"
   },
   {
     "category": "physical",
@@ -2837,7 +3191,8 @@
     "title_zh": "流片清单",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/tapeout-checklist/SKILL.md",
-    "sha256": "8fae4c69c407fd59725bce1572b876feedd9c41178c166c91a1c34bc1b402011"
+    "sha256": "8fae4c69c407fd59725bce1572b876feedd9c41178c166c91a1c34bc1b402011",
+    "title": "Tapeout checklist"
   },
   {
     "category": "physical",
@@ -2845,7 +3200,8 @@
     "title_zh": "良率诊断",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/yield-diagnostic/SKILL.md",
-    "sha256": "c05f58b104d201a146da3e0aaa30b4a46a02b3473e66289a992d99ec573ab0fd"
+    "sha256": "c05f58b104d201a146da3e0aaa30b4a46a02b3473e66289a992d99ec573ab0fd",
+    "title": "Yield diagnosis"
   },
   {
     "category": "verification",
@@ -2853,7 +3209,8 @@
     "title_zh": "基准验证",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/benchmark-verify/SKILL.md",
-    "sha256": "76d3b0e125a2050230998e7667e3aa299ac4f63b7554121b8db2ce6844db7d41"
+    "sha256": "76d3b0e125a2050230998e7667e3aa299ac4f63b7554121b8db2ce6844db7d41",
+    "title": "Benchmark verification"
   },
   {
     "category": "verification",
@@ -2861,7 +3218,8 @@
     "title_zh": "总线功能模型",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/bfm-develop/SKILL.md",
-    "sha256": "bd7c4bb4b23703ebbc06b7df02bb0f946b737be165840629d6d1f30e248f3281"
+    "sha256": "bd7c4bb4b23703ebbc06b7df02bb0f946b737be165840629d6d1f30e248f3281",
+    "title": "Bus functional models"
   },
   {
     "category": "verification",
@@ -2869,7 +3227,8 @@
     "title_zh": "可测性设计",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/dft/skills/dft/SKILL.md",
-    "sha256": "d59c8c50723eedbb8388ed5eb436800869afdd3d1be72088bb7bbf72b6f4220c"
+    "sha256": "d59c8c50723eedbb8388ed5eb436800869afdd3d1be72088bb7bbf72b6f4220c",
+    "title": "Design for test"
   },
   {
     "category": "verification",
@@ -2877,7 +3236,8 @@
     "title_zh": "等价检查",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/equivalence-check/SKILL.md",
-    "sha256": "4c7c4593cbbf777d52b9ec337d71a27053eaa462f5f84694ab62d759c6fe5d9c"
+    "sha256": "4c7c4593cbbf777d52b9ec337d71a27053eaa462f5f84694ab62d759c6fe5d9c",
+    "title": "Equivalence checking"
   },
   {
     "category": "verification",
@@ -2885,7 +3245,8 @@
     "title_zh": "形式验证运行",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/formal-operator/SKILL.md",
-    "sha256": "2505ed36c7863242140de172e2e92539f231f330c98cabea259e67895b6670f0"
+    "sha256": "2505ed36c7863242140de172e2e92539f231f330c98cabea259e67895b6670f0",
+    "title": "Running formal checks"
   },
   {
     "category": "verification",
@@ -2893,7 +3254,8 @@
     "title_zh": "形式验证",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/formal/skills/formal-verification/SKILL.md",
-    "sha256": "18e75c4082ad1961543e596a62905f1bd2b6e2bbb8409bc73a5f75511f35377c"
+    "sha256": "18e75c4082ad1961543e596a62905f1bd2b6e2bbb8409bc73a5f75511f35377c",
+    "title": "Formal verification"
   },
   {
     "category": "verification",
@@ -2901,7 +3263,8 @@
     "title_zh": "形式验证",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/formal-verify/SKILL.md",
-    "sha256": "b89054001969a87b80d0b1fa0c20b406a9ec7852b332ea2d2ef4b7aff370b411"
+    "sha256": "b89054001969a87b80d0b1fa0c20b406a9ec7852b332ea2d2ef4b7aff370b411",
+    "title": "Formal verification"
   },
   {
     "category": "verification",
@@ -2909,7 +3272,8 @@
     "title_zh": "FSDB波形分析",
     "repo": "IC-Design-Verify/wujian100_uvm",
     "path": ".claude/skills/fsdb-analysis/SKILL.md",
-    "sha256": "6acc556799bb0d8f75db4a003b60833918b81c0437655b9397e4d0015f19f8dd"
+    "sha256": "6acc556799bb0d8f75db4a003b60833918b81c0437655b9397e4d0015f19f8dd",
+    "title": "FSDB waveform analysis"
   },
   {
     "category": "verification",
@@ -2917,7 +3281,8 @@
     "title_zh": "功能验证",
     "repo": "hdl-tools/digital-chip-design-agents",
     "path": "plugins/verification/skills/functional-verification/SKILL.md",
-    "sha256": "116c604fef060ddc60df16a7c23e462e5f1fab19332ee4fd7f1e5a6872226383"
+    "sha256": "116c604fef060ddc60df16a7c23e462e5f1fab19332ee4fd7f1e5a6872226383",
+    "title": "Functional verification"
   },
   {
     "category": "verification",
@@ -2925,7 +3290,8 @@
     "title_zh": "参考模型",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/ref-model/SKILL.md",
-    "sha256": "d1a6f297e82ffa56f0877d9bddeb35886cf5b1cf8fbf18aee8a2a14271f75d07"
+    "sha256": "d1a6f297e82ffa56f0877d9bddeb35886cf5b1cf8fbf18aee8a2a14271f75d07",
+    "title": "Reference models"
   },
   {
     "category": "verification",
@@ -2933,7 +3299,8 @@
     "title_zh": "寄存器定义生成",
     "repo": "IC-Design-Verify/wujian100_uvm",
     "path": ".claude/skills/reg-def-gen/SKILL.md",
-    "sha256": "87ed3e5686a372c621210797fceeddfa49717d2e6e37ca1a778b955dac0438a5"
+    "sha256": "87ed3e5686a372c621210797fceeddfa49717d2e6e37ca1a778b955dac0438a5",
+    "title": "Register definition generation"
   },
   {
     "category": "verification",
@@ -2941,7 +3308,8 @@
     "title_zh": "缺陷复现",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-bug-repro/SKILL.md",
-    "sha256": "d6e2b7aaadb0b55a9d3e4d775b6eeaa2f5638f52e89b10c5b5e850b5e16e672c"
+    "sha256": "d6e2b7aaadb0b55a9d3e4d775b6eeaa2f5638f52e89b10c5b5e850b5e16e672c",
+    "title": "Bug reproduction"
   },
   {
     "category": "verification",
@@ -2949,7 +3317,8 @@
     "title_zh": "一致性测试",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-conformance-test/SKILL.md",
-    "sha256": "0d8e2e61dd66a73f9dddece25bc07f8b1c6fc58ac19978f33fe29538e69c4a07"
+    "sha256": "0d8e2e61dd66a73f9dddece25bc07f8b1c6fc58ac19978f33fe29538e69c4a07",
+    "title": "Conformance testing"
   },
   {
     "category": "verification",
@@ -2957,7 +3326,8 @@
     "title_zh": "RTL静态检查",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-lint-check/SKILL.md",
-    "sha256": "2e2a2f585a3bbac6260b71168c9c93bf27539f916d243e4bb50ba44be1ac8ba2"
+    "sha256": "2e2a2f585a3bbac6260b71168c9c93bf27539f916d243e4bb50ba44be1ac8ba2",
+    "title": "RTL lint"
   },
   {
     "category": "verification",
@@ -2965,7 +3335,8 @@
     "title_zh": "模型一致性",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-model-consistency/SKILL.md",
-    "sha256": "146e7e2991cca51fcf342990c561ccc46889d1d4ca234a2174e5058fa861beef"
+    "sha256": "146e7e2991cca51fcf342990c561ccc46889d1d4ca234a2174e5058fa861beef",
+    "title": "Model consistency"
   },
   {
     "category": "verification",
@@ -2973,7 +3344,8 @@
     "title_zh": "单元测试",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p4s-unit-test/SKILL.md",
-    "sha256": "719352e6a22abb55d51a06d2c8ba10989f7ccf3274de95f0fabb47846e1488d7"
+    "sha256": "719352e6a22abb55d51a06d2c8ba10989f7ccf3274de95f0fabb47846e1488d7",
+    "title": "Unit tests"
   },
   {
     "category": "verification",
@@ -2981,7 +3353,8 @@
     "title_zh": "功能收敛",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5a-functional-closure/SKILL.md",
-    "sha256": "bedaff91157aa71bbde7d2b8b338c18e3caec98a5c6268657cde33b844c87275"
+    "sha256": "bedaff91157aa71bbde7d2b8b338c18e3caec98a5c6268657cde33b844c87275",
+    "title": "Functional closure"
   },
   {
     "category": "verification",
@@ -2989,7 +3362,8 @@
     "title_zh": "硅后验证",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5b-silicon-validation/SKILL.md",
-    "sha256": "22367008c4871978224d1744cd3467caa905b4d94b5c2b83cddb1a1ce2672158"
+    "sha256": "22367008c4871978224d1744cd3467caa905b4d94b5c2b83cddb1a1ce2672158",
+    "title": "Post-silicon validation"
   },
   {
     "category": "verification",
@@ -2997,7 +3371,8 @@
     "title_zh": "跨时钟验证",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-cdc-verify/SKILL.md",
-    "sha256": "fd8dc81d2b293f74b652851f0eaa96b548e064cb49b830566efa34a5aa285f93"
+    "sha256": "fd8dc81d2b293f74b652851f0eaa96b548e064cb49b830566efa34a5aa285f93",
+    "title": "Clock domain verification"
   },
   {
     "category": "verification",
@@ -3005,7 +3380,8 @@
     "title_zh": "覆盖率分析",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-coverage-analyze/SKILL.md",
-    "sha256": "14f7f16d1dc0b2850b2364aea522e25622473f35e90bbe3f3ab133345ca21221"
+    "sha256": "14f7f16d1dc0b2850b2364aea522e25622473f35e90bbe3f3ab133345ca21221",
+    "title": "Coverage analysis"
   },
   {
     "category": "verification",
@@ -3013,7 +3389,8 @@
     "title_zh": "功能验证",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-func-verify/SKILL.md",
-    "sha256": "50c8b759b60c638028e2c46ab2ae07228db072e029009d15b1bae2173ecbcc7b"
+    "sha256": "50c8b759b60c638028e2c46ab2ae07228db072e029009d15b1bae2173ecbcc7b",
+    "title": "Functional verification"
   },
   {
     "category": "verification",
@@ -3021,7 +3398,8 @@
     "title_zh": "集成测试",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-integration-test/SKILL.md",
-    "sha256": "80b0668968a3b0d10b738ee1f1b2fe84b216e1b9540e49dc622b355aa40d2649"
+    "sha256": "80b0668968a3b0d10b738ee1f1b2fe84b216e1b9540e49dc622b355aa40d2649",
+    "title": "Integration tests"
   },
   {
     "category": "verification",
@@ -3029,7 +3407,8 @@
     "title_zh": "性能验证",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-perf-verify/SKILL.md",
-    "sha256": "9d383e71b35c6b505ba67830ad37e6b1cf5df76057621778f6b8b57bae01e241"
+    "sha256": "9d383e71b35c6b505ba67830ad37e6b1cf5df76057621778f6b8b57bae01e241",
+    "title": "Performance verification"
   },
   {
     "category": "verification",
@@ -3037,7 +3416,8 @@
     "title_zh": "协议验证",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-protocol-verify/SKILL.md",
-    "sha256": "42d02871f306ed57f525b1121ab00d0202c7bedb9dd510b1da8673f98095ce92"
+    "sha256": "42d02871f306ed57f525b1121ab00d0202c7bedb9dd510b1da8673f98095ce92",
+    "title": "Protocol verification"
   },
   {
     "category": "verification",
@@ -3045,7 +3425,8 @@
     "title_zh": "SVA断言检查",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-sva-check/SKILL.md",
-    "sha256": "1048db6bb88fdb2526b62d3506308de0b377c94763bdd1e54dfbfd5482c8e338"
+    "sha256": "1048db6bb88fdb2526b62d3506308de0b377c94763bdd1e54dfbfd5482c8e338",
+    "title": "SVA checks"
   },
   {
     "category": "verification",
@@ -3053,7 +3434,8 @@
     "title_zh": "UVM验证",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/rtl-p5s-uvm-verify/SKILL.md",
-    "sha256": "f8bfff7af8a5775d03d45522c0b0594b3df380660a28b1fd6cbfc3af9de7590a"
+    "sha256": "f8bfff7af8a5775d03d45522c0b0594b3df380660a28b1fd6cbfc3af9de7590a",
+    "title": "UVM verification"
   },
   {
     "category": "verification",
@@ -3061,7 +3443,8 @@
     "title_zh": "RTL复核",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/rtl-review/SKILL.md",
-    "sha256": "6c50895f035a5ba8d558bfa6116c1a9062e60735e8f0dd1af7b8466065f7285d"
+    "sha256": "6c50895f035a5ba8d558bfa6116c1a9062e60735e8f0dd1af7b8466065f7285d",
+    "title": "RTL review"
   },
   {
     "category": "verification",
@@ -3069,7 +3452,8 @@
     "title_zh": "RTL审查",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/rtl-reviewer/SKILL.md",
-    "sha256": "f827b808bba1e5d70a129960d602de68b9393230545e7d1d45b1149ae9b987a6"
+    "sha256": "f827b808bba1e5d70a129960d602de68b9393230545e7d1d45b1149ae9b987a6",
+    "title": "RTL audit"
   },
   {
     "category": "verification",
@@ -3077,7 +3461,8 @@
     "title_zh": "ChipAgent仿真",
     "repo": "xsw632/ChipAgent",
     "path": "skills/simulate/SKILL.md",
-    "sha256": "cf3d607d66493b6a785ed3ba6ce2cee3acb423d516a21f5d4a1529a453846a85"
+    "sha256": "cf3d607d66493b6a785ed3ba6ce2cee3acb423d516a21f5d4a1529a453846a85",
+    "title": "ChipAgent simulation"
   },
   {
     "category": "verification",
@@ -3085,7 +3470,8 @@
     "title_zh": "规格转测试计划",
     "repo": "IC-Design-Verify/wujian100_uvm",
     "path": ".claude/skills/spec-to-testplan/SKILL.md",
-    "sha256": "68722cd6179ef718a57e756e293cefac5a6ba8195622c824f810f1f0b5e9b69e"
+    "sha256": "68722cd6179ef718a57e756e293cefac5a6ba8195622c824f810f1f0b5e9b69e",
+    "title": "Test plans from specifications"
   },
   {
     "category": "verification",
@@ -3093,7 +3479,8 @@
     "title_zh": "断言编写",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/systemverilog-assertion/SKILL.md",
-    "sha256": "76bb13605bea3d21dfa6173e6280717385bfca28319e1fb2d02b0d2d96449251"
+    "sha256": "76bb13605bea3d21dfa6173e6280717385bfca28319e1fb2d02b0d2d96449251",
+    "title": "Assertion authoring"
   },
   {
     "category": "verification",
@@ -3101,7 +3488,8 @@
     "title_zh": "测试平台生成",
     "repo": "xsw632/ChipAgent",
     "path": "skills/testbench/SKILL.md",
-    "sha256": "1bf2d91c949afb1478353122e63fcb2b4a409242df50c2bf07648e9935ede330"
+    "sha256": "1bf2d91c949afb1478353122e63fcb2b4a409242df50c2bf07648e9935ede330",
+    "title": "Testbench generation"
   },
   {
     "category": "verification",
@@ -3109,7 +3497,8 @@
     "title_zh": "测试平台生成",
     "repo": "vibeic/vibe-ic",
     "path": "vibe-ic-marketplace/plugins/vibe-ic/skills/testbench-gen/SKILL.md",
-    "sha256": "f56167960cb3bae9e0735268f495fb73b09d1583a640e36c85462a40f55c0f75"
+    "sha256": "f56167960cb3bae9e0735268f495fb73b09d1583a640e36c85462a40f55c0f75",
+    "title": "Testbench generation"
   },
   {
     "category": "verification",
@@ -3117,7 +3506,8 @@
     "title_zh": "测试用例构建",
     "repo": "IC-Design-Verify/wujian100_uvm",
     "path": ".claude/skills/testcase-build/SKILL.md",
-    "sha256": "6fc4508196a2ceda0ab645f149c090d05e0bfebe79fc4b684147fc4ced58c8b6"
+    "sha256": "6fc4508196a2ceda0ab645f149c090d05e0bfebe79fc4b684147fc4ced58c8b6",
+    "title": "Test case construction"
   },
   {
     "category": "verification",
@@ -3125,7 +3515,8 @@
     "title_zh": "UVM环境",
     "repo": "babyworm/rtl-agent-team",
     "path": "skills/uvm/SKILL.md",
-    "sha256": "bbd88923b9b7c2e5b78345e92268711c0fac5d4b987d8ac031da3bc27352dc8c"
+    "sha256": "bbd88923b9b7c2e5b78345e92268711c0fac5d4b987d8ac031da3bc27352dc8c",
+    "title": "UVM environments"
   },
   {
     "category": "verification",
@@ -3133,6 +3524,7 @@
     "title_zh": "Verilog测试平台",
     "repo": "zesun33/hw-agent-skills",
     "path": "skills/verilog-testbench-writer/SKILL.md",
-    "sha256": "3bbae134c7d8b80cc22431dc30d26139301b3baa5d89bb0d47bb459857fb5eb0"
+    "sha256": "3bbae134c7d8b80cc22431dc30d26139301b3baa5d89bb0d47bb459857fb5eb0",
+    "title": "Verilog testbenches"
   }
 ]

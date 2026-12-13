@@ -48,12 +48,20 @@ def load():
     for row in local + external:
         require(row["category"] in GROUPS, row)
         require(re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]+", row["name"]), row)
-        require(row["title_zh"] and not re.search(r'[|<>\n\r]|^[=+@-]', row["title_zh"]), row)
+        for key in ("title", "title_zh"):
+            title = row[key]
+            require(title.strip() and not re.search(r'[|<>\n\r]|^[=+@-]', title), row)
+        require(re.search("[A-Za-z]", row["title"]), row)
     for row in local:
         path = f"skills/{row['name']}/SKILL.md"
         md = (ROOT / path).read_text(encoding="utf-8")
         require(md.startswith("---\nname: " + row["name"] + "\ndescription: "), path)
-        require(row["example"] in md and row["check"] in {"simulation", "guide", "python"}, path)
+        require(row["check"] in {"simulation", "guide", "python"}, path)
+        en, sep, zh = md.partition("## 中文\n")
+        require(sep and "## English\n" in en and row["example_en"] in en
+                and row["example"] in zh, f"Missing translation or sample in {path}")
+        for section in (en, zh):
+            require(re.findall(r"^([1-3])\. ", section, re.M) == ["1", "2", "3"], path)
         row["url"] = "../" + path
     for row in external:
         repo, path = row["repo"], row["path"]
@@ -65,33 +73,36 @@ def load():
 
 
 def products(local, external, sources):
-    lines = ["# OpenChipSkills · Catalog", "",
+    lines = ["# OpenChipSkills · Catalog · 技能目录", "",
              "Project guides are local. External links point to pinned upstream documents.",
-             " External content has not been run. See [scope and verification](../README.md).", "",
-             "[Source revisions and licenses](#sources) · [CSV](catalog.csv)", ""]
+             "External content has not been run. See [scope and verification](../README.md).", "",
+             "项目技能在仓库内提供中英文步骤。外部链接固定到上游提交，未执行第三方技能。"
+             "详见[中文说明](../README.zh-CN.md)。", "",
+             "[Sources · 来源与许可](#sources) · [CSV](catalog.csv)", ""]
     for key, label in GROUPS.items():
         ll = [r for r in local if r["category"] == key]
         ee = [r for r in external if r["category"] == key]
-        lines += [f"## {label}", "", f"**{len(ll)} project skills**", ""]
+        lines += [f"## {label}", "", f"**{len(ll)} project skills · 项目技能**", ""]
         lines.extend(f"- [{r['name']}]({r['url']}) · {r['title']} · {r['title_zh']}"
                      for r in ll)
-        lines += ["", f"**{len(ee)} upstream documents**", "",
-                  "| Skill | 任务 | Repository |", "| --- | --- | --- |"]
-        lines.extend(f"| [{r['name']}]({r['url']}) | {r['title_zh']} | {r['repo']} |" for r in ee)
+        lines += ["", f"**{len(ee)} upstream documents · 上游文档**", "",
+                  "| Skill | Task | 任务 | Repository · 仓库 |", "| --- | --- | --- | --- |"]
+        lines.extend(f"| [{r['name']}]({r['url']}) | {r['title']} | {r['title_zh']} | {r['repo']} |" for r in ee)
         lines += [""]
     lines += ["## Sources", "",
               "License links are discovery aids. A root file may not cover every subdirectory.",
               "A dash means the root scan did not identify a license file.", "",
-              "| Source | Revision | Documents | Root license |", "| --- | --- | ---: | --- |"]
+              "许可链接仅供查阅。根目录许可的适用范围需逐项确认，横线表示未在根目录识别到许可文件。", "",
+              "| Source · 来源 | Revision · 提交 | Documents · 文档数 | Root license · 根目录许可 |", "| --- | --- | ---: | --- |"]
     for repo, src in sorted(sources.items()):
         url = "https://github.com/" + repo
         rev = src["commit"]
-        license_link = (f"[view]({url}/blob/{rev}/{src['license_file']})"
+        license_link = (f"[view · 查看]({url}/blob/{rev}/{src['license_file']})"
                         if src["license_file"] else "—")
         count = sum(r["repo"] == repo for r in external)
         lines.append(f"| [{repo}]({url}) | [{rev[:9]}]({url}/tree/{rev}) | {count} | {license_link} |")
     buf = StringIO()
-    writer = csv.DictWriter(buf, fieldnames=["category", "title_zh", "name", "repo", "path",
+    writer = csv.DictWriter(buf, fieldnames=["category", "title", "title_zh", "name", "repo", "path",
                                             "sha256", "url"], lineterminator="\n")
     writer.writeheader()
     writer.writerows(external)
@@ -126,12 +137,12 @@ def main():
         if args.repo and row.get("repo") != args.repo:
             continue
         terms = " ".join([row["name"], row["title_zh"], row.get("repo", ""),
-                          row.get("title", ""), GROUPS[row["category"]]]).casefold()
+                          row["title"], row.get("example_en", ""), row.get("example", ""), GROUPS[row["category"]]]).casefold()
         if not all(q.casefold() in terms for q in args.query):
             continue
         matches += 1
         if args.action == "search":
-            print(row["name"], row["title_zh"], row["url"].removeprefix("../"), sep="  ")
+            print(row["name"], row["title"], row["title_zh"], row["url"].removeprefix("../"), sep="  ")
             continue
         url = row["url"].replace("https://github.com/", "https://raw.githubusercontent.com/", 1)
         url = url.replace("/blob/", "/", 1)

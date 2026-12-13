@@ -4,7 +4,7 @@
 
 [中文指南](README.zh-CN.md) · [Browse the catalog](docs/catalog.md) · [CSV](docs/catalog.csv) · [Contribute](CONTRIBUTING.md)
 
-OpenChipSkills brings together **28 project skills** and **392 links to versioned skill documents from 27 public repositories**. The catalog has English identifiers and Chinese task labels. The project guides have English summaries and Chinese procedures. All 28 are readable as plain Markdown.
+OpenChipSkills brings together **28 project skills** and **392 links to versioned skill documents from 27 public repositories**. Both the catalog and project guides offer English and Chinese task names. Every project guide includes step-by-step instructions and a sample request in both languages. All 28 are readable as plain Markdown.
 
 | Start with a question | Project skill | Evidence you can inspect |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenChipSkills brings together **28 project skills** and **392 links to versione
 
 ## Explore in a minute
 
-Clone or download the repository. Open [docs/index.html](docs/index.html) in a browser **from the downloaded copy** for local search. The [Markdown catalog](docs/catalog.md) works directly on GitHub. The CLI needs Python 3.10+ and the standard library.
+Clone or download the repository. Open [docs/index.html](docs/index.html) in a browser **from the downloaded copy** for local search. Choose **中文** or **English** to change languages without losing filters. Search accepts either language. The [Markdown catalog](docs/catalog.md) works directly on GitHub. The CLI needs Python 3.10+ and the standard library.
 
 ```sh
 git clone https://github.com/NoetixAI/OpenChipSkills.git

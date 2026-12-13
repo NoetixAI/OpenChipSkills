@@ -5,43 +5,72 @@
 <title>OpenChipSkills · Hardware agent catalog</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:#163042;font:15px/1.55 system-ui,sans-serif}header{background:#112e3b;color:white;border-bottom:5px solid #47d1bb}section,main{width:min(1160px,92%);margin:auto}section{padding:36px 0}h1{margin:0;font-size:clamp(32px,6vw,58px);letter-spacing:-.045em}section a,section small{color:#99efdc}main{padding:24px 0}a{color:#01665e;text-underline-offset:3px}nav,footer{display:flex;gap:9px;flex-wrap:wrap;align-items:center}input,select,button{padding:10px;border-radius:6px;border:1px solid #b9cace;background:white;font:inherit;color:inherit;max-width:100%}input{flex:1 1 230px}button{cursor:pointer}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:12px}article{background:white;border:1px solid #d9e2e7;padding:20px;border-radius:10px;overflow-wrap:anywhere;display:flex;flex-direction:column}h2{font-size:18px;margin:9px 0}code{color:#345879}small{color:#007059}footer{margin-top:auto;padding-top:14px;justify-content:space-between}#summary{color:#3a5366}
+header section{position:relative}#lang{background:#112e3b;color:white;border-color:#79c3bc;position:absolute;right:0;top:26px;padding:5px 10px}
+#lang:hover{background:#28565f}#subtitle{display:block;padding-right:105px}
+@media(max-width:540px){section{padding:24px 0}#lang{top:15px}h1{margin:14px 0 6px}}
 </style>
-<header><section><small>HARDWARE ENGINEERING · 芯片工程技能库</small><h1>OpenChipSkills</h1>
-Find a workflow by task, platform or upstream repository. <a href="catalog.csv">CSV</a> · <a href="../README.zh-CN.md">中文说明</a></section></header>
-<main><nav><input type="search" aria-label="Search" placeholder="Search · RTL, CUDA, 良率…">
-<select id="source" aria-label="Collection"><option value="">All collections</option><option value="local">Project skills · 自编</option><option value="external">Upstream · 外部</option></select>
-<select id="group" aria-label="Category"><option value="">All categories · 全部方向</option></select>
-<button>Reset</button></nav>
+<header><section><small id="subtitle"></small><button id="lang" type="button"></button><h1>OpenChipSkills</h1>
+<span id="intro"></span> <a href="catalog.csv">CSV</a> · <a id="readme"></a></section></header>
+<main><nav><input type="search">
+<select id="source"></select><select id="group"></select><button id="reset" type="button"></button></nav>
 <p id="summary" aria-live="polite"></p><div id="grid"></div></main>
 <script>
 const [groups, rows] = /*CATALOG*/;
 const $ = selector => document.querySelector(selector);
 const q=$('input'), source=$('#source'), group=$('#group'), grid=$('#grid');
-function element(tag, text) {
-  const e = document.createElement(tag);
-  e.textContent = text;
+let zh = navigator.language.toLowerCase().startsWith('zh');
+const tr = (en,cn) => zh ? cn : en;
+const category = key => groups[key].split(' · ')[zh ? 1 : 0];
+function element(tag,text){
+  const e=document.createElement(tag);
+  e.textContent=text;
   return e;
 }
-for(const [key,label] of Object.entries(groups)) group.add(new Option(label,key));
+function translate(){
+  document.documentElement.lang=tr('en','zh-CN');
+  document.title=tr('OpenChipSkills · Hardware agent catalog','OpenChipSkills · 芯片工程技能库');
+  $('#subtitle').textContent=tr('HARDWARE ENGINEERING','芯片工程技能库');
+  $('#lang').textContent=tr('中文','English');
+  $('#lang').lang=tr('zh-CN','en');
+  $('#intro').textContent=tr('Search in English or Chinese by task, platform or repository.','可使用中文或英文按任务、平台和仓库搜索。');
+  $('#readme').href=tr('../README.md','../README.zh-CN.md');
+  $('#readme').textContent=tr('Getting started','使用指南');
+  q.placeholder=tr('Search · RTL, CUDA, yield…','搜索 · RTL、CUDA、良率…');
+  q.setAttribute('aria-label',tr('Search','搜索'));
+  const src=source.value, key=group.value;
+  source.setAttribute('aria-label',tr('Collection','资源来源'));
+  source.replaceChildren(new Option(tr('All collections','全部来源'),''),
+    new Option(tr('Project skills','项目技能'),'local'),new Option(tr('Upstream','上游文档'),'external'));
+  group.setAttribute('aria-label',tr('Category','技术方向'));
+  group.replaceChildren(new Option(tr('All categories','全部方向'),''));
+  for(const id of Object.keys(groups)) group.add(new Option(category(id),id));
+  source.value=src;group.value=key;
+  $('#reset').textContent=tr('Reset','重置');
+  render();
+}
 function render(){
   const words=q.value.toLowerCase().trim().split(/\s+/);
   const results=rows.filter(r=>
     (!source.value || source.value===(r.repo?'external':'local')) &&
     (!group.value || group.value===r.category) &&
-    words.every(w=>[r.name,r.title,r.title_zh,r.repo,r.example,groups[r.category]].join(' ').toLowerCase().includes(w)));
+    words.every(w=>[r.name,r.title,r.title_zh,r.repo,r.example,r.example_en,groups[r.category]].join(' ').toLowerCase().includes(w)));
   grid.replaceChildren();
-  const local=results.filter(r=>!r.repo).length;
-  $('#summary').textContent=local+' project skills · '+(results.length-local)+' external links · Upstream documents are indexed only. 外部技能未经运行验证。';
+  const n=results.filter(r=>!r.repo).length, m=results.length-n;
+  $('#summary').textContent=tr(n+' project skills · '+m+' external links · Upstream documents are indexed only.',
+    n+' 项项目技能 · '+m+' 份上游文档 · 外部技能仅收录索引，未经运行验证。');
+  if(!results.length) grid.append(element('p',tr('No matches. Try a different search or reset filters.','未找到结果，请更换关键词或重置筛选。')));
+  const checks={python:tr('Python helper','Python 工具'),simulation:tr('RTL simulation','RTL 仿真'),guide:tr('Guide','操作指南')};
   for(const r of results) {
-    const card=element('article',''), foot=element('footer',''), link=element('a',r.repo?'GitHub ↗':'SKILL.md');
+    const card=element('article',''), foot=element('footer',''), link=element('a',r.repo?'GitHub ↗':tr('Read skill','阅读技能'));
     link.href=r.url;link.rel='noreferrer';link.target='_blank';
-    card.append(element('small',groups[r.category]),element('h2',r.title_zh),element('code',r.name));
-    if(r.example) card.append(element('p',r.example));
-    foot.append(element('small',r.repo || 'Local · '+r.check),link);
+    card.append(element('small',category(r.category)),element('h2',tr(r.title,r.title_zh)),element('code',r.name));
+    if(r.example) card.append(element('p',tr(r.example_en,r.example)));
+    foot.append(element('small',r.repo || checks[r.check]),link);
     card.append(foot);grid.append(card);
   }
 }
 q.oninput=source.onchange=group.onchange=render;
-$('button').onclick=()=>{q.value=group.value=source.value='';render()};
-render();
+$('#reset').onclick=()=>{q.value=group.value=source.value='';render()};
+$('#lang').onclick=()=>{zh=!zh;translate()};
+translate();
 </script></html>

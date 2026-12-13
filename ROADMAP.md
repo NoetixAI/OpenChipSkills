@@ -1,5 +1,7 @@
 # Roadmap
 
+[中文](ROADMAP.zh-CN.md)
+
 ## First release
 
 - Publish eight searchable categories, source pins and a bilingual navigation guide.

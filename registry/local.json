@@ -5,7 +5,8 @@
     "title": "ADC spectral measurements",
     "title_zh": "ADC 频谱分析",
     "example": "复核一组 ADC 采样的 SINAD，列出基波和折叠谐波掩码。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Recalculate SINAD from ADC samples and list the fundamental and folded harmonic masks."
   },
   {
     "name": "chip-analog",
@@ -13,7 +14,8 @@
     "title": "Analog SPICE benches",
     "title_zh": "模拟电路仿真",
     "example": "为容性负载运放分别测量带宽、环路相位裕量和压摆率。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Measure bandwidth, loop phase margin and slew rate separately for a capacitively loaded op-amp."
   },
   {
     "name": "chip-ate",
@@ -21,7 +23,8 @@
     "title": "Production test triage",
     "title_zh": "量产测试定位",
     "example": "为某个 FT 站点漏电异常设计交叉换站实验。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Design a cross-site retest for an anomalous leakage measurement at final test."
   },
   {
     "name": "chip-cdc",
@@ -29,7 +32,8 @@
     "title": "Clock and reset crossings",
     "title_zh": "跨时钟与复位域",
     "example": "分析 200 MHz 事件送往可能停钟的 50 MHz 域，列出无损传输的必要条件。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Find the conditions for lossless events from a 200 MHz source to a 50 MHz domain that may stop."
   },
   {
     "name": "chip-clock-jitter",
@@ -37,7 +41,8 @@
     "title": "Phase noise and jitter",
     "title_zh": "相噪与抖动",
     "example": "区分源抖动与孔径抖动，核查是否重复计入同一噪声源。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Separate source and aperture jitter and check whether any noise contribution appears twice."
   },
   {
     "name": "chip-datasheet",
@@ -45,7 +50,8 @@
     "title": "Datasheets and errata",
     "title_zh": "数据手册与勘误",
     "example": "核对 ADC 在 3.3 V、85°C 下有哪些精度保证，标出手册未覆盖项。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Which ADC accuracy limits are guaranteed at 3.3 V and 85°C? Flag gaps in the datasheet."
   },
   {
     "name": "chip-ddr-budget",
@@ -53,7 +59,8 @@
     "title": "DDR and HBM bandwidth",
     "title_zh": "存储带宽预算",
     "example": "对照读写混合基准评估两个 DMA 通道是否会错过一帧的期限。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Use a mixed read/write benchmark to determine whether two DMA channels can meet a frame deadline."
   },
   {
     "name": "chip-dft",
@@ -61,7 +68,8 @@
     "title": "Scan and ATPG",
     "title_zh": "可测性与扫描链",
     "example": "核对两份扫描报告的覆盖率分母，解释链路通过但未检故障仍高的原因。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Reconcile scan coverage denominators and explain why passing chain tests can coexist with undetected faults."
   },
   {
     "name": "chip-dv",
@@ -69,7 +77,8 @@
     "title": "Functional verification",
     "title_zh": "数字功能验证",
     "example": "为同步 FIFO 编写自检，覆盖满时同拍出入、空读、回卷和复位。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Build a self-checking FIFO test for simultaneous transfers at full capacity, empty reads, wraparound and reset."
   },
   {
     "name": "chip-firmware",
@@ -77,7 +86,8 @@
     "title": "Peripheral bring-up",
     "title_zh": "外设驱动与上板",
     "example": "为传感器实现只读 ID 检查，列出预期 I²C 序列与失败分支。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Implement a sensor ID read and show expected I²C transactions and error paths."
   },
   {
     "name": "chip-formal",
@@ -85,7 +95,8 @@
     "title": "Formal properties",
     "title_zh": "形式验证与断言",
     "example": "证明阻塞时载荷稳定，并给出真实可达的阻塞恢复轨迹。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Prove that payloads hold under backpressure and show a reachable stall and recovery trace."
   },
   {
     "name": "chip-hls-ii",
@@ -93,7 +104,8 @@
     "title": "HLS initiation interval",
     "title_zh": "HLS 启动间隔",
     "example": "排查 II 从目标 1 增大到 4 的原因，区分访存冲突与真依赖。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Explain why a target II of one becomes four. Separate memory contention from true dependencies."
   },
   {
     "name": "chip-implementation",
@@ -101,7 +113,8 @@
     "title": "ASIC and FPGA implementation",
     "title_zh": "综合与物理实现",
     "example": "对比两次 OpenROAD 运行的 PPA，定位面积回退首次出现的阶段。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Compare PPA across two OpenROAD runs and locate the first stage of the area regression."
   },
   {
     "name": "chip-interface",
@@ -109,7 +122,8 @@
     "title": "I²C and logic levels",
     "title_zh": "电平与接口时序",
     "example": "评估 3.3 V、VOL 0.4 V、3 mA、200 pF、300 ns、±1% 的上拉窗口。",
-    "check": "python"
+    "check": "python",
+    "example_en": "Estimate the pull-up range for 3.3 V, VOL 0.4 V, 3 mA, 200 pF, 300 ns and ±1% tolerance."
   },
   {
     "name": "chip-layout",
@@ -117,7 +131,8 @@
     "title": "Physical verification",
     "title_zh": "版图物理验证",
     "example": "核查某次 ECO 后 DRC、LVS 和 PEX 哪些证据仍然有效。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Determine which DRC, LVS and PEX results remain valid after an ECO."
   },
   {
     "name": "chip-microarch",
@@ -125,7 +140,8 @@
     "title": "Microarchitecture budgets",
     "title_zh": "微架构预算",
     "example": "为向量点积模块推导累加器位宽、读端口数量和持续吞吐。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Derive accumulator width, read ports and sustainable throughput for a vector dot product."
   },
   {
     "name": "chip-package",
@@ -133,7 +149,8 @@
     "title": "Packages and thermal limits",
     "title_zh": "封装与散热",
     "example": "按 1.5 W 和 55°C 环境温度反推目标结温所允许的有效热阻。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "At 1.5 W dissipation and 55°C ambient, determine the allowed thermal resistance for the target junction temperature."
   },
   {
     "name": "chip-power-sequence",
@@ -141,7 +158,8 @@
     "title": "Rail sequencing",
     "title_zh": "电源轨与上电时序",
     "example": "审查 SoC 核心域与 IO 域上电顺序，找出 PGOOD 依赖环。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Check core and I/O sequencing on an SoC and locate any circular PGOOD dependency."
   },
   {
     "name": "chip-quant-debug",
@@ -149,7 +167,8 @@
     "title": "Quantization diagnostics",
     "title_zh": "量化精度排查",
     "example": "定位 ONNX INT8 误差放大的第一层，区分校准、后端与预处理。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Locate the first growing error in ONNX INT8 inference and distinguish calibration, backend and preprocessing effects."
   },
   {
     "name": "chip-registers",
@@ -157,7 +176,8 @@
     "title": "CSR field checks",
     "title_zh": "寄存器地图",
     "example": "检查两个在 bit 8 重叠的字段，定位冲突并列出需核实的别名规则。",
-    "check": "python"
+    "check": "python",
+    "example_en": "Find the collision between two fields at bit 8 and identify alias rules that need confirmation."
   },
   {
     "name": "chip-riscv-trace",
@@ -165,7 +185,8 @@
     "title": "RISC-V trace comparison",
     "title_zh": "RISC-V 轨迹差分",
     "example": "定位 RV32IMC 差分日志中第一次状态分歧，区分异常插入和压缩指令步长。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Find the first state divergence in an RV32IMC log and separate trap insertion from compressed instruction length."
   },
   {
     "name": "chip-roofline",
@@ -173,7 +194,8 @@
     "title": "Roofline estimates",
     "title_zh": "算力与带宽上界",
     "example": "用 120 TOPS、600 GB/s、60 GOP 和 0.5 GB 估算单算子时延下界。",
-    "check": "python"
+    "check": "python",
+    "example_en": "Estimate latency for 60 GOP and 0.5 GB on a 120 TOPS, 600 GB/s device."
   },
   {
     "name": "chip-rtl",
@@ -181,7 +203,8 @@
     "title": "Ready/valid RTL",
     "title_zh": "RTL 实现与审查",
     "example": "写一个单级流水寄存器，验证持续阻塞、同拍替换和在途复位。",
-    "check": "simulation"
+    "check": "simulation",
+    "example_en": "Build a single pipeline stage and test sustained stalls, same-cycle replacement and reset with data in flight."
   },
   {
     "name": "chip-select",
@@ -189,7 +212,8 @@
     "title": "Part selection",
     "title_zh": "芯片选型与替代",
     "example": "比较两颗 3.3 V MCU 是否能原板替换，按引脚和驱动列出阻塞项。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Compare two 3.3 V MCUs for board reuse and list pin and driver blockers."
   },
   {
     "name": "chip-spc",
@@ -197,7 +221,8 @@
     "title": "Process control",
     "title_zh": "工艺统计与量测",
     "example": "分析多腔室膜厚漂移，判断产品混批是否使腔室效应无法识别。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Investigate film thickness drift across chambers and determine whether product mix confounds the comparison."
   },
   {
     "name": "chip-sta",
@@ -205,7 +230,8 @@
     "title": "Timing constraints",
     "title_zh": "静态时序分析",
     "example": "分析最差 hold 路径，先排查时钟关系，再比较修复后 setup 的变化。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Analyze the worst hold path, validate clock relationships and compare setup slack after the fix."
   },
   {
     "name": "chip-upf",
@@ -213,7 +239,8 @@
     "title": "UPF power intent",
     "title_zh": "低功耗验证",
     "example": "检查可关断计算域到常开控制域的隔离值和恢复时序。",
-    "check": "guide"
+    "check": "guide",
+    "example_en": "Check isolation values and recovery timing between a switchable compute domain and an always-on controller."
   },
   {
     "name": "chip-yield",
@@ -221,6 +248,7 @@
     "title": "Wafer and final test yield",
     "title_zh": "晶圆及成品良率",
     "example": "计算每片首测与末测通过率，说明重复记录会怎样影响分母。",
-    "check": "python"
+    "check": "python",
+    "example_en": "Compute first and last pass rates per wafer and explain the effect of duplicate rows on the denominator."
   }
 ]
