@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+obj_dir/
+*.vcd
+*.fst
+*.log
+*.key
+*.pem
+*.gds
+*.gdsii
+*.oas
+*.zip

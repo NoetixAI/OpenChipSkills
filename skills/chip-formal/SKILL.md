@@ -1,0 +1,20 @@
+---
+name: chip-formal
+description: "Separate environmental assumptions, assertions and cover targets. 为 SVA 或 SymbiYosys 建立属性、可达性和反例检查。"
+---
+
+# Formal properties · 形式验证与断言
+
+1. 明确 DUT 边界。assume 只约束环境，assert 检查设计义务。若发送端是 DUT，不得假设其阻塞保持已经成立。写明初态、时钟和复位中止语义。
+
+2. 检查阻塞拍后 valid 及载荷稳定，包括 sideband。用 cover 证明复位退出、阻塞和恢复前件可达。使用 $past 时保护无历史和跨复位情况。活性性质写清公平性条件。
+
+3. 输出引擎、模式、深度、参数和状态。区分深度内无反例、无界证明、覆盖命中、未知与超时。归纳失败先查不可达起点，再考虑加强不变量。
+
+## Example · 示例
+
+证明阻塞时载荷稳定，并给出真实可达的阻塞恢复轨迹。
+
+## Reference · 参考
+
+[SBY](https://yosyshq.readthedocs.io/projects/sby/en/latest/quickstart.html)

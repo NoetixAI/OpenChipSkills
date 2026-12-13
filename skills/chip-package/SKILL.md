@@ -1,0 +1,20 @@
+---
+name: chip-package
+description: "Map package pins and estimate junction temperature under stated conditions. 检查焊盘和引脚映射、结温及散热边界条件。"
+---
+
+# Packages and thermal limits · 封装与散热
+
+1. 核对封装后缀、图纸版本、顶底视图、A1、跳号、裸焊盘电气连接和推荐焊盘。建立原理图到封装再到 PCB 的逐脚对应。
+
+2. 从功率平衡求芯片内部耗散。只有板和环境接近时才用 Tj≈Ta+P×θJA 初筛。实测封装顶温且 ΨJT 适用时可用 Tj≈Ttop+P×ΨJT。θJC 需要匹配规定的热流边界。
+
+3. 按环境、铜层、气流和负载分场景，给出余量及测温验证步骤。脉冲场景需瞬态热阻抗。缺板级数据时反推允许热阻上限。
+
+## Example · 示例
+
+按 1.5 W 和 55°C 环境温度反推目标结温所允许的有效热阻。
+
+## Reference · 参考
+
+[TI • Thermal metrics](https://www.ti.com/lit/an/spra953c/spra953c.pdf)

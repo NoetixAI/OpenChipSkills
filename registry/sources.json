@@ -1,0 +1,110 @@
+{
+  "Arcadia-1/ams-skills": {
+    "commit": "2c0fb0cd1f504db87b41c70dbc5d32f025065499",
+    "license_file": null
+  },
+  "Arcadia-1/analog-agents": {
+    "commit": "4d6bd218ceff60624d7ee62887787aa83daecdb4",
+    "license_file": null
+  },
+  "Arcadia-1/gmoverid-skill": {
+    "commit": "30ab431485ed9045d9df8a12bda545e163b6b1d8",
+    "license_file": null
+  },
+  "Ascend/agent-skills": {
+    "commit": "155ac37bd169ddb89479af528297cfb2237400aa",
+    "license_file": "LICENSE"
+  },
+  "Eriemon/hls-generator": {
+    "commit": "8a22caae4bdc1b5bb6191ef1ed82b63e92d1280a",
+    "license_file": "LICENSE"
+  },
+  "Gary-Hobson/skills": {
+    "commit": "5279c49310fd8e9e7eb37ec2746eb058f3c1a85a",
+    "license_file": null
+  },
+  "HikerPan/embedded-development-skills": {
+    "commit": "cdd6499e47bcfc67834176ef53ba90584b0d143c",
+    "license_file": null
+  },
+  "IC-Design-Verify/wujian100_uvm": {
+    "commit": "38e67250aff41b501816cbf997d77b3073694001",
+    "license_file": "LICENSE"
+  },
+  "NVIDIA/skills": {
+    "commit": "77df7e6e2c3d0183984e589eec71739a415a0f66",
+    "license_file": null
+  },
+  "ProtestTheHer0/claude-vivado-skills": {
+    "commit": "133fe203f061dddbdcec50cf3915a21067affa88",
+    "license_file": null
+  },
+  "Shinei-Nouzen-Arch/FPGA-Agent": {
+    "commit": "674fe3034756160d0c00fa2201ab4570014ddb35",
+    "license_file": "LICENSE"
+  },
+  "Xilinx/ross-ai-assistant": {
+    "commit": "ec5d8a8c96d09745639c2b4ce9917022b990a9a2",
+    "license_file": "LICENSE"
+  },
+  "alexex1993/mcu-skills": {
+    "commit": "816967f30a7dbdf4759ad585b822eda3575f720c",
+    "license_file": "LICENSE"
+  },
+  "amd/skills": {
+    "commit": "54e0a3dd3a4376cb0ade00079a0bc076753823b1",
+    "license_file": "LICENSE"
+  },
+  "babyworm/rtl-agent-team": {
+    "commit": "5ca2465ba6afcd2f94a8426d6fedbcb8b85b5bae",
+    "license_file": "LICENSE"
+  },
+  "beriberikix/zephyr-agent-skills": {
+    "commit": "ed63cdfb8cdfbeb5946ea39c33f4aa6bcf3a5cce",
+    "license_file": "LICENSE"
+  },
+  "hdl-tools/analog-chip-design-agents": {
+    "commit": "8ecf3b5d8afc2e327e4a6cb03c093a2aeb3b57ad",
+    "license_file": "LICENSE"
+  },
+  "hdl-tools/digital-chip-design-agents": {
+    "commit": "04ee9ab965d8c893687307939930dc8ffd6d6ed3",
+    "license_file": "LICENSE"
+  },
+  "hminhphi/kicad-pcb-workflow": {
+    "commit": "7d457ccd2f8246f9cb9e9ef71db79e9de0bae45d",
+    "license_file": "LICENSE"
+  },
+  "rovinax/embedded-skills": {
+    "commit": "022ce31b469b1a1d0c1261c2c8d0f3e07b2c0bbc",
+    "license_file": "LICENSE"
+  },
+  "seanrobertwright/lril-kicad-skills": {
+    "commit": "5161314811ff598934c2566e1b77eca8059e02a4",
+    "license_file": null
+  },
+  "simra-tech/OpenADA": {
+    "commit": "ff9415e24fe6407820ca23147e3cf42625dd69b7",
+    "license_file": "LICENSE"
+  },
+  "vibeic/vibe-ic": {
+    "commit": "169f26266463c13dfdbc3a6c1757e5c9a60f21b8",
+    "license_file": "LICENSE"
+  },
+  "wbw-11/embedded-workflow": {
+    "commit": "1c7d008f1049e53b50dee2b9b949d75abdbde27e",
+    "license_file": "LICENSE"
+  },
+  "xsw632/ChipAgent": {
+    "commit": "6c0156107347d9ad3cd8ca21d83ab92e43dd8a60",
+    "license_file": "LICENSE"
+  },
+  "zesun33/hw-agent-skills": {
+    "commit": "9a78374d39e4733a71b402c4b576b2e0877a57dc",
+    "license_file": "LICENSE"
+  },
+  "zhr1008/hardware-design-skills": {
+    "commit": "fb70601c15b88ff05f7c35aaeae1d8ac5e6d6c69",
+    "license_file": "LICENSE"
+  }
+}

@@ -1,0 +1,25 @@
+name: Catalog and examples
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify generated views
+        run: python3 tools/catalog.py check
+      - name: Run numerical and CSV fixtures
+        run: python3 tests/test_tools.py
+      - name: Install Verilator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends verilator
+      - name: Simulate good and broken designs
+        run: sh tests/rtl.sh

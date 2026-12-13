@@ -1,0 +1,4 @@
+* text=auto eol=lf
+docs/catalog.csv linguist-generated=true
+docs/catalog.md linguist-generated=true
+docs/index.html linguist-generated=true
